@@ -1,5 +1,13 @@
 [
   {
+    "number": 10,
+    "title": "咏柳",
+    "author": "贺知章/唐代",
+    "release_date": "2026-11-29",
+    "cover": "https://raw.githubusercontent.com/westonlife/westonlife-news/main/poetry-auto/media/010-cover.jpg",
+    "url": "/poetry-auto/poem.html?n=010"
+  },
+  {
     "number": 9,
     "title": "过故人庄",
     "author": "孟浩然（唐代）",
