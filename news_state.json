@@ -24,6 +24,46 @@
     "2": {
       "topic": "Weston / Boston / Massachusetts",
       "article": {
+        "title": "A magnitude 5 earthquake hits California, USGS says; no immediate reports of injuries",
+        "description": "The quake was the largest in the region since 2014. The post A magnitude 5 earthquake hits California, USGS says; no immediate reports of injuries appeared first on Boston.com .",
+        "url": "https://www.boston.com/news/national-news/2026/11/29/a-magnitude-5-earthquake-hits-california-usgs-says-no-immediate-reports-of-injuries/",
+        "source": "Boston.com",
+        "published": "2026-11-29T23:53:00+00:00",
+        "image": "assets/news/18033f6707c3a0c1b86dab7a.webp",
+        "placeholder": false,
+        "topic": "Weston / Boston / Massachusetts"
+      },
+      "summary": {
+        "id": 2,
+        "zh_title": "加州发生5级地震，美国地质调查局称暂无伤亡报告",
+        "zh_summary": "此次地震是自2014年以来该地区最大的地震。",
+        "en_title": "A magnitude 5 earthquake hits California, USGS says; no immediate reports of injuries",
+        "en_summary": "The quake was the largest in the region since 2014."
+      }
+    },
+    "3": {
+      "topic": "Weston / Boston / Massachusetts",
+      "article": {
+        "title": "Gloucester police rescue man who was swept out to sea by wave",
+        "description": "The rescue operation took place along the Eastern Point breakwater, where the man was stranded after being swept away. The post Gloucester police rescue man who was swept out to sea by wave appeared first on Boston.com .",
+        "url": "https://www.boston.com/news/local-news/2026/11/29/gloucester-police-rescue-man-who-was-swept-out-to-sea-by-wave/",
+        "source": "Boston.com",
+        "published": "2026-11-29T23:15:22+00:00",
+        "image": "assets/news/910d5f594027f438c32984e6.webp",
+        "placeholder": false,
+        "topic": "Weston / Boston / Massachusetts"
+      },
+      "summary": {
+        "id": 3,
+        "zh_title": "格洛斯特警方救出被海浪卷走的男子",
+        "zh_summary": "救援行动发生在东点防波堤附近，该男子在被卷走后被困。",
+        "en_title": "Gloucester police rescue man who was swept out to sea by wave",
+        "en_summary": "The rescue operation took place along the Eastern Point breakwater, where the man was stranded after being swept away."
+      }
+    },
+    "4": {
+      "topic": "Weston / Boston / Massachusetts",
+      "article": {
         "title": "Woman, 65, hit and killed by car in Weymouth",
         "description": "Shua Lin, of Weymouth, died the morning after the crash. The post Woman, 65, hit and killed by car in Weymouth appeared first on Boston.com .",
         "url": "https://www.boston.com/news/local-news/2026/11/29/woman-65-hit-and-killed-by-car-in-weymouth/",
@@ -34,14 +74,14 @@
         "topic": "Weston / Boston / Massachusetts"
       },
       "summary": {
-        "id": 2,
+        "id": 4,
         "zh_title": "65岁女性在韦茅斯被车撞死",
-        "zh_summary": "韦茅斯的舒亚·林在事故后第二天去世。",
+        "zh_summary": "韦茅斯的舒亚·林在事故发生后的早晨去世。",
         "en_title": "Woman, 65, hit and killed by car in Weymouth",
         "en_summary": "Shua Lin, of Weymouth, died the morning after the crash."
       }
     },
-    "3": {
+    "5": {
       "topic": "Weston / Boston / Massachusetts",
       "article": {
         "title": "Boat goes up in flames at Boston marina",
@@ -54,74 +94,74 @@
         "topic": "Weston / Boston / Massachusetts"
       },
       "summary": {
-        "id": 3,
-        "zh_title": "波士顿码头船只起火",
-        "zh_summary": "没有报告伤亡情况。",
+        "id": 5,
+        "zh_title": "波士顿码头一艘船起火",
+        "zh_summary": "暂无人员伤亡报告。",
         "en_title": "Boat goes up in flames at Boston marina",
         "en_summary": "No injuries were reported."
-      }
-    },
-    "4": {
-      "topic": "Weston / Boston / Massachusetts",
-      "article": {
-        "title": "Mike Love, co-founder of Beach Boys and lead singer of ‘California Girls,’ has died at 85",
-        "description": "For much of his life, Love would challenge the popular idea that Brian Wilson was the band’s sole creative force. The post Mike Love, co-founder of Beach Boys and lead singer of ‘California Girls,’ has died at 85 appeared first on Boston.com .",
-        "url": "https://www.boston.com/culture/entertainment/2026/11/29/mike-love-co-founder-of-beach-boys-and-lead-singer-of-california-girls-has-died-at-85/",
-        "source": "Boston.com",
-        "published": "2026-11-29T21:28:00+00:00",
-        "image": "assets/news/bc6de677691aec92eb169080.webp",
-        "placeholder": false,
-        "topic": "Weston / Boston / Massachusetts"
-      },
-      "summary": {
-        "id": 4,
-        "zh_title": "海滩男孩联合创始人迈克·洛夫去世，享年85岁",
-        "zh_summary": "迈克·洛夫在其一生中挑战了布莱恩·威尔逊是乐队唯一创作力量的普遍看法。",
-        "en_title": "Mike Love, co-founder of Beach Boys and lead singer of ‘California Girls,’ has died at 85",
-        "en_summary": "For much of his life, Love would challenge the popular idea that Brian Wilson was the band’s sole creative force."
-      }
-    },
-    "5": {
-      "topic": "Weston / Boston / Massachusetts",
-      "article": {
-        "title": "Patriots vs. Chargers live coverage: New England scores 14 unanswered after two D.J. Uiagalelei fumbles",
-        "description": "Follow along here for live updates throughout the day. The post Patriots vs. Chargers live coverage: New England scores 14 unanswered after two D.J. Uiagalelei fumbles appeared first on Boston.com .",
-        "url": "https://www.boston.com/new-england-patriots/live/patriots-chargers-live-coverage-tommy-devito-comments/",
-        "source": "Boston.com",
-        "published": "2026-11-29T20:24:06+00:00",
-        "image": "assets/news/84116c9a58b74b6a1881e460.webp",
-        "placeholder": false,
-        "topic": "Weston / Boston / Massachusetts"
-      },
-      "summary": {
-        "id": 5,
-        "zh_title": "爱国者队对冲锋者队的直播报道",
-        "zh_summary": "新英格兰队在两次D.J.乌亚加莱利失误后连得14分。",
-        "en_title": "Patriots vs. Chargers live coverage: New England scores 14 unanswered after two D.J. Uiagalelei fumbles",
-        "en_summary": "New England scores 14 unanswered after two D.J. Uiagalelei fumbles."
       }
     },
     "6": {
       "topic": "World News / Global",
       "article": {
-        "title": "Two Italians killed in Kuwait drone attack; Trump says Iran war ends ‘whenever I want it’",
-        "description": "Iran's foreign minister Abbas Araghchi said \"The incident is suspicious and looks like a precooked recipe for war.\"",
-        "url": "https://www.cnbc.com/2026/11/27/us-iran-war-trump-hormuz-italian-killed-trump.html",
+        "title": "Elon Musk's Starlink used in Iran attacks on U.S.: Washington Post",
+        "description": "Elon Musk became enraged upon learning of two unauthorized uses of Starlink that his team concluded were related to the Iran war, the report said.",
+        "url": "https://www.cnbc.com/2026/11/28/elon-musk-starlink-us-iran-war.html",
         "source": "CNBC",
-        "published": "2026-11-27T03:30:23+00:00",
-        "image": "assets/news/466e60bbb39f29609b40084c.jpg",
+        "published": "2026-11-28T23:31:55Z",
+        "image": "assets/news/0e7a7b8670a6a1fc509810b4.jpg",
         "placeholder": false,
         "topic": "World News / Global"
       },
       "summary": {
         "id": 6,
-        "zh_title": "科威特无人机袭击致两名意大利人遇难；特朗普称伊朗战争“随时结束”",
-        "zh_summary": "伊朗外长阿巴斯·阿拉赫奇表示“事件可疑，看起来像是预先策划的战争食谱。”",
-        "en_title": "Two Italians killed in Kuwait drone attack; Trump says Iran war ends ‘whenever I want it’",
-        "en_summary": "Iran's foreign minister Abbas Araghchi said 'The incident is suspicious and looks like a precooked recipe for war.'"
+        "zh_title": "华盛顿邮报：埃隆·马斯克的星链在伊朗攻击美国中被使用",
+        "zh_summary": "报告称，马斯克得知星链被未经授权使用后非常愤怒。",
+        "en_title": "Elon Musk's Starlink used in Iran attacks on U.S.: Washington Post",
+        "en_summary": "Elon Musk became enraged upon learning of two unauthorized uses of Starlink that his team concluded were related to the Iran war."
       }
     },
     "7": {
+      "topic": "World News / Global",
+      "article": {
+        "title": "Spain's Sanchez concedes defeat in election that could pull Madrid closer to Trump’s Washington",
+        "description": "Polls closed on Sunday for a snap election in Spain that could bring socialist Prime Minister Pedro Sánchez's eight years in power to an end.",
+        "url": "https://www.cnbc.com/2026/11/27/spain-election-trump-sanchez.html",
+        "source": "CNBC",
+        "published": "2026-11-29T22:26:45+00:00",
+        "image": "assets/news/fa4d449d8482d1ac7df1a413.jpg",
+        "placeholder": false,
+        "topic": "World News / Global"
+      },
+      "summary": {
+        "id": 7,
+        "zh_title": "西班牙的桑切斯承认在选举中失败",
+        "zh_summary": "西班牙的快选投票结束，可能结束社会党总理佩德罗·桑切斯八年的执政。",
+        "en_title": "Spain's Sanchez concedes defeat in election that could pull Madrid closer to Trump’s Washington",
+        "en_summary": "Polls closed on Sunday for a snap election in Spain that could bring socialist Prime Minister Pedro Sánchez's eight years in power to an end."
+      }
+    },
+    "8": {
+      "topic": "World News / Global",
+      "article": {
+        "title": "SPAIN ELECTIONS",
+        "description": "A far-right party is poised to play a key role in deciding who controls Spain's government following what many see as the most contentious election in recent memory.",
+        "url": "https://www.npr.org/2026/11/29/nx-s1-6054932/spain-elections",
+        "source": "NPR",
+        "published": "2026-11-29T22:23:49+00:00",
+        "image": "assets/news/fd469057e03db00e45979793.jpg",
+        "placeholder": false,
+        "topic": "World News / Global"
+      },
+      "summary": {
+        "id": 8,
+        "zh_title": "西班牙选举",
+        "zh_summary": "一个极右翼政党可能在决定西班牙政府控制权方面发挥关键作用。",
+        "en_title": "SPAIN ELECTIONS",
+        "en_summary": "A far-right party is poised to play a key role in deciding who controls Spain's government."
+      }
+    },
+    "9": {
       "topic": "World News / Global",
       "article": {
         "title": "Why Friday's market rally, which even lifted Nvidia, looks like a turning point",
@@ -134,34 +174,14 @@
         "topic": "World News / Global"
       },
       "summary": {
-        "id": 7,
-        "zh_title": "为什么周五的市场反弹看起来像一个转折点",
-        "zh_summary": "发生了一些事情，应该让你重新思考导致我们来到这个地方的悲观情绪。",
+        "id": 9,
+        "zh_title": "为什么周五的市场反弹看起来像是一个转折点",
+        "zh_summary": "一些事情发生了，应该让你重新思考导致我们走到这一步的悲观情绪。",
         "en_title": "Why Friday's market rally, which even lifted Nvidia, looks like a turning point",
         "en_summary": "A couple of things happened that should make you think twice about the doom and gloom that brought us to this place."
       }
     },
-    "8": {
-      "topic": "World News / Global",
-      "article": {
-        "title": "U.S. denies Iran claims over USS Abraham Lincoln strike and Hormuz tolls",
-        "description": "Centcom denied a claim by the head of Iran's navy that his country's forces struck the USS Abraham Lincoln aircraft carrier on the first day of the war.",
-        "url": "https://www.cnbc.com/2026/11/28/centcom-iran-abraham-lincoln-hormuz-tanker-claims.html",
-        "source": "CNBC",
-        "published": "2026-11-28T14:06:43Z",
-        "image": "assets/news/402bd4d4711757a553ccbace.jpg",
-        "placeholder": false,
-        "topic": "World News / Global"
-      },
-      "summary": {
-        "id": 8,
-        "zh_title": "美国否认伊朗关于亚伯拉罕·林肯号航母袭击的说法",
-        "zh_summary": "中央司令部否认了伊朗海军负责人关于其国家部队在战争第一天袭击亚伯拉罕·林肯号航母的说法。",
-        "en_title": "U.S. denies Iran claims over USS Abraham Lincoln strike and Hormuz tolls",
-        "en_summary": "Centcom denied a claim by the head of Iran's navy that his country's forces struck the USS Abraham Lincoln aircraft carrier on the first day of the war."
-      }
-    },
-    "9": {
+    "10": {
       "topic": "World News / Global",
       "article": {
         "title": "Pakistan to send troops to Saudi Arabia to bolster defenses following Houthi attacks",
@@ -174,14 +194,14 @@
         "topic": "World News / Global"
       },
       "summary": {
-        "id": 9,
+        "id": 10,
         "zh_title": "巴基斯坦将派兵增援沙特阿拉伯防御",
-        "zh_summary": "巴基斯坦军方宣布将派兵帮助加强沙特阿拉伯的防御，以应对胡塞武装的持续攻击。",
+        "zh_summary": "巴基斯坦军方宣布将派兵以加强沙特阿拉伯的防御，因也门胡塞叛军的持续攻击。",
         "en_title": "Pakistan to send troops to Saudi Arabia to bolster defenses following Houthi attacks",
-        "en_summary": "Pakistan's military announced it will send troops to help strengthen Saudi Arabia's defenses amid relentless attacks by Yemen's Iran-backed Houthi rebels."
+        "en_summary": "Pakistan's military announced Sunday that it will send troops to help strengthen Saudi Arabia's defenses amid relentless attacks by Yemen's Iran-backed Houthi rebels."
       }
     },
-    "10": {
+    "11": {
       "topic": "World News / Global",
       "article": {
         "title": "5 ways states could expand voting access after Democrats' election gains",
@@ -194,14 +214,14 @@
         "topic": "World News / Global"
       },
       "summary": {
-        "id": 10,
-        "zh_title": "民主党选举胜利后各州扩大投票权的五种方式",
-        "zh_summary": "亚利桑那州、宾夕法尼亚州和威斯康星州等州的民主党胜利可能会推动全国范围内扩大投票权和选票获取的努力。",
+        "id": 11,
+        "zh_title": "民主党在选举中获胜后，州政府扩展投票权的五种方式",
+        "zh_summary": "在亚利桑那州、宾夕法尼亚州和威斯康星州等地的民主党胜利可能会推动全国范围内的投票权和选票获取的扩展努力。",
         "en_title": "5 ways states could expand voting access after Democrats' election gains",
         "en_summary": "Democratic wins in states like Arizona, Pennsylvania and Wisconsin could usher in efforts to expand voting rights and ballot access across the country."
       }
     },
-    "11": {
+    "12": {
       "topic": "World News / Global",
       "article": {
         "title": "Spaniards vote in contentious election that could see far-right gains",
@@ -214,14 +234,14 @@
         "topic": "World News / Global"
       },
       "summary": {
-        "id": 11,
-        "zh_title": "西班牙人在有争议的选举中投票，可能出现极右翼势力的增长",
-        "zh_summary": "左翼首相佩德罗·桑切斯正在为其政治生存而奋斗。",
+        "id": 12,
+        "zh_title": "西班牙人在有争议的选举中投票，可能会看到极右翼的崛起",
+        "zh_summary": "面临困境的左翼总理佩德罗·桑切斯正在为他的政治生存而战。",
         "en_title": "Spaniards vote in contentious election that could see far-right gains",
         "en_summary": "Embattled left-wing Prime Minister Pedro Sánchez is fighting for his political survival."
       }
     },
-    "12": {
+    "13": {
       "topic": "World News / Global",
       "article": {
         "title": "Thanksgiving storm batters East Coast. And, Black Friday sales to hit record levels",
@@ -234,14 +254,14 @@
         "topic": "World News / Global"
       },
       "summary": {
-        "id": 12,
+        "id": 13,
         "zh_title": "感恩节风暴袭击东海岸，黑色星期五销售将创纪录",
-        "zh_summary": "一场强大的风暴导致近100万用户停电并淹没街道，专家预测通货膨胀不会抑制美国的节日消费。",
+        "zh_summary": "一场强风暴导致近100万用户停电并淹没街道，专家预测通货膨胀不会抑制美国的节日消费。",
         "en_title": "Thanksgiving storm batters East Coast. And, Black Friday sales to hit record levels",
         "en_summary": "A powerful storm knocked out power for nearly 1 million customers and flooded streets."
       }
     },
-    "13": {
+    "14": {
       "topic": "World News / Global",
       "article": {
         "title": "Billions on the line for Berkshire utility as Oregon's high court reviews wildfire claims",
@@ -254,14 +274,14 @@
         "topic": "World News / Global"
       },
       "summary": {
-        "id": 13,
-        "zh_title": "伯克希尔公用事业公司在俄勒冈州高院审查野火索赔时面临数十亿损失",
-        "zh_summary": "伯克希尔哈撒韦的PacifiCorp和数千名原告的律师欢迎俄勒冈州最高法院扩大对2023年下级法院审判的审查。",
+        "id": 14,
+        "zh_title": "伯克希尔公用事业公司面临数十亿索赔，俄勒冈州最高法院审查火灾索赔",
+        "zh_summary": "伯克希尔哈撒韦的PacifiCorp及数千名原告的律师欢迎俄勒冈州最高法院扩大对2023年下级法院审判的审查。",
         "en_title": "Billions on the line for Berkshire utility as Oregon's high court reviews wildfire claims",
         "en_summary": "Berkshire Hathaway's PacifiCorp and attorneys for thousands of plaintiffs are welcoming a decision by Oregon's Supreme Court to widen its review of a 2023 lower court trial."
       }
     },
-    "14": {
+    "15": {
       "topic": "World News / Global",
       "article": {
         "title": "Gov. Gavin Newsom took on homelessness. As he exits, California's crisis remains",
@@ -274,31 +294,11 @@
         "topic": "World News / Global"
       },
       "summary": {
-        "id": 14,
-        "zh_title": "加州州长加文·纽森应对无家可归问题，危机依然存在",
-        "zh_summary": "加州民主党州长试图解决无家可归问题，尽管他的雄心勃勃的议程使数千人住进室内，但危机却变得更糟。",
-        "en_title": "Gov. Gavin Newsom took on homelessness. As he exits, California's crisis remains",
-        "en_summary": "The Democratic governor of California tried to tackle homelessness, yet the crisis has gotten worse."
-      }
-    },
-    "15": {
-      "topic": "World News / Global",
-      "article": {
-        "title": "Inflation has shoppers hunting for value. That bodes well for Black Friday",
-        "description": "Even as consumers face macroeconomic headwinds, retailers are expecting robust holiday spending through Black Friday and beyond.",
-        "url": "https://www.cnbc.com/2026/11/27/black-friday-2026-inflation-value-deals.html",
-        "source": "CNBC",
-        "published": "2026-11-27T22:00:57+00:00",
-        "image": "assets/news/b18e4d43f4502c4f047af64d.jpg",
-        "placeholder": false,
-        "topic": "World News / Global"
-      },
-      "summary": {
         "id": 15,
-        "zh_title": "通货膨胀促使消费者寻找价值，这对黑色星期五有利",
-        "zh_summary": "尽管消费者面临宏观经济挑战，零售商预计假期消费将强劲。",
-        "en_title": "Inflation has shoppers hunting for value. That bodes well for Black Friday",
-        "en_summary": "Even as consumers face macroeconomic headwinds, retailers are expecting robust holiday spending through Black Friday and beyond."
+        "zh_title": "加州州长纽森应对无家可归问题，危机依然存在",
+        "zh_summary": "加州民主党州长试图解决无家可归问题，尽管他的雄心勃勃的议程使数千人得以安置，但危机却愈演愈烈。",
+        "en_title": "Gov. Gavin Newsom took on homelessness. As he exits, California's crisis remains",
+        "en_summary": "The Democratic governor of California — and likely White House hopeful — tried to tackle homelessness."
       }
     }
   }
