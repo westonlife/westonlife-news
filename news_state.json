@@ -1,27 +1,47 @@
 {
-  "checked_at": "2026-11-29",
+  "checked_at": "2026-11-30",
   "slots": {
     "1": {
       "topic": "Weston / Boston / Massachusetts",
       "article": {
-        "title": "Permanent Building Committee Public Hearing",
-        "description": "The Permanent Building Committee will hold a hybrid Public Hearing on 12/2/2026 at a meeting to start at 7:00 p.m. to present the proposed new Weston Fire Station to be located on Wellesley Street.",
-        "url": "https://www.westonma.gov/CivicAlerts.aspx?aid=1235",
-        "source": "Town of Weston Massachusetts",
-        "published": "2026-11-27T15:05:54+00:00",
-        "image": "assets/news/1609065c7729f16ec137afec.png",
+        "title": "Cyber Monday could set a daily online spending record as shoppers try to snag more discounts",
+        "description": "Cyber Monday can bring some of the season’s deepest online discounts, especially on consumer electronics such as gaming consoles, smartphones, TVs, and other devices, said Vivek Pandya, Adobe's director of digital insights. The post Cyber Monday could set a daily online spending record as shoppers try to snag more discounts appeared first on Boston.com .",
+        "url": "https://www.boston.com/news/business/2026/11/30/cyber-monday-could-set-a-daily-online-spending-record-as-shoppers-try-to-snag-more-discounts/",
+        "source": "Boston.com",
+        "published": "2026-11-30T21:15:57+00:00",
+        "image": "assets/news/049f6a482a07a97bce2d4c4e.webp",
         "placeholder": false,
         "topic": "Weston / Boston / Massachusetts"
       },
       "summary": {
         "id": 1,
-        "zh_title": "常设建筑委员会公开听证会",
-        "zh_summary": "常设建筑委员会将于2026年12月2日举行混合形式的公开听证会，介绍拟建的新韦斯顿消防站。",
-        "en_title": "Permanent Building Committee Public Hearing",
-        "en_summary": "The Permanent Building Committee will hold a hybrid Public Hearing on December 2, 2026, to present the proposed new Weston Fire Station."
+        "zh_title": "网络星期一可能创下每日在线消费记录",
+        "zh_summary": "网络星期一可能带来一些季节性最深的在线折扣，尤其是在消费电子产品上。",
+        "en_title": "Cyber Monday could set a daily online spending record as shoppers try to snag more discounts",
+        "en_summary": "Cyber Monday can bring some of the season’s deepest online discounts, especially on consumer electronics."
       }
     },
     "2": {
+      "topic": "Weston / Boston / Massachusetts",
+      "article": {
+        "title": "How do the Bruins move forward without David Pastrnak, Elias Lindholm?",
+        "description": "The Bruins will likely hand more reps to youngsters like James Hagens and Matt Poitras with Pastrnak and Lindholm on the mend. The post How do the Bruins move forward without David Pastrnak, Elias Lindholm? appeared first on Boston.com .",
+        "url": "https://www.boston.com/sports/boston-bruins/2026/11/30/boston-bruins-injury-update-nhl-hockey-james-hagens-pastrnak-david-elias-lindholm/",
+        "source": "Boston.com",
+        "published": "2026-11-30T21:03:13+00:00",
+        "image": "assets/news/37bfe645570675f7c0ee37aa.webp",
+        "placeholder": false,
+        "topic": "Weston / Boston / Massachusetts"
+      },
+      "summary": {
+        "id": 2,
+        "zh_title": "布鲁因斯如何在没有大卫·帕斯特纳克和埃利亚斯·林德霍尔姆的情况下前进？",
+        "zh_summary": "布鲁因斯可能会让年轻球员获得更多的比赛机会。",
+        "en_title": "How do the Bruins move forward without David Pastrnak, Elias Lindholm?",
+        "en_summary": "The Bruins will likely hand more reps to youngsters with Pastrnak and Lindholm on the mend."
+      }
+    },
+    "3": {
       "topic": "Weston / Boston / Massachusetts",
       "article": {
         "title": "A magnitude 5 earthquake hits California, USGS says; no immediate reports of injuries",
@@ -34,74 +54,234 @@
         "topic": "Weston / Boston / Massachusetts"
       },
       "summary": {
-        "id": 2,
-        "zh_title": "加州发生5级地震，美国地质调查局称暂无伤亡报告",
-        "zh_summary": "此次地震是自2014年以来该地区最大的地震。",
+        "id": 3,
+        "zh_title": "加利福尼亚发生5级地震，USGS称暂无伤亡报告",
+        "zh_summary": "这次地震是自2014年以来该地区最大的地震。",
         "en_title": "A magnitude 5 earthquake hits California, USGS says; no immediate reports of injuries",
         "en_summary": "The quake was the largest in the region since 2014."
-      }
-    },
-    "3": {
-      "topic": "Weston / Boston / Massachusetts",
-      "article": {
-        "title": "Gloucester police rescue man who was swept out to sea by wave",
-        "description": "The rescue operation took place along the Eastern Point breakwater, where the man was stranded after being swept away. The post Gloucester police rescue man who was swept out to sea by wave appeared first on Boston.com .",
-        "url": "https://www.boston.com/news/local-news/2026/11/29/gloucester-police-rescue-man-who-was-swept-out-to-sea-by-wave/",
-        "source": "Boston.com",
-        "published": "2026-11-29T23:15:22+00:00",
-        "image": "assets/news/910d5f594027f438c32984e6.webp",
-        "placeholder": false,
-        "topic": "Weston / Boston / Massachusetts"
-      },
-      "summary": {
-        "id": 3,
-        "zh_title": "格洛斯特警方救出被海浪卷走的男子",
-        "zh_summary": "救援行动发生在东点防波堤附近，该男子在被卷走后被困。",
-        "en_title": "Gloucester police rescue man who was swept out to sea by wave",
-        "en_summary": "The rescue operation took place along the Eastern Point breakwater, where the man was stranded after being swept away."
       }
     },
     "4": {
       "topic": "Weston / Boston / Massachusetts",
       "article": {
-        "title": "Woman, 65, hit and killed by car in Weymouth",
-        "description": "Shua Lin, of Weymouth, died the morning after the crash. The post Woman, 65, hit and killed by car in Weymouth appeared first on Boston.com .",
-        "url": "https://www.boston.com/news/local-news/2026/11/29/woman-65-hit-and-killed-by-car-in-weymouth/",
+        "title": "Alleging ‘anticompetitive schemes,’ Boston sues fire truck manufacturers",
+        "description": "Criticizing \"private greed,\" Mayor Michelle Wu blamed a private equity firm and major manufacturers for consolidating the fire truck market to drive up costs. The post Alleging ‘anticompetitive schemes,’ Boston sues fire truck manufacturers appeared first on Boston.com .",
+        "url": "https://www.boston.com/news/local-news/2026/11/30/alleging-anticompetitive-schemes-boston-sues-fire-truck-manufacturers/",
         "source": "Boston.com",
-        "published": "2026-11-29T21:58:25+00:00",
-        "image": "assets/news/9ca03d2f9fa28c3ac8690d4d.webp",
+        "published": "2026-11-30T19:49:04+00:00",
+        "image": "assets/news/034f5fc672649f0a896f45bd.webp",
         "placeholder": false,
         "topic": "Weston / Boston / Massachusetts"
       },
       "summary": {
         "id": 4,
-        "zh_title": "65岁女性在韦茅斯被车撞死",
-        "zh_summary": "韦茅斯的舒亚·林在事故发生后的早晨去世。",
-        "en_title": "Woman, 65, hit and killed by car in Weymouth",
-        "en_summary": "Shua Lin, of Weymouth, died the morning after the crash."
+        "zh_title": "波士顿起诉消防车制造商，指控反竞争行为",
+        "zh_summary": "波士顿市长批评私人贪婪，指责私募股权公司和主要制造商抬高消防车市场成本。",
+        "en_title": "Alleging ‘anticompetitive schemes,’ Boston sues fire truck manufacturers",
+        "en_summary": "Mayor Michelle Wu blamed a private equity firm and major manufacturers for consolidating the fire truck market."
       }
     },
     "5": {
       "topic": "Weston / Boston / Massachusetts",
       "article": {
-        "title": "Boat goes up in flames at Boston marina",
-        "description": "No injuries were reported. The post Boat goes up in flames at Boston marina appeared first on Boston.com .",
-        "url": "https://www.boston.com/news/local-news/2026/11/29/boat-goes-up-in-flames-at-boston-marina/",
+        "title": "Allston community leaders plan to restore vandalized mural",
+        "description": "Allston Village Main Streets, a local nonprofit that commissioned the mural in 2012, plans to restore the mural after it was covered in graffiti The post Allston community leaders plan to restore vandalized mural appeared first on Boston.com .",
+        "url": "https://www.boston.com/news/local-news/2026/11/30/allston-community-leaders-plan-to-restore-vandalized-mural/",
         "source": "Boston.com",
-        "published": "2026-11-29T21:36:50+00:00",
-        "image": "assets/news/7ab9e4fc60fa4d9d1f487d08.webp",
+        "published": "2026-12-01T03:17:27+00:00",
+        "image": "assets/news/df8d28d0d807bf102262dd76.webp",
         "placeholder": false,
         "topic": "Weston / Boston / Massachusetts"
       },
       "summary": {
         "id": 5,
-        "zh_title": "波士顿码头一艘船起火",
-        "zh_summary": "暂无人员伤亡报告。",
-        "en_title": "Boat goes up in flames at Boston marina",
-        "en_summary": "No injuries were reported."
+        "zh_title": "奥尔斯顿社区领导计划修复被破坏的壁画",
+        "zh_summary": "当地非营利组织计划在壁画被涂鸦后进行修复。",
+        "en_title": "Allston community leaders plan to restore vandalized mural",
+        "en_summary": "Allston Village Main Streets plans to restore the mural after it was covered in graffiti."
       }
     },
     "6": {
+      "topic": "World News / Global",
+      "article": {
+        "title": "Spain's conservative party wins election. And, Congress has 2 weeks to avoid shutdown",
+        "description": "Spain's current prime minister conceded shortly after polls closed and called Alberto Núñez Feijóo to congratulate him. And, Congress returns with less than two weeks to avoid a government shutdown.",
+        "url": "https://www.npr.org/2026/11/30/g-s1-156164/up-first-newsletter-congress-spain-elections-holiday-shopping",
+        "source": "NPR",
+        "published": "2026-11-30T12:20:11+00:00",
+        "image": "assets/news/f349c1e0b717edc812bec370.webp",
+        "placeholder": false,
+        "topic": "World News / Global"
+      },
+      "summary": {
+        "id": 6,
+        "zh_title": "西班牙保守党赢得选举，国会有两周时间避免停摆",
+        "zh_summary": "西班牙现任首相在投票结束后承认失败，并祝贺新当选的领导人。",
+        "en_title": "Spain's conservative party wins election. And, Congress has 2 weeks to avoid shutdown",
+        "en_summary": "Spain's current prime minister conceded shortly after polls closed."
+      }
+    },
+    "7": {
+      "topic": "World News / Global",
+      "article": {
+        "title": "U.S. warns new Chinese rules pose 'heightened risks' for businesses",
+        "description": "The warning came a day before scheduled testimony from Nvidia CEO Jensen Huang, whose recent turmoil has raised concerns about U.S. AI chip diversion to China.",
+        "url": "https://www.cnbc.com/2026/11/30/trump-china-business-risks-nvidia.html",
+        "source": "CNBC",
+        "published": "2026-11-30T22:02:52+00:00",
+        "image": "assets/news/f99ab6c099a3c2a264ddc3e5.jpg",
+        "placeholder": false,
+        "topic": "World News / Global"
+      },
+      "summary": {
+        "id": 7,
+        "zh_title": "美国警告新中国规则对企业构成“加剧风险”",
+        "zh_summary": "这一警告是在英伟达首席执行官即将作证前一天发出的。",
+        "en_title": "U.S. warns new Chinese rules pose 'heightened risks' for businesses",
+        "en_summary": "The warning came a day before scheduled testimony from Nvidia CEO Jensen Huang."
+      }
+    },
+    "8": {
+      "topic": "World News / Global",
+      "article": {
+        "title": "Anthropic has found a theoretical way to crack advanced encryption",
+        "description": "Experts say the attack poses no immediate risk to the public. But it reveals a potential vulnerability that some worry could eventually be exploited.",
+        "url": "https://www.npr.org/2026/11/30/nx-s1-6058206/anthropic-ai-lattice-advanced-encryption",
+        "source": "NPR",
+        "published": "2026-11-30T20:10:35+00:00",
+        "image": "assets/news/770dd733cf41b494077baaaf.webp",
+        "placeholder": false,
+        "topic": "World News / Global"
+      },
+      "summary": {
+        "id": 8,
+        "zh_title": "Anthropic发现破解高级加密的理论方法",
+        "zh_summary": "专家表示，这一攻击对公众没有立即风险，但揭示了潜在的脆弱性。",
+        "en_title": "Anthropic has found a theoretical way to crack advanced encryption",
+        "en_summary": "Experts say the attack poses no immediate risk to the public."
+      }
+    },
+    "9": {
+      "topic": "World News / Global",
+      "article": {
+        "title": "Nvidia names new compliance chief role reporting to Jensen Huang",
+        "description": "Nvidia said its new chief compliance officer will report directly to CEO Jensen Huang as the chipmaker strengthens oversight of export control.",
+        "url": "https://www.cnbc.com/2026/12/01/nvidia-jensen-huang-new-compliance-chief.html",
+        "source": "CNBC",
+        "published": "2026-12-01T02:39:40+00:00",
+        "image": "assets/news/f752affc22a9d78dd3e8da9a.jpg",
+        "placeholder": false,
+        "topic": "World News / Global"
+      },
+      "summary": {
+        "id": 9,
+        "zh_title": "英伟达任命新合规负责人，向詹森·黄汇报",
+        "zh_summary": "英伟达表示其新任首席合规官将直接向首席执行官汇报。",
+        "en_title": "Nvidia names new compliance chief role reporting to Jensen Huang",
+        "en_summary": "Nvidia said its new chief compliance officer will report directly to CEO Jensen Huang."
+      }
+    },
+    "10": {
+      "topic": "World News / Global",
+      "article": {
+        "title": "These identical twins are making history, with one replacing the other in Congress",
+        "description": "In January, Texas GOP Rep.-elect Trever Nehls will be sworn into the seat now held by his identical twin brother, Republican Rep. Troy Nehls.",
+        "url": "https://www.npr.org/2026/11/30/nx-s1-6043189/trever-nehls-troy-nehls-congress-twins",
+        "source": "NPR",
+        "published": "2026-11-30T20:45:23+00:00",
+        "image": "assets/news/89b9957371b1c96e4c87565c.webp",
+        "placeholder": false,
+        "topic": "World News / Global"
+      },
+      "summary": {
+        "id": 10,
+        "zh_title": "这对同卵双胞胎在国会历史上互换位置",
+        "zh_summary": "德克萨斯州共和党新当选的代表将宣誓就职于其同卵双胞胎兄弟目前担任的席位。",
+        "en_title": "These identical twins are making history, with one replacing the other in Congress",
+        "en_summary": "Texas GOP Rep.-elect Trever Nehls will be sworn into the seat now held by his identical twin brother."
+      }
+    },
+    "11": {
+      "topic": "World News / Global",
+      "article": {
+        "title": "Obamacare subsidies could return in 2027 as Democrats take Congress",
+        "description": "Democratic party leaders have signaled that they want to restore enhanced Obamacare subsidies. Experts said they might succeed.",
+        "url": "https://www.cnbc.com/2026/11/30/obamacare-aca-subsidies-democrats-trump-republicans-2027.html",
+        "source": "CNBC",
+        "published": "2026-11-30T18:26:38+00:00",
+        "image": "assets/news/379cdfce5a9732e5b9c67ac3.jpg",
+        "placeholder": false,
+        "topic": "World News / Global"
+      },
+      "summary": {
+        "id": 11,
+        "zh_title": "奥巴马医保补贴可能在2027年恢复，民主党掌控国会",
+        "zh_summary": "民主党领导人表示希望恢复增强的奥巴马医保补贴。",
+        "en_title": "Obamacare subsidies could return in 2027 as Democrats take Congress",
+        "en_summary": "Democratic party leaders have signaled that they want to restore enhanced Obamacare subsidies."
+      }
+    },
+    "12": {
+      "topic": "World News / Global",
+      "article": {
+        "title": "Mike Khouw: Costco has returned more than 700% in the past 10 years. I’m buying it into next week’s earnings",
+        "description": "Costco shares are historically expensive as they head into earnings. But options are comparatively cheap.",
+        "url": "https://www.cnbc.com/2026/11/30/costco-has-returned-more-than-700percent-in-the-past-10-years-mike-khouw-is-buying-it.html",
+        "source": "CNBC",
+        "published": "2026-11-30T17:37:30+00:00",
+        "image": "assets/news/4716826d33425ddb533351fd.jpg",
+        "placeholder": false,
+        "topic": "World News / Global"
+      },
+      "summary": {
+        "id": 12,
+        "zh_title": "迈克·库霍：好市多在过去10年中回报超过700%。我将购买它以迎接下周的财报",
+        "zh_summary": "好市多的股票在财报发布前历史上价格昂贵，但期权相对便宜。",
+        "en_title": "Mike Khouw: Costco has returned more than 700% in the past 10 years. I’m buying it into next week’s earnings",
+        "en_summary": "Costco shares are historically expensive as they head into earnings."
+      }
+    },
+    "13": {
+      "topic": "World News / Global",
+      "article": {
+        "title": "What does a Senate majority leader actually do anyway?",
+        "description": "As Senate Democrats continue to debate who's best to lead them when they take control of the chamber in January, here's a look at what that job actually entails.",
+        "url": "https://www.npr.org/2026/11/30/nx-s1-6045928/senate-majority-leader-chuck-schumer-chris-van-hollen",
+        "source": "NPR",
+        "published": "2026-11-30T17:00:38+00:00",
+        "image": "assets/news/49028e71ce4a1609dc479e8f.webp",
+        "placeholder": false,
+        "topic": "World News / Global"
+      },
+      "summary": {
+        "id": 13,
+        "zh_title": "参议院多数党领袖到底做什么？",
+        "zh_summary": "随着参议院民主党继续讨论谁最适合领导他们，这里是该职位的实际职责。",
+        "en_title": "What does a Senate majority leader actually do anyway?",
+        "en_summary": "Here's a look at what that job actually entails."
+      }
+    },
+    "14": {
+      "topic": "World News / Global",
+      "article": {
+        "title": "The Supreme Court case that could change America's gun laws",
+        "description": "The Supreme Court this week is hearing arguments testing what — if any — power states have to make their own judgments about semi-automatic weapons.",
+        "url": "https://www.npr.org/2026/11/30/g-s1-155272/supreme-court-gun-laws",
+        "source": "NPR",
+        "published": "2026-11-30T13:38:52+00:00",
+        "image": "assets/news/813949e16c85d74f1590e5f1.webp",
+        "placeholder": false,
+        "topic": "World News / Global"
+      },
+      "summary": {
+        "id": 14,
+        "zh_title": "可能改变美国枪支法律的最高法院案件",
+        "zh_summary": "最高法院本周正在听取关于各州是否有权自行判断半自动武器的辩论。",
+        "en_title": "The Supreme Court case that could change America's gun laws",
+        "en_summary": "The Supreme Court this week is hearing arguments testing what power states have regarding semi-automatic weapons."
+      }
+    },
+    "15": {
       "topic": "World News / Global",
       "article": {
         "title": "Elon Musk's Starlink used in Iran attacks on U.S.: Washington Post",
@@ -114,191 +294,11 @@
         "topic": "World News / Global"
       },
       "summary": {
-        "id": 6,
-        "zh_title": "华盛顿邮报：埃隆·马斯克的星链在伊朗攻击美国中被使用",
-        "zh_summary": "报告称，马斯克得知星链被未经授权使用后非常愤怒。",
-        "en_title": "Elon Musk's Starlink used in Iran attacks on U.S.: Washington Post",
-        "en_summary": "Elon Musk became enraged upon learning of two unauthorized uses of Starlink that his team concluded were related to the Iran war."
-      }
-    },
-    "7": {
-      "topic": "World News / Global",
-      "article": {
-        "title": "Spain's Sanchez concedes defeat in election that could pull Madrid closer to Trump’s Washington",
-        "description": "Polls closed on Sunday for a snap election in Spain that could bring socialist Prime Minister Pedro Sánchez's eight years in power to an end.",
-        "url": "https://www.cnbc.com/2026/11/27/spain-election-trump-sanchez.html",
-        "source": "CNBC",
-        "published": "2026-11-29T22:26:45+00:00",
-        "image": "assets/news/fa4d449d8482d1ac7df1a413.jpg",
-        "placeholder": false,
-        "topic": "World News / Global"
-      },
-      "summary": {
-        "id": 7,
-        "zh_title": "西班牙的桑切斯承认在选举中失败",
-        "zh_summary": "西班牙的快选投票结束，可能结束社会党总理佩德罗·桑切斯八年的执政。",
-        "en_title": "Spain's Sanchez concedes defeat in election that could pull Madrid closer to Trump’s Washington",
-        "en_summary": "Polls closed on Sunday for a snap election in Spain that could bring socialist Prime Minister Pedro Sánchez's eight years in power to an end."
-      }
-    },
-    "8": {
-      "topic": "World News / Global",
-      "article": {
-        "title": "SPAIN ELECTIONS",
-        "description": "A far-right party is poised to play a key role in deciding who controls Spain's government following what many see as the most contentious election in recent memory.",
-        "url": "https://www.npr.org/2026/11/29/nx-s1-6054932/spain-elections",
-        "source": "NPR",
-        "published": "2026-11-29T22:23:49+00:00",
-        "image": "assets/news/fd469057e03db00e45979793.jpg",
-        "placeholder": false,
-        "topic": "World News / Global"
-      },
-      "summary": {
-        "id": 8,
-        "zh_title": "西班牙选举",
-        "zh_summary": "一个极右翼政党可能在决定西班牙政府控制权方面发挥关键作用。",
-        "en_title": "SPAIN ELECTIONS",
-        "en_summary": "A far-right party is poised to play a key role in deciding who controls Spain's government."
-      }
-    },
-    "9": {
-      "topic": "World News / Global",
-      "article": {
-        "title": "Why Friday's market rally, which even lifted Nvidia, looks like a turning point",
-        "description": "A couple of things happened that should make you think twice about the doom and gloom that brought us to this place.",
-        "url": "https://www.cnbc.com/investingclub/2026/11/29/jim-cramer-why-fridays-market-rally-which-even-lifted-nvidia-looks-like-a-turning-point.html",
-        "source": "CNBC",
-        "published": "2026-11-29T21:37:56+00:00",
-        "image": "assets/news/a14e7fd6ac063ee84c4fd54f.jpg",
-        "placeholder": false,
-        "topic": "World News / Global"
-      },
-      "summary": {
-        "id": 9,
-        "zh_title": "为什么周五的市场反弹看起来像是一个转折点",
-        "zh_summary": "一些事情发生了，应该让你重新思考导致我们走到这一步的悲观情绪。",
-        "en_title": "Why Friday's market rally, which even lifted Nvidia, looks like a turning point",
-        "en_summary": "A couple of things happened that should make you think twice about the doom and gloom that brought us to this place."
-      }
-    },
-    "10": {
-      "topic": "World News / Global",
-      "article": {
-        "title": "Pakistan to send troops to Saudi Arabia to bolster defenses following Houthi attacks",
-        "description": "Pakistan's military announced Sunday that it will send troops to help strengthen Saudi Arabia's defenses amid relentless attacks by Yemen's Iran-backed Houthi rebels.",
-        "url": "https://www.npr.org/2026/11/29/nx-s1-6057111/pakistan-to-send-troops-to-saudi-arabia-to-bolster-defenses-following-houthi-attacks",
-        "source": "NPR",
-        "published": "2026-11-29T11:29:44+00:00",
-        "image": "assets/news/c4e3c034449f18d00820a51e.webp",
-        "placeholder": false,
-        "topic": "World News / Global"
-      },
-      "summary": {
-        "id": 10,
-        "zh_title": "巴基斯坦将派兵增援沙特阿拉伯防御",
-        "zh_summary": "巴基斯坦军方宣布将派兵以加强沙特阿拉伯的防御，因也门胡塞叛军的持续攻击。",
-        "en_title": "Pakistan to send troops to Saudi Arabia to bolster defenses following Houthi attacks",
-        "en_summary": "Pakistan's military announced Sunday that it will send troops to help strengthen Saudi Arabia's defenses amid relentless attacks by Yemen's Iran-backed Houthi rebels."
-      }
-    },
-    "11": {
-      "topic": "World News / Global",
-      "article": {
-        "title": "5 ways states could expand voting access after Democrats' election gains",
-        "description": "Democratic wins in states like Arizona, Pennsylvania and Wisconsin could usher in efforts to expand voting rights and ballot access across the country.",
-        "url": "https://www.npr.org/2026/11/29/nx-s1-6047662/state-voting-changes-democrats",
-        "source": "NPR",
-        "published": "2026-11-29T10:00:00+00:00",
-        "image": "assets/news/f54af1210d4e6fcfa3145080.webp",
-        "placeholder": false,
-        "topic": "World News / Global"
-      },
-      "summary": {
-        "id": 11,
-        "zh_title": "民主党在选举中获胜后，州政府扩展投票权的五种方式",
-        "zh_summary": "在亚利桑那州、宾夕法尼亚州和威斯康星州等地的民主党胜利可能会推动全国范围内的投票权和选票获取的扩展努力。",
-        "en_title": "5 ways states could expand voting access after Democrats' election gains",
-        "en_summary": "Democratic wins in states like Arizona, Pennsylvania and Wisconsin could usher in efforts to expand voting rights and ballot access across the country."
-      }
-    },
-    "12": {
-      "topic": "World News / Global",
-      "article": {
-        "title": "Spaniards vote in contentious election that could see far-right gains",
-        "description": "Embattled left-wing Prime Minister Pedro Sánchez is fighting for his political survival.",
-        "url": "https://www.npr.org/2026/11/29/nx-s1-6054116/spain-vote-election-far-right-gains-sanchez",
-        "source": "NPR",
-        "published": "2026-11-29T09:38:16+00:00",
-        "image": "assets/news/a035cb1ef2f6f2dc1b3c7125.webp",
-        "placeholder": false,
-        "topic": "World News / Global"
-      },
-      "summary": {
-        "id": 12,
-        "zh_title": "西班牙人在有争议的选举中投票，可能会看到极右翼的崛起",
-        "zh_summary": "面临困境的左翼总理佩德罗·桑切斯正在为他的政治生存而战。",
-        "en_title": "Spaniards vote in contentious election that could see far-right gains",
-        "en_summary": "Embattled left-wing Prime Minister Pedro Sánchez is fighting for his political survival."
-      }
-    },
-    "13": {
-      "topic": "World News / Global",
-      "article": {
-        "title": "Thanksgiving storm batters East Coast. And, Black Friday sales to hit record levels",
-        "description": "A powerful storm knocked out power for nearly 1 million customers and flooded streets. And, experts predict inflation will not dampen American spending for the holidays",
-        "url": "https://www.npr.org/2026/11/27/g-s1-156004/up-first-newsletter-thanksgiving-storm-black-friday-shopping-asylum-supreme-court",
-        "source": "NPR",
-        "published": "2026-11-27T11:59:02+00:00",
-        "image": "assets/news/29c367b5df2b50796477de3f.webp",
-        "placeholder": false,
-        "topic": "World News / Global"
-      },
-      "summary": {
-        "id": 13,
-        "zh_title": "感恩节风暴袭击东海岸，黑色星期五销售将创纪录",
-        "zh_summary": "一场强风暴导致近100万用户停电并淹没街道，专家预测通货膨胀不会抑制美国的节日消费。",
-        "en_title": "Thanksgiving storm batters East Coast. And, Black Friday sales to hit record levels",
-        "en_summary": "A powerful storm knocked out power for nearly 1 million customers and flooded streets."
-      }
-    },
-    "14": {
-      "topic": "World News / Global",
-      "article": {
-        "title": "Billions on the line for Berkshire utility as Oregon's high court reviews wildfire claims",
-        "description": "Berkshire Hathaway's PacifiCorp and attorneys for thousands of plaintiffs are welcoming a decision by Oregon's Supreme Court to widen its review of a 2023 lower court trial in which a jury awarded more than one billion in damages over four wildfires in 2020.",
-        "url": "https://www.cnbc.com/2026/11/28/berkshire-utility-wildfire-claims.html",
-        "source": "CNBC",
-        "published": "2026-11-28T13:46:46+00:00",
-        "image": "assets/news/2b765173305242be089dcb37.jpg",
-        "placeholder": false,
-        "topic": "World News / Global"
-      },
-      "summary": {
-        "id": 14,
-        "zh_title": "伯克希尔公用事业公司面临数十亿索赔，俄勒冈州最高法院审查火灾索赔",
-        "zh_summary": "伯克希尔哈撒韦的PacifiCorp及数千名原告的律师欢迎俄勒冈州最高法院扩大对2023年下级法院审判的审查。",
-        "en_title": "Billions on the line for Berkshire utility as Oregon's high court reviews wildfire claims",
-        "en_summary": "Berkshire Hathaway's PacifiCorp and attorneys for thousands of plaintiffs are welcoming a decision by Oregon's Supreme Court to widen its review of a 2023 lower court trial."
-      }
-    },
-    "15": {
-      "topic": "World News / Global",
-      "article": {
-        "title": "Gov. Gavin Newsom took on homelessness. As he exits, California's crisis remains",
-        "description": "The Democratic governor of California — and likely White House hopeful — tried to tackle homelessness. His ambitious agenda moved thousands of people indoors, yet the crisis has gotten worse.",
-        "url": "https://www.npr.org/2026/11/29/nx-s1-6053126/gov-gavin-newsom-homelessness-californias-crisis",
-        "source": "NPR",
-        "published": "2026-11-29T12:00:00+00:00",
-        "image": "assets/news/0bfed94ff63be0bb6e0ca3f8.webp",
-        "placeholder": false,
-        "topic": "World News / Global"
-      },
-      "summary": {
         "id": 15,
-        "zh_title": "加州州长纽森应对无家可归问题，危机依然存在",
-        "zh_summary": "加州民主党州长试图解决无家可归问题，尽管他的雄心勃勃的议程使数千人得以安置，但危机却愈演愈烈。",
-        "en_title": "Gov. Gavin Newsom took on homelessness. As he exits, California's crisis remains",
-        "en_summary": "The Democratic governor of California — and likely White House hopeful — tried to tackle homelessness."
+        "zh_title": "埃隆·马斯克的Starlink在伊朗对美国的攻击中被使用：华盛顿邮报",
+        "zh_summary": "报告称，马斯克在得知Starlink被未经授权使用后愤怒不已。",
+        "en_title": "Elon Musk's Starlink used in Iran attacks on U.S.: Washington Post",
+        "en_summary": "Elon Musk became enraged upon learning of two unauthorized uses of Starlink."
       }
     }
   }
