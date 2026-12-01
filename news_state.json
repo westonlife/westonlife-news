@@ -76,7 +76,7 @@
       "summary": {
         "id": 4,
         "zh_title": "波士顿起诉消防车制造商，指控反竞争行为",
-        "zh_summary": "波士顿市长批评私人贪婪，指责私募股权公司和主要制造商抬高消防车市场成本。",
+        "zh_summary": "波士顿市长批评私人贪婪，指责私募股权公司和主要制造商。",
         "en_title": "Alleging ‘anticompetitive schemes,’ Boston sues fire truck manufacturers",
         "en_summary": "Mayor Michelle Wu blamed a private equity firm and major manufacturers for consolidating the fire truck market."
       }
@@ -118,7 +118,7 @@
         "zh_title": "西班牙保守党赢得选举，国会有两周时间避免停摆",
         "zh_summary": "西班牙现任首相在投票结束后承认失败，并祝贺新当选的领导人。",
         "en_title": "Spain's conservative party wins election. And, Congress has 2 weeks to avoid shutdown",
-        "en_summary": "Spain's current prime minister conceded shortly after polls closed."
+        "en_summary": "Spain's current prime minister conceded shortly after polls closed and congratulated Alberto Núñez Feijóo."
       }
     },
     "7": {
@@ -135,7 +135,7 @@
       },
       "summary": {
         "id": 7,
-        "zh_title": "美国警告新中国规则对企业构成“加剧风险”",
+        "zh_title": "美国警告新的中国规则对企业构成“加剧风险”",
         "zh_summary": "这一警告是在英伟达首席执行官即将作证前一天发出的。",
         "en_title": "U.S. warns new Chinese rules pose 'heightened risks' for businesses",
         "en_summary": "The warning came a day before scheduled testimony from Nvidia CEO Jensen Huang."
@@ -155,10 +155,10 @@
       },
       "summary": {
         "id": 8,
-        "zh_title": "Anthropic发现破解高级加密的理论方法",
-        "zh_summary": "专家表示，这一攻击对公众没有立即风险，但揭示了潜在的脆弱性。",
+        "zh_title": "Anthropic找到破解高级加密的理论方法",
+        "zh_summary": "专家表示，该攻击对公众没有立即风险，但揭示了潜在的脆弱性。",
         "en_title": "Anthropic has found a theoretical way to crack advanced encryption",
-        "en_summary": "Experts say the attack poses no immediate risk to the public."
+        "en_summary": "Experts say the attack poses no immediate risk to the public but reveals a potential vulnerability."
       }
     },
     "9": {
@@ -175,8 +175,8 @@
       },
       "summary": {
         "id": 9,
-        "zh_title": "英伟达任命新合规负责人，向詹森·黄汇报",
-        "zh_summary": "英伟达表示其新任首席合规官将直接向首席执行官汇报。",
+        "zh_title": "英伟达任命新的合规首席，向詹森·黄汇报",
+        "zh_summary": "英伟达表示其新的首席合规官将直接向首席执行官汇报。",
         "en_title": "Nvidia names new compliance chief role reporting to Jensen Huang",
         "en_summary": "Nvidia said its new chief compliance officer will report directly to CEO Jensen Huang."
       }
@@ -196,7 +196,7 @@
       "summary": {
         "id": 10,
         "zh_title": "这对同卵双胞胎在国会历史上互换位置",
-        "zh_summary": "德克萨斯州共和党新当选的代表将宣誓就职于其同卵双胞胎兄弟目前担任的席位。",
+        "zh_summary": "德克萨斯州共和党新当选的代表将在其同卵双胞胎兄弟的席位上宣誓就职。",
         "en_title": "These identical twins are making history, with one replacing the other in Congress",
         "en_summary": "Texas GOP Rep.-elect Trever Nehls will be sworn into the seat now held by his identical twin brother."
       }
@@ -235,7 +235,7 @@
       },
       "summary": {
         "id": 12,
-        "zh_title": "迈克·库霍：好市多在过去10年中回报超过700%。我将购买它以迎接下周的财报",
+        "zh_title": "迈克·库霍：好市多在过去10年中回报超过700%。我将在下周的财报中购买",
         "zh_summary": "好市多的股票在财报发布前历史上价格昂贵，但期权相对便宜。",
         "en_title": "Mike Khouw: Costco has returned more than 700% in the past 10 years. I’m buying it into next week’s earnings",
         "en_summary": "Costco shares are historically expensive as they head into earnings."
@@ -256,9 +256,9 @@
       "summary": {
         "id": 13,
         "zh_title": "参议院多数党领袖到底做什么？",
-        "zh_summary": "随着参议院民主党继续讨论谁最适合领导他们，这里是该职位的实际职责。",
+        "zh_summary": "随着参议院民主党继续讨论谁最适合领导他们，这里介绍了该职位的实际职责。",
         "en_title": "What does a Senate majority leader actually do anyway?",
-        "en_summary": "Here's a look at what that job actually entails."
+        "en_summary": "As Senate Democrats continue to debate who's best to lead them, here's a look at what that job actually entails."
       }
     },
     "14": {
@@ -296,9 +296,9 @@
       "summary": {
         "id": 15,
         "zh_title": "埃隆·马斯克的Starlink在伊朗对美国的攻击中被使用：华盛顿邮报",
-        "zh_summary": "报告称，马斯克在得知Starlink被未经授权使用后愤怒不已。",
+        "zh_summary": "马斯克在得知Starlink被未经授权使用后感到愤怒。",
         "en_title": "Elon Musk's Starlink used in Iran attacks on U.S.: Washington Post",
-        "en_summary": "Elon Musk became enraged upon learning of two unauthorized uses of Starlink."
+        "en_summary": "Elon Musk became enraged upon learning of two unauthorized uses of Starlink related to the Iran war."
       }
     }
   }
