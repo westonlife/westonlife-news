@@ -4,6 +4,26 @@
     "1": {
       "topic": "Weston / Boston / Massachusetts",
       "article": {
+        "title": "62-Acre Development Site Back on Market in Weston",
+        "description": "After a senior housing development plan stalled, a 62-acre parcel in Weston is being marketed for sale as suitable for a variety of options including single-family homes.",
+        "url": "https://bankerandtradesman.com/62-acre-development-site-back-on-market-in-weston/",
+        "source": "Banker & Tradesman Massachusetts",
+        "published": "2026-12-02T16:10:41+00:00",
+        "image": "assets/news/43aaec18e43723d83ecf48af.webp",
+        "placeholder": false,
+        "topic": "Weston / Boston / Massachusetts"
+      },
+      "summary": {
+        "id": 1,
+        "zh_title": "西顿62英亩开发用地重新上市",
+        "zh_summary": "在老年住房开发计划停滞后，西顿的一块62英亩土地被重新推向市场，适合多种选择，包括独栋住宅。",
+        "en_title": "62-Acre Development Site Back on Market in Weston",
+        "en_summary": "After a senior housing development plan stalled, a 62-acre parcel in Weston is being marketed for sale as suitable for a variety of options including single-family homes."
+      }
+    },
+    "2": {
+      "topic": "Weston / Boston / Massachusetts",
+      "article": {
         "title": "Chihuahua attacked and killed by other dog in Randolph, owner says",
         "description": "The pitbull was euthanized following the attack, the victim's owner said. The post Chihuahua attacked and killed by other dog in Randolph, owner says appeared first on Boston.com .",
         "url": "https://www.boston.com/news/local-news/2026/12/01/chihuahua-attacked-and-killed-by-other-dog-in-randolph-owner-says/",
@@ -14,14 +34,14 @@
         "topic": "Weston / Boston / Massachusetts"
       },
       "summary": {
-        "id": 1,
-        "zh_title": "拉德福德的吉娃娃被其他狗攻击致死，主人称",
-        "zh_summary": "主人表示，攻击后这只斗牛犬被安乐死。",
+        "id": 2,
+        "zh_title": "拉纳道夫一只吉娃娃被其他狗攻击致死，主人称",
+        "zh_summary": "受害者的主人表示，攻击后的斗牛犬被安乐死。",
         "en_title": "Chihuahua attacked and killed by other dog in Randolph, owner says",
-        "en_summary": "The owner stated that the pitbull was euthanized following the attack."
+        "en_summary": "The pitbull was euthanized following the attack, the victim's owner said."
       }
     },
-    "2": {
+    "3": {
       "topic": "Weston / Boston / Massachusetts",
       "article": {
         "title": "Warren Buffett, Berkshire Hathaway’s ‘Oracle of Omaha’ and billionaire philanthropist, dies at 96",
@@ -34,71 +54,51 @@
         "topic": "Weston / Boston / Massachusetts"
       },
       "summary": {
-        "id": 2,
-        "zh_title": "沃伦·巴菲特，伯克希尔·哈撒韦的‘奥马哈神谕’，享年96岁",
-        "zh_summary": "巴菲特已捐赠至少660亿美元的股票，并计划将其余股票分配给慈善机构。",
+        "id": 3,
+        "zh_title": "沃伦·巴菲特，伯克希尔·哈撒韦的“奥马哈神谕者”和亿万富翁慈善家，去世，享年96岁",
+        "zh_summary": "巴菲特已捐赠至少660亿美元的股票，并计划将他在伯克希尔·哈撒韦的所有剩余股票分配给他的三个孩子用于慈善。",
         "en_title": "Warren Buffett, Berkshire Hathaway’s ‘Oracle of Omaha’ and billionaire philanthropist, dies at 96",
         "en_summary": "Buffett had given away at least $66 billion worth of stock and left plans for his three kids to distribute to charity all his remaining stock in Berkshire Hathaway."
-      }
-    },
-    "3": {
-      "topic": "Weston / Boston / Massachusetts",
-      "article": {
-        "title": "Cyber Monday could set a daily online spending record as shoppers try to snag more discounts",
-        "description": "Cyber Monday can bring some of the season’s deepest online discounts, especially on consumer electronics such as gaming consoles, smartphones, TVs, and other devices, said Vivek Pandya, Adobe's director of digital insights. The post Cyber Monday could set a daily online spending record as shoppers try to snag more discounts appeared first on Boston.com .",
-        "url": "https://www.boston.com/news/business/2026/11/30/cyber-monday-could-set-a-daily-online-spending-record-as-shoppers-try-to-snag-more-discounts/",
-        "source": "Boston.com",
-        "published": "2026-11-30T21:15:57+00:00",
-        "image": "assets/news/049f6a482a07a97bce2d4c4e.webp",
-        "placeholder": false,
-        "topic": "Weston / Boston / Massachusetts"
-      },
-      "summary": {
-        "id": 3,
-        "zh_title": "网络星期一可能创下每日在线消费记录，购物者争抢更多折扣",
-        "zh_summary": "网络星期一带来深度在线折扣，尤其是在消费电子产品上。",
-        "en_title": "Cyber Monday could set a daily online spending record as shoppers try to snag more discounts",
-        "en_summary": "Cyber Monday can bring some of the season’s deepest online discounts, especially on consumer electronics."
       }
     },
     "4": {
       "topic": "Weston / Boston / Massachusetts",
       "article": {
-        "title": "How do the Bruins move forward without David Pastrnak, Elias Lindholm?",
-        "description": "The Bruins will likely hand more reps to youngsters like James Hagens and Matt Poitras with Pastrnak and Lindholm on the mend. The post How do the Bruins move forward without David Pastrnak, Elias Lindholm? appeared first on Boston.com .",
-        "url": "https://www.boston.com/sports/boston-bruins/2026/11/30/boston-bruins-injury-update-nhl-hockey-james-hagens-pastrnak-david-elias-lindholm/",
+        "title": "A Mass. senator said he was helping his wife’s doggie doula business. Then investigators searched their home.",
+        "description": "Eight months before he strolled to reelection, state Senator Adam Gómez was looking to find a “forever home” for a trio of French bulldog puppies. The weeks-old pups were microchipped, vaccinated, and “certified,” the Springfield Democrat posted in March on social media. “You’re not gonna get a better French Bulldog than at Hampden County Doggie […] The post A Mass. senator said he was helping his wife’s doggie doula business. Then investigators searched their home. appeared first on Boston.com",
+        "url": "https://www.boston.com/news/the-boston-globe/2026/12/02/a-mass-senator-said-he-was-helping-his-wifes-doggie-doula-business-then-investigators-searched-their-home/",
         "source": "Boston.com",
-        "published": "2026-11-30T21:03:13+00:00",
-        "image": "assets/news/37bfe645570675f7c0ee37aa.webp",
+        "published": "2026-12-02T15:23:00+00:00",
+        "image": "assets/news/aafb41f4487704e5e1facf91.webp",
         "placeholder": false,
         "topic": "Weston / Boston / Massachusetts"
       },
       "summary": {
         "id": 4,
-        "zh_title": "布鲁因斯如何在没有大卫·帕斯特纳克和埃利亚斯·林德霍尔姆的情况下前进？",
-        "zh_summary": "布鲁因斯可能会让年轻球员获得更多机会。",
-        "en_title": "How do the Bruins move forward without David Pastrnak, Elias Lindholm?",
-        "en_summary": "The Bruins will likely hand more reps to youngsters with Pastrnak and Lindholm on the mend."
+        "zh_title": "马萨诸塞州参议员称他在帮助妻子的狗狗助产士业务，随后调查人员搜查了他们的家",
+        "zh_summary": "在他走向连任的八个月前，州参议员亚当·戈麦斯正在寻找三只法国斗牛犬幼犬的“永久家园”。",
+        "en_title": "A Mass. senator said he was helping his wife’s doggie doula business. Then investigators searched their home.",
+        "en_summary": "Eight months before he strolled to reelection, state Senator Adam Gómez was looking to find a “forever home” for a trio of French bulldog puppies."
       }
     },
     "5": {
       "topic": "Weston / Boston / Massachusetts",
       "article": {
-        "title": "Rep. Ayanna Pressley hospitalized for ‘debilitating head pain,’ her office says",
-        "description": "The congresswoman was cared for by congressional staff while waiting for EMTs to arrive, then transported to the hospital \"out of an abundance of caution,\" her spokesperson said. The post Rep. Ayanna Pressley hospitalized for ‘debilitating head pain,’ her office says appeared first on Boston.com .",
-        "url": "https://www.boston.com/news/politics/2026/12/01/rep-ayanna-pressley-hospitalized-for-debilitating-head-pain-her-office-says/",
+        "title": "Rep. Ayanna Pressley’s office releases updated statement on her hospitalization",
+        "description": "The congresswoman has been released from the hospital and is expected to make a full recovery, according to the Wednesday statement. The post Rep. Ayanna Pressley’s office releases updated statement on her hospitalization appeared first on Boston.com .",
+        "url": "https://www.boston.com/news/politics/2026/12/02/rep-ayanna-pressleys-office-releases-updated-statement-on-her-hospitalization/",
         "source": "Boston.com",
-        "published": "2026-12-02T03:09:59+00:00",
-        "image": "assets/news/a269037cad8621ee97af50a0.webp",
+        "published": "2026-12-02T14:23:48+00:00",
+        "image": "assets/news/ce2414989c9aca2b1c1b5953.webp",
         "placeholder": false,
         "topic": "Weston / Boston / Massachusetts"
       },
       "summary": {
         "id": 5,
-        "zh_title": "众议员阿扬娜·普雷斯利因‘严重头痛’住院，她的办公室称",
-        "zh_summary": "这位国会议员在等待急救人员到达时得到了国会工作人员的照顾。",
-        "en_title": "Rep. Ayanna Pressley hospitalized for ‘debilitating head pain,’ her office says",
-        "en_summary": "The congresswoman was cared for by congressional staff while waiting for EMTs to arrive."
+        "zh_title": "艾安娜·普雷斯利代表的办公室发布关于她住院的最新声明",
+        "zh_summary": "根据周三的声明，这位国会议员已出院，预计将完全康复。",
+        "en_title": "Rep. Ayanna Pressley’s office releases updated statement on her hospitalization",
+        "en_summary": "The congresswoman has been released from the hospital and is expected to make a full recovery, according to the Wednesday statement."
       }
     },
     "6": {
@@ -115,7 +115,7 @@
       },
       "summary": {
         "id": 6,
-        "zh_title": "欧元区通胀从三年高点回落——但加息仍在逼近",
+        "zh_title": "欧元区通胀从三年高点回落，但加息仍在逼近",
         "zh_summary": "欧洲受到与伊朗战争和持续的俄乌战争相关的能源价格冲击的严重影响。",
         "en_title": "Euro zone inflation eases from three-year high — but rate hike still looms",
         "en_summary": "Europe has been hit hard by an energy price shock tied to the Iran war and the ongoing Russia-Ukraine war."
@@ -124,27 +124,27 @@
     "7": {
       "topic": "World News / Global",
       "article": {
-        "title": "Takeaways from Nvidia CEO's closed-door questioning. And, remembering Warren Buffett",
-        "description": "Lawmakers questioning Nvidia's Jensen Huang said the testimony left them with more questions than it answered. And, Warren Buffett died at the age of 96 after decades of running Berkshire Hathaway.",
-        "url": "https://www.npr.org/2026/12/02/g-s1-156566/up-first-newsletter-jensen-huang-california-storms-warren-buffett-senate-majority-leader",
-        "source": "NPR",
-        "published": "2026-12-02T12:06:30+00:00",
-        "image": "assets/news/de507c1eb31d79f2c2324dcf.webp",
+        "title": "Nvidia counsel Teter sits for Capitol Hill grilling as lawmakers probe Huang spy scandal",
+        "description": "Congress continues its investigation into Nvidia and CEO Jensen Huang, as the company's general counsel Tim Teter answers questions from House members.",
+        "url": "https://www.cnbc.com/2026/12/02/jensen-huang-nvidia-tim-teter-congress.html",
+        "source": "CNBC",
+        "published": "2026-12-02T16:56:56+00:00",
+        "image": "assets/news/92f50b798d8cfe07dd638690.jpg",
         "placeholder": false,
         "topic": "World News / Global"
       },
       "summary": {
         "id": 7,
-        "zh_title": "英伟达首席执行官闭门质询的要点，以及怀念沃伦·巴菲特",
-        "zh_summary": "立法者表示，英伟达首席执行官的证词留下了更多问题。",
-        "en_title": "Takeaways from Nvidia CEO's closed-door questioning. And, remembering Warren Buffett",
-        "en_summary": "Lawmakers questioning Nvidia's Jensen Huang said the testimony left them with more questions than it answered."
+        "zh_title": "英伟达律师蒂特在国会山接受质询，立法者调查黄仁勋间谍丑闻",
+        "zh_summary": "国会继续对英伟达及其首席执行官黄仁勋进行调查，公司的总法律顾问蒂姆·蒂特回答众议员的问题。",
+        "en_title": "Nvidia counsel Teter sits for Capitol Hill grilling as lawmakers probe Huang spy scandal",
+        "en_summary": "Congress continues its investigation into Nvidia and CEO Jensen Huang, as the company's general counsel Tim Teter answers questions from House members."
       }
     },
     "8": {
       "topic": "World News / Global",
       "article": {
-        "title": "Supreme Court  tackles its latest gun controversy in test of AR-15-style weapon bans",
+        "title": "Supreme Court  tackles its latest gun controversy in test of AR-15-style weapons bans",
         "description": "The Supreme Court hears arguments Wednesday in a major gun case that also assesses states' rights.",
         "url": "https://www.npr.org/2026/12/02/nx-s1-6037796/supreme-court-ar-15-semi-automatic-weapon-ban",
         "source": "NPR",
@@ -156,8 +156,8 @@
       "summary": {
         "id": 8,
         "zh_title": "最高法院处理最新枪支争议，测试AR-15风格武器禁令",
-        "zh_summary": "最高法院将在周三听取一起重大枪支案件的辩论。",
-        "en_title": "Supreme Court tackles its latest gun controversy in test of AR-15-style weapon bans",
+        "zh_summary": "最高法院周三听取一起重大枪支案件的辩论，该案件还评估各州的权利。",
+        "en_title": "Supreme Court tackles its latest gun controversy in test of AR-15-style weapons bans",
         "en_summary": "The Supreme Court hears arguments Wednesday in a major gun case that also assesses states' rights."
       }
     },
@@ -176,7 +176,7 @@
       "summary": {
         "id": 9,
         "zh_title": "西班牙保守党赢得选举，国会有两周时间避免停摆",
-        "zh_summary": "西班牙现任首相在投票结束后承认失败，并祝贺阿尔贝托·努涅斯·费霍。",
+        "zh_summary": "西班牙现任首相在投票结束后不久承认失败，并致电阿尔贝托·努涅斯·费霍进行祝贺。",
         "en_title": "Spain's conservative party wins election. And, Congress has 2 weeks to avoid shutdown",
         "en_summary": "Spain's current prime minister conceded shortly after polls closed and called Alberto Núñez Feijóo to congratulate him."
       }
@@ -196,9 +196,9 @@
       "summary": {
         "id": 10,
         "zh_title": "查克·舒默当选参议院多数党领袖，击败克里斯·范霍伦",
-        "zh_summary": "民主党将在1月拥有56个席位的稳固多数。",
+        "zh_summary": "由于在中期选举中对共和党取得几场惊人胜利，民主党将在1月拥有56个席位的稳固多数。",
         "en_title": "Chuck Schumer elected Senate majority leader over Chris Van Hollen",
-        "en_summary": "Democrats will have a solid majority of 56 seats in the Senate in January."
+        "en_summary": "Democrats will have a solid majority of 56 seats in the Senate in January as a result of several stunning victories over Republicans in the midterm elections."
       }
     },
     "11": {
@@ -215,30 +215,30 @@
       },
       "summary": {
         "id": 11,
-        "zh_title": "詹森·黄在国会面临间谍丑闻的紧绳行走",
-        "zh_summary": "立法者担心英伟达首席执行官的私 affair 可能危及美国国家安全。",
+        "zh_title": "黄仁勋在国会面临紧张局势，间谍丑闻发酵",
+        "zh_summary": "立法者担心英伟达首席执行官的私 affair 可能危及美国国家安全和人工智能的主导地位。",
         "en_title": "Jensen Huang faces a tightrope walk before Congress amid spy scandal",
-        "en_summary": "Lawmakers worry an affair the Nvidia CEO had may have jeopardized U.S. national security."
+        "en_summary": "Lawmakers worry an affair the Nvidia CEO had may have jeopardized U.S. national security and artificial intelligence dominance."
       }
     },
     "12": {
       "topic": "World News / Global",
       "article": {
-        "title": "Rubio warns Ukraine war ‘metastasizing’ across Europe as Russia’s neighbors tighten borders",
-        "description": "Rubio warned NATO allies of a growing Ukraine war spillover risk as Estonia closed Russia crossings and Latvia tightened border controls.",
-        "url": "https://www.cnbc.com/2026/12/02/rubio-ukraine-war-nato-border-security.html",
+        "title": "LeBron James and other sports superstars remember the lessons Warren Buffett taught them",
+        "description": "Sports superstars LeBron James, Alex Rodriguez and Billie Jean King pay tribute to Warren Buffett for advice he gave them about money, life beyond athletics.",
+        "url": "https://www.cnbc.com/2026/12/02/lebron-james-and-alex-rodriguez-remember-warren-buffetts-lessons.html",
         "source": "CNBC",
-        "published": "2026-12-02T12:37:44+00:00",
-        "image": "assets/news/425eb02634380cab4318058c.jpg",
+        "published": "2026-12-02T17:11:27+00:00",
+        "image": "assets/news/b74d5c733be2195be857a71a.jpg",
         "placeholder": false,
         "topic": "World News / Global"
       },
       "summary": {
         "id": 12,
-        "zh_title": "鲁比奥警告乌克兰战争在欧洲‘扩散’，俄罗斯邻国收紧边界",
-        "zh_summary": "鲁比奥警告北约盟友乌克兰战争溢出风险加大。",
-        "en_title": "Rubio warns Ukraine war ‘metastasizing’ across Europe as Russia’s neighbors tighten borders",
-        "en_summary": "Rubio warned NATO allies of a growing Ukraine war spillover risk."
+        "zh_title": "勒布朗·詹姆斯和其他体育明星缅怀沃伦·巴菲特教给他们的课程",
+        "zh_summary": "体育明星勒布朗·詹姆斯、亚历克斯·罗德里格斯和比莉·简·金向沃伦·巴菲特致敬，感谢他在金钱和运动之外的人生建议。",
+        "en_title": "LeBron James and other sports superstars remember the lessons Warren Buffett taught them",
+        "en_summary": "Sports superstars LeBron James, Alex Rodriguez and Billie Jean King pay tribute to Warren Buffett for advice he gave them about money, life beyond athletics."
       }
     },
     "13": {
@@ -248,57 +248,57 @@
         "description": "Senate Democrats moved to restrict funding for U.S. military operations against Iran as cargoes continued to slip through the naval blockade.",
         "url": "https://www.cnbc.com/2026/12/02/iran-trump-hormuz-oil-.html",
         "source": "CNBC",
-        "published": "2026-12-02T06:43:32+00:00",
+        "published": "2026-12-02T17:02:44+00:00",
         "image": "assets/news/3bc4b72ddebbaedb20a3d1c4.jpg",
         "placeholder": false,
         "topic": "World News / Global"
       },
       "summary": {
         "id": 13,
-        "zh_title": "参议院民主党人推动限制伊朗战争资金，石油超越美国封锁",
-        "zh_summary": "参议院民主党人采取行动限制对伊朗的军事行动资金。",
+        "zh_title": "参议院民主党人推动限制伊朗战争资金，石油越过美国封锁",
+        "zh_summary": "参议院民主党人推动限制对伊朗的美国军事行动资金，因为货物继续穿过海军封锁。",
         "en_title": "Senate Democrats move to curb Iran war funds as oil slips past U.S. blockade",
-        "en_summary": "Senate Democrats moved to restrict funding for U.S. military operations against Iran."
+        "en_summary": "Senate Democrats moved to restrict funding for U.S. military operations against Iran as cargoes continued to slip through the naval blockade."
       }
     },
     "14": {
       "topic": "World News / Global",
       "article": {
-        "title": "Allegiant Air to install Amazon Leo Wi-Fi, the last major U.S. carrier to add in-flight internet",
-        "description": "Allegiant Air is adding Amazon Leo in-flight Wi-Fi, the last of the major U.S. carriers to pick an internet provider.",
-        "url": "https://www.cnbc.com/2026/12/02/allegiant-air-amazon-leo-wifi.html",
+        "title": "Jim Cramer: This is the ultimate takeaway from Warren Buffett's investing legacy",
+        "description": "The Investing Club holds its \"Morning Meeting\" every weekday at 10:20 a.m. ET.",
+        "url": "https://www.cnbc.com/investingclub/2026/12/02/jim-cramer-this-is-the-ultimate-takeaway-from-warren-buffetts-investing-legacy-.html",
         "source": "CNBC",
-        "published": "2026-12-02T06:00:01+00:00",
-        "image": "assets/news/60722d54ca1102c480674354.jpg",
+        "published": "2026-12-02T16:31:39+00:00",
+        "image": "assets/news/3c14e30925c5cd80f36e561d.jpg",
         "placeholder": false,
         "topic": "World News / Global"
       },
       "summary": {
         "id": 14,
-        "zh_title": "阿利根特航空公司将安装亚马逊Leo Wi-Fi，成为最后一家添加机上互联网的主要美国航空公司",
-        "zh_summary": "阿利根特航空公司正在添加亚马逊Leo机上Wi-Fi。",
-        "en_title": "Allegiant Air to install Amazon Leo Wi-Fi, the last major U.S. carrier to add in-flight internet",
-        "en_summary": "Allegiant Air is adding Amazon Leo in-flight Wi-Fi, the last of the major U.S. carriers to pick an internet provider."
+        "zh_title": "吉姆·克莱默：沃伦·巴菲特投资遗产的终极启示",
+        "zh_summary": "投资俱乐部每个工作日早上10:20举行“早会”。",
+        "en_title": "Jim Cramer: This is the ultimate takeaway from Warren Buffett's investing legacy",
+        "en_summary": "The Investing Club holds its \"Morning Meeting\" every weekday at 10:20 a.m. ET."
       }
     },
     "15": {
       "topic": "World News / Global",
       "article": {
-        "title": "U.S. warns new Chinese rules pose 'heightened risks' for businesses",
-        "description": "The warning came a day before scheduled testimony from Nvidia CEO Jensen Huang, whose recent turmoil has raised concerns about U.S. AI chip diversion to China.",
-        "url": "https://www.cnbc.com/2026/11/30/trump-china-business-risks-nvidia.html",
+        "title": "Warren Buffett’s wisdom will long outlive him: ‘You’ll always get back more than you give away’",
+        "description": "Berkshire Hathaway is in itself an extraordinary legacy to leave behind, but Buffett also shared business and life lessons, like invest in yourself.",
+        "url": "https://www.cnbc.com/make-it/2026/12/02/warren-buffett-best-lessons-advice-wisdom.html",
         "source": "CNBC",
-        "published": "2026-11-30T22:02:52+00:00",
-        "image": "assets/news/f99ab6c099a3c2a264ddc3e5.jpg",
+        "published": "2026-12-02T15:44:05+00:00",
+        "image": "assets/news/bcc324b5144176cc0933206a.jpg",
         "placeholder": false,
         "topic": "World News / Global"
       },
       "summary": {
         "id": 15,
-        "zh_title": "美国警告新的中国规则给企业带来‘加剧的风险’",
-        "zh_summary": "警告在英伟达首席执行官詹森·黄的证词前一天发布。",
-        "en_title": "U.S. warns new Chinese rules pose 'heightened risks' for businesses",
-        "en_summary": "The warning came a day before scheduled testimony from Nvidia CEO Jensen Huang."
+        "zh_title": "沃伦·巴菲特的智慧将长久流传：‘你总会得到比你给予的更多’",
+        "zh_summary": "伯克希尔·哈撒韦本身就是一个非凡的遗产，但巴菲特还分享了商业和生活的经验，比如投资自己。",
+        "en_title": "Warren Buffett’s wisdom will long outlive him: ‘You’ll always get back more than you give away’",
+        "en_summary": "Berkshire Hathaway is in itself an extraordinary legacy to leave behind, but Buffett also shared business and life lessons, like invest in yourself."
       }
     }
   }
