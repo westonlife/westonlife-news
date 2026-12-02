@@ -1,7 +1,47 @@
 {
-  "checked_at": "2026-11-30",
+  "checked_at": "2026-12-02",
   "slots": {
     "1": {
+      "topic": "Weston / Boston / Massachusetts",
+      "article": {
+        "title": "Chihuahua attacked and killed by other dog in Randolph, owner says",
+        "description": "The pitbull was euthanized following the attack, the victim's owner said. The post Chihuahua attacked and killed by other dog in Randolph, owner says appeared first on Boston.com .",
+        "url": "https://www.boston.com/news/local-news/2026/12/01/chihuahua-attacked-and-killed-by-other-dog-in-randolph-owner-says/",
+        "source": "Boston.com",
+        "published": "2026-12-02T03:02:01+00:00",
+        "image": "assets/news/70d92d5b1f7d7c9ce332fd9e.webp",
+        "placeholder": false,
+        "topic": "Weston / Boston / Massachusetts"
+      },
+      "summary": {
+        "id": 1,
+        "zh_title": "拉德福德的吉娃娃被其他狗攻击致死，主人称",
+        "zh_summary": "主人表示，攻击后这只斗牛犬被安乐死。",
+        "en_title": "Chihuahua attacked and killed by other dog in Randolph, owner says",
+        "en_summary": "The owner stated that the pitbull was euthanized following the attack."
+      }
+    },
+    "2": {
+      "topic": "Weston / Boston / Massachusetts",
+      "article": {
+        "title": "Warren Buffett, Berkshire Hathaway’s ‘Oracle of Omaha’ and billionaire philanthropist, dies at 96",
+        "description": "Buffett had given away at least $66 billion worth of stock and left plans for his three kids to distribute to charity all his remaining stock in Berkshire Hathaway, the New England textile firm he built into an investing conglomerate. The post Warren Buffett, Berkshire Hathaway’s ‘Oracle of Omaha’ and billionaire philanthropist, dies at 96 appeared first on Boston.com .",
+        "url": "https://www.boston.com/news/business/2026/12/01/warren-buffett-berkshire-hathaways-oracle-of-omaha-and-billionaire-philanthropist-dies-at-96/",
+        "source": "Boston.com",
+        "published": "2026-12-01T23:35:23+00:00",
+        "image": "assets/news/2f187c9ad37e233518ba0e90.webp",
+        "placeholder": false,
+        "topic": "Weston / Boston / Massachusetts"
+      },
+      "summary": {
+        "id": 2,
+        "zh_title": "沃伦·巴菲特，伯克希尔·哈撒韦的‘奥马哈神谕’，享年96岁",
+        "zh_summary": "巴菲特已捐赠至少660亿美元的股票，并计划将其余股票分配给慈善机构。",
+        "en_title": "Warren Buffett, Berkshire Hathaway’s ‘Oracle of Omaha’ and billionaire philanthropist, dies at 96",
+        "en_summary": "Buffett had given away at least $66 billion worth of stock and left plans for his three kids to distribute to charity all his remaining stock in Berkshire Hathaway."
+      }
+    },
+    "3": {
       "topic": "Weston / Boston / Massachusetts",
       "article": {
         "title": "Cyber Monday could set a daily online spending record as shoppers try to snag more discounts",
@@ -14,14 +54,14 @@
         "topic": "Weston / Boston / Massachusetts"
       },
       "summary": {
-        "id": 1,
-        "zh_title": "网络星期一可能创下每日在线消费记录",
-        "zh_summary": "网络星期一可能带来一些季节性最深的在线折扣，尤其是在消费电子产品上。",
+        "id": 3,
+        "zh_title": "网络星期一可能创下每日在线消费记录，购物者争抢更多折扣",
+        "zh_summary": "网络星期一带来深度在线折扣，尤其是在消费电子产品上。",
         "en_title": "Cyber Monday could set a daily online spending record as shoppers try to snag more discounts",
         "en_summary": "Cyber Monday can bring some of the season’s deepest online discounts, especially on consumer electronics."
       }
     },
-    "2": {
+    "4": {
       "topic": "Weston / Boston / Massachusetts",
       "article": {
         "title": "How do the Bruins move forward without David Pastrnak, Elias Lindholm?",
@@ -34,74 +74,94 @@
         "topic": "Weston / Boston / Massachusetts"
       },
       "summary": {
-        "id": 2,
+        "id": 4,
         "zh_title": "布鲁因斯如何在没有大卫·帕斯特纳克和埃利亚斯·林德霍尔姆的情况下前进？",
-        "zh_summary": "布鲁因斯可能会让年轻球员获得更多的比赛机会。",
+        "zh_summary": "布鲁因斯可能会让年轻球员获得更多机会。",
         "en_title": "How do the Bruins move forward without David Pastrnak, Elias Lindholm?",
         "en_summary": "The Bruins will likely hand more reps to youngsters with Pastrnak and Lindholm on the mend."
-      }
-    },
-    "3": {
-      "topic": "Weston / Boston / Massachusetts",
-      "article": {
-        "title": "A magnitude 5 earthquake hits California, USGS says; no immediate reports of injuries",
-        "description": "The quake was the largest in the region since 2014. The post A magnitude 5 earthquake hits California, USGS says; no immediate reports of injuries appeared first on Boston.com .",
-        "url": "https://www.boston.com/news/national-news/2026/11/29/a-magnitude-5-earthquake-hits-california-usgs-says-no-immediate-reports-of-injuries/",
-        "source": "Boston.com",
-        "published": "2026-11-29T23:53:00+00:00",
-        "image": "assets/news/18033f6707c3a0c1b86dab7a.webp",
-        "placeholder": false,
-        "topic": "Weston / Boston / Massachusetts"
-      },
-      "summary": {
-        "id": 3,
-        "zh_title": "加利福尼亚发生5级地震，USGS称暂无伤亡报告",
-        "zh_summary": "这次地震是自2014年以来该地区最大的地震。",
-        "en_title": "A magnitude 5 earthquake hits California, USGS says; no immediate reports of injuries",
-        "en_summary": "The quake was the largest in the region since 2014."
-      }
-    },
-    "4": {
-      "topic": "Weston / Boston / Massachusetts",
-      "article": {
-        "title": "Alleging ‘anticompetitive schemes,’ Boston sues fire truck manufacturers",
-        "description": "Criticizing \"private greed,\" Mayor Michelle Wu blamed a private equity firm and major manufacturers for consolidating the fire truck market to drive up costs. The post Alleging ‘anticompetitive schemes,’ Boston sues fire truck manufacturers appeared first on Boston.com .",
-        "url": "https://www.boston.com/news/local-news/2026/11/30/alleging-anticompetitive-schemes-boston-sues-fire-truck-manufacturers/",
-        "source": "Boston.com",
-        "published": "2026-11-30T19:49:04+00:00",
-        "image": "assets/news/034f5fc672649f0a896f45bd.webp",
-        "placeholder": false,
-        "topic": "Weston / Boston / Massachusetts"
-      },
-      "summary": {
-        "id": 4,
-        "zh_title": "波士顿起诉消防车制造商，指控反竞争行为",
-        "zh_summary": "波士顿市长批评私人贪婪，指责私募股权公司和主要制造商。",
-        "en_title": "Alleging ‘anticompetitive schemes,’ Boston sues fire truck manufacturers",
-        "en_summary": "Mayor Michelle Wu blamed a private equity firm and major manufacturers for consolidating the fire truck market."
       }
     },
     "5": {
       "topic": "Weston / Boston / Massachusetts",
       "article": {
-        "title": "Allston community leaders plan to restore vandalized mural",
-        "description": "Allston Village Main Streets, a local nonprofit that commissioned the mural in 2012, plans to restore the mural after it was covered in graffiti The post Allston community leaders plan to restore vandalized mural appeared first on Boston.com .",
-        "url": "https://www.boston.com/news/local-news/2026/11/30/allston-community-leaders-plan-to-restore-vandalized-mural/",
+        "title": "Rep. Ayanna Pressley hospitalized for ‘debilitating head pain,’ her office says",
+        "description": "The congresswoman was cared for by congressional staff while waiting for EMTs to arrive, then transported to the hospital \"out of an abundance of caution,\" her spokesperson said. The post Rep. Ayanna Pressley hospitalized for ‘debilitating head pain,’ her office says appeared first on Boston.com .",
+        "url": "https://www.boston.com/news/politics/2026/12/01/rep-ayanna-pressley-hospitalized-for-debilitating-head-pain-her-office-says/",
         "source": "Boston.com",
-        "published": "2026-12-01T03:17:27+00:00",
-        "image": "assets/news/df8d28d0d807bf102262dd76.webp",
+        "published": "2026-12-02T03:09:59+00:00",
+        "image": "assets/news/a269037cad8621ee97af50a0.webp",
         "placeholder": false,
         "topic": "Weston / Boston / Massachusetts"
       },
       "summary": {
         "id": 5,
-        "zh_title": "奥尔斯顿社区领导计划修复被破坏的壁画",
-        "zh_summary": "当地非营利组织计划在壁画被涂鸦后进行修复。",
-        "en_title": "Allston community leaders plan to restore vandalized mural",
-        "en_summary": "Allston Village Main Streets plans to restore the mural after it was covered in graffiti."
+        "zh_title": "众议员阿扬娜·普雷斯利因‘严重头痛’住院，她的办公室称",
+        "zh_summary": "这位国会议员在等待急救人员到达时得到了国会工作人员的照顾。",
+        "en_title": "Rep. Ayanna Pressley hospitalized for ‘debilitating head pain,’ her office says",
+        "en_summary": "The congresswoman was cared for by congressional staff while waiting for EMTs to arrive."
       }
     },
     "6": {
+      "topic": "World News / Global",
+      "article": {
+        "title": "Euro zone inflation eases from three-year high — but rate hike still looms",
+        "description": "Europe has been hit hard by an energy price shock tied to the Iran war and the ongoing Russia-Ukraine war.",
+        "url": "https://www.cnbc.com/2026/12/01/euro-zone-inflation-interest-rates.html",
+        "source": "CNBC",
+        "published": "2026-12-01T10:21:12Z",
+        "image": "assets/news/6a26180dc6237cd1c0b09c84.jpg",
+        "placeholder": false,
+        "topic": "World News / Global"
+      },
+      "summary": {
+        "id": 6,
+        "zh_title": "欧元区通胀从三年高点回落——但加息仍在逼近",
+        "zh_summary": "欧洲受到与伊朗战争和持续的俄乌战争相关的能源价格冲击的严重影响。",
+        "en_title": "Euro zone inflation eases from three-year high — but rate hike still looms",
+        "en_summary": "Europe has been hit hard by an energy price shock tied to the Iran war and the ongoing Russia-Ukraine war."
+      }
+    },
+    "7": {
+      "topic": "World News / Global",
+      "article": {
+        "title": "Takeaways from Nvidia CEO's closed-door questioning. And, remembering Warren Buffett",
+        "description": "Lawmakers questioning Nvidia's Jensen Huang said the testimony left them with more questions than it answered. And, Warren Buffett died at the age of 96 after decades of running Berkshire Hathaway.",
+        "url": "https://www.npr.org/2026/12/02/g-s1-156566/up-first-newsletter-jensen-huang-california-storms-warren-buffett-senate-majority-leader",
+        "source": "NPR",
+        "published": "2026-12-02T12:06:30+00:00",
+        "image": "assets/news/de507c1eb31d79f2c2324dcf.webp",
+        "placeholder": false,
+        "topic": "World News / Global"
+      },
+      "summary": {
+        "id": 7,
+        "zh_title": "英伟达首席执行官闭门质询的要点，以及怀念沃伦·巴菲特",
+        "zh_summary": "立法者表示，英伟达首席执行官的证词留下了更多问题。",
+        "en_title": "Takeaways from Nvidia CEO's closed-door questioning. And, remembering Warren Buffett",
+        "en_summary": "Lawmakers questioning Nvidia's Jensen Huang said the testimony left them with more questions than it answered."
+      }
+    },
+    "8": {
+      "topic": "World News / Global",
+      "article": {
+        "title": "Supreme Court  tackles its latest gun controversy in test of AR-15-style weapon bans",
+        "description": "The Supreme Court hears arguments Wednesday in a major gun case that also assesses states' rights.",
+        "url": "https://www.npr.org/2026/12/02/nx-s1-6037796/supreme-court-ar-15-semi-automatic-weapon-ban",
+        "source": "NPR",
+        "published": "2026-12-02T10:00:00+00:00",
+        "image": "assets/news/f1e5c729596c47e39f5d55ca.webp",
+        "placeholder": false,
+        "topic": "World News / Global"
+      },
+      "summary": {
+        "id": 8,
+        "zh_title": "最高法院处理最新枪支争议，测试AR-15风格武器禁令",
+        "zh_summary": "最高法院将在周三听取一起重大枪支案件的辩论。",
+        "en_title": "Supreme Court tackles its latest gun controversy in test of AR-15-style weapon bans",
+        "en_summary": "The Supreme Court hears arguments Wednesday in a major gun case that also assesses states' rights."
+      }
+    },
+    "9": {
       "topic": "World News / Global",
       "article": {
         "title": "Spain's conservative party wins election. And, Congress has 2 weeks to avoid shutdown",
@@ -114,14 +174,114 @@
         "topic": "World News / Global"
       },
       "summary": {
-        "id": 6,
+        "id": 9,
         "zh_title": "西班牙保守党赢得选举，国会有两周时间避免停摆",
-        "zh_summary": "西班牙现任首相在投票结束后承认失败，并祝贺新当选的领导人。",
+        "zh_summary": "西班牙现任首相在投票结束后承认失败，并祝贺阿尔贝托·努涅斯·费霍。",
         "en_title": "Spain's conservative party wins election. And, Congress has 2 weeks to avoid shutdown",
-        "en_summary": "Spain's current prime minister conceded shortly after polls closed and congratulated Alberto Núñez Feijóo."
+        "en_summary": "Spain's current prime minister conceded shortly after polls closed and called Alberto Núñez Feijóo to congratulate him."
       }
     },
-    "7": {
+    "10": {
+      "topic": "World News / Global",
+      "article": {
+        "title": "Chuck Schumer elected Senate majority leader over Chris Van Hollen",
+        "description": "Democrats will have a solid majority of 56 seats in the Senate in January as a result of several stunning victories over Republicans in the midterm elections.",
+        "url": "https://www.cnbc.com/2026/12/01/senate-democrats-schumer-van-hollen.html",
+        "source": "CNBC",
+        "published": "2026-12-01T19:28:57+00:00",
+        "image": "assets/news/5e294057c8863f6339402662.jpg",
+        "placeholder": false,
+        "topic": "World News / Global"
+      },
+      "summary": {
+        "id": 10,
+        "zh_title": "查克·舒默当选参议院多数党领袖，击败克里斯·范霍伦",
+        "zh_summary": "民主党将在1月拥有56个席位的稳固多数。",
+        "en_title": "Chuck Schumer elected Senate majority leader over Chris Van Hollen",
+        "en_summary": "Democrats will have a solid majority of 56 seats in the Senate in January."
+      }
+    },
+    "11": {
+      "topic": "World News / Global",
+      "article": {
+        "title": "Jensen Huang faces a tightrope walk before Congress amid spy scandal",
+        "description": "Lawmakers worry an affair the Nvidia CEO had may have jeopardized U.S. national security and artificial intelligence dominance.",
+        "url": "https://www.cnbc.com/2026/12/01/jensen-huang-congress-nvidia-china.html",
+        "source": "CNBC",
+        "published": "2026-12-01T11:00:01Z",
+        "image": "assets/news/c8862cd5d7c60e8982d96a97.jpg",
+        "placeholder": false,
+        "topic": "World News / Global"
+      },
+      "summary": {
+        "id": 11,
+        "zh_title": "詹森·黄在国会面临间谍丑闻的紧绳行走",
+        "zh_summary": "立法者担心英伟达首席执行官的私 affair 可能危及美国国家安全。",
+        "en_title": "Jensen Huang faces a tightrope walk before Congress amid spy scandal",
+        "en_summary": "Lawmakers worry an affair the Nvidia CEO had may have jeopardized U.S. national security."
+      }
+    },
+    "12": {
+      "topic": "World News / Global",
+      "article": {
+        "title": "Rubio warns Ukraine war ‘metastasizing’ across Europe as Russia’s neighbors tighten borders",
+        "description": "Rubio warned NATO allies of a growing Ukraine war spillover risk as Estonia closed Russia crossings and Latvia tightened border controls.",
+        "url": "https://www.cnbc.com/2026/12/02/rubio-ukraine-war-nato-border-security.html",
+        "source": "CNBC",
+        "published": "2026-12-02T12:37:44+00:00",
+        "image": "assets/news/425eb02634380cab4318058c.jpg",
+        "placeholder": false,
+        "topic": "World News / Global"
+      },
+      "summary": {
+        "id": 12,
+        "zh_title": "鲁比奥警告乌克兰战争在欧洲‘扩散’，俄罗斯邻国收紧边界",
+        "zh_summary": "鲁比奥警告北约盟友乌克兰战争溢出风险加大。",
+        "en_title": "Rubio warns Ukraine war ‘metastasizing’ across Europe as Russia’s neighbors tighten borders",
+        "en_summary": "Rubio warned NATO allies of a growing Ukraine war spillover risk."
+      }
+    },
+    "13": {
+      "topic": "World News / Global",
+      "article": {
+        "title": "Senate Democrats move to curb Iran war funds as oil slips past U.S. blockade",
+        "description": "Senate Democrats moved to restrict funding for U.S. military operations against Iran as cargoes continued to slip through the naval blockade.",
+        "url": "https://www.cnbc.com/2026/12/02/iran-trump-hormuz-oil-.html",
+        "source": "CNBC",
+        "published": "2026-12-02T06:43:32+00:00",
+        "image": "assets/news/3bc4b72ddebbaedb20a3d1c4.jpg",
+        "placeholder": false,
+        "topic": "World News / Global"
+      },
+      "summary": {
+        "id": 13,
+        "zh_title": "参议院民主党人推动限制伊朗战争资金，石油超越美国封锁",
+        "zh_summary": "参议院民主党人采取行动限制对伊朗的军事行动资金。",
+        "en_title": "Senate Democrats move to curb Iran war funds as oil slips past U.S. blockade",
+        "en_summary": "Senate Democrats moved to restrict funding for U.S. military operations against Iran."
+      }
+    },
+    "14": {
+      "topic": "World News / Global",
+      "article": {
+        "title": "Allegiant Air to install Amazon Leo Wi-Fi, the last major U.S. carrier to add in-flight internet",
+        "description": "Allegiant Air is adding Amazon Leo in-flight Wi-Fi, the last of the major U.S. carriers to pick an internet provider.",
+        "url": "https://www.cnbc.com/2026/12/02/allegiant-air-amazon-leo-wifi.html",
+        "source": "CNBC",
+        "published": "2026-12-02T06:00:01+00:00",
+        "image": "assets/news/60722d54ca1102c480674354.jpg",
+        "placeholder": false,
+        "topic": "World News / Global"
+      },
+      "summary": {
+        "id": 14,
+        "zh_title": "阿利根特航空公司将安装亚马逊Leo Wi-Fi，成为最后一家添加机上互联网的主要美国航空公司",
+        "zh_summary": "阿利根特航空公司正在添加亚马逊Leo机上Wi-Fi。",
+        "en_title": "Allegiant Air to install Amazon Leo Wi-Fi, the last major U.S. carrier to add in-flight internet",
+        "en_summary": "Allegiant Air is adding Amazon Leo in-flight Wi-Fi, the last of the major U.S. carriers to pick an internet provider."
+      }
+    },
+    "15": {
       "topic": "World News / Global",
       "article": {
         "title": "U.S. warns new Chinese rules pose 'heightened risks' for businesses",
@@ -134,171 +294,11 @@
         "topic": "World News / Global"
       },
       "summary": {
-        "id": 7,
-        "zh_title": "美国警告新的中国规则对企业构成“加剧风险”",
-        "zh_summary": "这一警告是在英伟达首席执行官即将作证前一天发出的。",
+        "id": 15,
+        "zh_title": "美国警告新的中国规则给企业带来‘加剧的风险’",
+        "zh_summary": "警告在英伟达首席执行官詹森·黄的证词前一天发布。",
         "en_title": "U.S. warns new Chinese rules pose 'heightened risks' for businesses",
         "en_summary": "The warning came a day before scheduled testimony from Nvidia CEO Jensen Huang."
-      }
-    },
-    "8": {
-      "topic": "World News / Global",
-      "article": {
-        "title": "Anthropic has found a theoretical way to crack advanced encryption",
-        "description": "Experts say the attack poses no immediate risk to the public. But it reveals a potential vulnerability that some worry could eventually be exploited.",
-        "url": "https://www.npr.org/2026/11/30/nx-s1-6058206/anthropic-ai-lattice-advanced-encryption",
-        "source": "NPR",
-        "published": "2026-11-30T20:10:35+00:00",
-        "image": "assets/news/770dd733cf41b494077baaaf.webp",
-        "placeholder": false,
-        "topic": "World News / Global"
-      },
-      "summary": {
-        "id": 8,
-        "zh_title": "Anthropic找到破解高级加密的理论方法",
-        "zh_summary": "专家表示，该攻击对公众没有立即风险，但揭示了潜在的脆弱性。",
-        "en_title": "Anthropic has found a theoretical way to crack advanced encryption",
-        "en_summary": "Experts say the attack poses no immediate risk to the public but reveals a potential vulnerability."
-      }
-    },
-    "9": {
-      "topic": "World News / Global",
-      "article": {
-        "title": "Nvidia names new compliance chief role reporting to Jensen Huang",
-        "description": "Nvidia said its new chief compliance officer will report directly to CEO Jensen Huang as the chipmaker strengthens oversight of export control.",
-        "url": "https://www.cnbc.com/2026/12/01/nvidia-jensen-huang-new-compliance-chief.html",
-        "source": "CNBC",
-        "published": "2026-12-01T02:39:40+00:00",
-        "image": "assets/news/f752affc22a9d78dd3e8da9a.jpg",
-        "placeholder": false,
-        "topic": "World News / Global"
-      },
-      "summary": {
-        "id": 9,
-        "zh_title": "英伟达任命新的合规首席，向詹森·黄汇报",
-        "zh_summary": "英伟达表示其新的首席合规官将直接向首席执行官汇报。",
-        "en_title": "Nvidia names new compliance chief role reporting to Jensen Huang",
-        "en_summary": "Nvidia said its new chief compliance officer will report directly to CEO Jensen Huang."
-      }
-    },
-    "10": {
-      "topic": "World News / Global",
-      "article": {
-        "title": "These identical twins are making history, with one replacing the other in Congress",
-        "description": "In January, Texas GOP Rep.-elect Trever Nehls will be sworn into the seat now held by his identical twin brother, Republican Rep. Troy Nehls.",
-        "url": "https://www.npr.org/2026/11/30/nx-s1-6043189/trever-nehls-troy-nehls-congress-twins",
-        "source": "NPR",
-        "published": "2026-11-30T20:45:23+00:00",
-        "image": "assets/news/89b9957371b1c96e4c87565c.webp",
-        "placeholder": false,
-        "topic": "World News / Global"
-      },
-      "summary": {
-        "id": 10,
-        "zh_title": "这对同卵双胞胎在国会历史上互换位置",
-        "zh_summary": "德克萨斯州共和党新当选的代表将在其同卵双胞胎兄弟的席位上宣誓就职。",
-        "en_title": "These identical twins are making history, with one replacing the other in Congress",
-        "en_summary": "Texas GOP Rep.-elect Trever Nehls will be sworn into the seat now held by his identical twin brother."
-      }
-    },
-    "11": {
-      "topic": "World News / Global",
-      "article": {
-        "title": "Obamacare subsidies could return in 2027 as Democrats take Congress",
-        "description": "Democratic party leaders have signaled that they want to restore enhanced Obamacare subsidies. Experts said they might succeed.",
-        "url": "https://www.cnbc.com/2026/11/30/obamacare-aca-subsidies-democrats-trump-republicans-2027.html",
-        "source": "CNBC",
-        "published": "2026-11-30T18:26:38+00:00",
-        "image": "assets/news/379cdfce5a9732e5b9c67ac3.jpg",
-        "placeholder": false,
-        "topic": "World News / Global"
-      },
-      "summary": {
-        "id": 11,
-        "zh_title": "奥巴马医保补贴可能在2027年恢复，民主党掌控国会",
-        "zh_summary": "民主党领导人表示希望恢复增强的奥巴马医保补贴。",
-        "en_title": "Obamacare subsidies could return in 2027 as Democrats take Congress",
-        "en_summary": "Democratic party leaders have signaled that they want to restore enhanced Obamacare subsidies."
-      }
-    },
-    "12": {
-      "topic": "World News / Global",
-      "article": {
-        "title": "Mike Khouw: Costco has returned more than 700% in the past 10 years. I’m buying it into next week’s earnings",
-        "description": "Costco shares are historically expensive as they head into earnings. But options are comparatively cheap.",
-        "url": "https://www.cnbc.com/2026/11/30/costco-has-returned-more-than-700percent-in-the-past-10-years-mike-khouw-is-buying-it.html",
-        "source": "CNBC",
-        "published": "2026-11-30T17:37:30+00:00",
-        "image": "assets/news/4716826d33425ddb533351fd.jpg",
-        "placeholder": false,
-        "topic": "World News / Global"
-      },
-      "summary": {
-        "id": 12,
-        "zh_title": "迈克·库霍：好市多在过去10年中回报超过700%。我将在下周的财报中购买",
-        "zh_summary": "好市多的股票在财报发布前历史上价格昂贵，但期权相对便宜。",
-        "en_title": "Mike Khouw: Costco has returned more than 700% in the past 10 years. I’m buying it into next week’s earnings",
-        "en_summary": "Costco shares are historically expensive as they head into earnings."
-      }
-    },
-    "13": {
-      "topic": "World News / Global",
-      "article": {
-        "title": "What does a Senate majority leader actually do anyway?",
-        "description": "As Senate Democrats continue to debate who's best to lead them when they take control of the chamber in January, here's a look at what that job actually entails.",
-        "url": "https://www.npr.org/2026/11/30/nx-s1-6045928/senate-majority-leader-chuck-schumer-chris-van-hollen",
-        "source": "NPR",
-        "published": "2026-11-30T17:00:38+00:00",
-        "image": "assets/news/49028e71ce4a1609dc479e8f.webp",
-        "placeholder": false,
-        "topic": "World News / Global"
-      },
-      "summary": {
-        "id": 13,
-        "zh_title": "参议院多数党领袖到底做什么？",
-        "zh_summary": "随着参议院民主党继续讨论谁最适合领导他们，这里介绍了该职位的实际职责。",
-        "en_title": "What does a Senate majority leader actually do anyway?",
-        "en_summary": "As Senate Democrats continue to debate who's best to lead them, here's a look at what that job actually entails."
-      }
-    },
-    "14": {
-      "topic": "World News / Global",
-      "article": {
-        "title": "The Supreme Court case that could change America's gun laws",
-        "description": "The Supreme Court this week is hearing arguments testing what — if any — power states have to make their own judgments about semi-automatic weapons.",
-        "url": "https://www.npr.org/2026/11/30/g-s1-155272/supreme-court-gun-laws",
-        "source": "NPR",
-        "published": "2026-11-30T13:38:52+00:00",
-        "image": "assets/news/813949e16c85d74f1590e5f1.webp",
-        "placeholder": false,
-        "topic": "World News / Global"
-      },
-      "summary": {
-        "id": 14,
-        "zh_title": "可能改变美国枪支法律的最高法院案件",
-        "zh_summary": "最高法院本周正在听取关于各州是否有权自行判断半自动武器的辩论。",
-        "en_title": "The Supreme Court case that could change America's gun laws",
-        "en_summary": "The Supreme Court this week is hearing arguments testing what power states have regarding semi-automatic weapons."
-      }
-    },
-    "15": {
-      "topic": "World News / Global",
-      "article": {
-        "title": "Elon Musk's Starlink used in Iran attacks on U.S.: Washington Post",
-        "description": "Elon Musk became enraged upon learning of two unauthorized uses of Starlink that his team concluded were related to the Iran war, the report said.",
-        "url": "https://www.cnbc.com/2026/11/28/elon-musk-starlink-us-iran-war.html",
-        "source": "CNBC",
-        "published": "2026-11-28T23:31:55Z",
-        "image": "assets/news/0e7a7b8670a6a1fc509810b4.jpg",
-        "placeholder": false,
-        "topic": "World News / Global"
-      },
-      "summary": {
-        "id": 15,
-        "zh_title": "埃隆·马斯克的Starlink在伊朗对美国的攻击中被使用：华盛顿邮报",
-        "zh_summary": "马斯克在得知Starlink被未经授权使用后感到愤怒。",
-        "en_title": "Elon Musk's Starlink used in Iran attacks on U.S.: Washington Post",
-        "en_summary": "Elon Musk became enraged upon learning of two unauthorized uses of Starlink related to the Iran war."
       }
     }
   }
