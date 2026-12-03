@@ -15,8 +15,8 @@
       },
       "summary": {
         "id": 1,
-        "zh_title": "韦斯顿62英亩开发用地重新上市",
-        "zh_summary": "韦斯顿的一块62英亩土地因老年住房开发计划停滞而重新上市，适合多种选项，包括独栋住宅。",
+        "zh_title": "西顿62英亩开发用地重新上市",
+        "zh_summary": "在老年住房开发计划停滞后，西顿的一块62英亩土地被重新推向市场，适合多种选项，包括独栋住宅。",
         "en_title": "62-Acre Development Site Back on Market in Weston",
         "en_summary": "A 62-acre parcel in Weston is being marketed for sale as suitable for a variety of options including single-family homes after a senior housing development plan stalled."
       }
@@ -36,12 +36,32 @@
       "summary": {
         "id": 2,
         "zh_title": "哈佛大学推迟国会议员迎新活动",
-        "zh_summary": "哈佛大学因新当选的国会议员拒绝越过研究生罢工线而推迟迎新活动。",
+        "zh_summary": "哈佛大学因新当选的国会议员拒绝越过研究生罢工线而推迟了迎新活动。",
         "en_title": "Harvard postpones event for incoming members of Congress after new lawmakers refuse to cross grad student picket line",
-        "en_summary": "Harvard postponed an event for incoming members of Congress after new lawmakers refused to cross the graduate student picket line."
+        "en_summary": "Harvard has postponed an event for incoming members of Congress after new lawmakers refused to cross a graduate student picket line."
       }
     },
     "3": {
+      "topic": "Weston / Boston / Massachusetts",
+      "article": {
+        "title": "Livestream: Nvidia CEO Jensen Huang testifying at Senate Banking Committee hearing",
+        "description": "Thursday's hearing is ostensibly meant to focus on the debate over AI technology restrictions and how the U.S. can preserve a competitive advantage, but Huang will be repeatedly pressed about something more personal: his interactions with Alice Huang, a former top executive at Megaspeed reportedly linked to Chinese intelligence. The post Livestream: Nvidia CEO Jensen Huang testifying at Senate Banking Committee hearing appeared first on Boston.com .",
+        "url": "https://www.boston.com/news/national-news/2026/12/03/livestream-nvidia-ceo-jensen-huang-testifying-at-senate-banking-committee-hearing/",
+        "source": "Boston.com",
+        "published": "2026-12-03T14:41:30+00:00",
+        "image": "assets/news/f4124e54be853716eca65811.webp",
+        "placeholder": false,
+        "topic": "Weston / Boston / Massachusetts"
+      },
+      "summary": {
+        "id": 3,
+        "zh_title": "Nvidia首席执行官黄仁勋在参议院银行委员会听证会作证",
+        "zh_summary": "黄仁勋在听证会上将被反复询问与前高管艾丽斯·黄的互动，尽管听证会表面上是关于AI技术限制的辩论。",
+        "en_title": "Livestream: Nvidia CEO Jensen Huang testifying at Senate Banking Committee hearing",
+        "en_summary": "Jensen Huang will be pressed about his interactions with Alice Huang during a Senate Banking Committee hearing focused on AI technology restrictions."
+      }
+    },
+    "4": {
       "topic": "Weston / Boston / Massachusetts",
       "article": {
         "title": "AG will not bring charges in man’s death at South Bay jail, opens use-of-force civil rights investigation",
@@ -54,14 +74,14 @@
         "topic": "Weston / Boston / Massachusetts"
       },
       "summary": {
-        "id": 3,
-        "zh_title": "检察长不对南湾监狱男子死亡提起指控",
-        "zh_summary": "检察长安德里亚·坎贝尔表示，南湾监狱32岁男子沙科比·肯尼的死亡缺乏足够证据提起刑事指控。",
+        "id": 4,
+        "zh_title": "检察长不会对南湾监狱男子死亡提起指控",
+        "zh_summary": "检察长安德里亚·坎贝尔表示，关于32岁男子在南湾监狱死亡的案件缺乏足够证据提起刑事指控。",
         "en_title": "AG will not bring charges in man’s death at South Bay jail, opens use-of-force civil rights investigation",
-        "en_summary": "Attorney General Andrea Campbell said there is 'insufficient evidence' for criminal charges in the death of 32-year-old Shacoby Kenny at the South Bay House of Correction."
+        "en_summary": "Attorney General Andrea Campbell stated there is 'insufficient evidence' for criminal charges in the death of Shacoby Kenny at the South Bay House of Correction."
       }
     },
-    "4": {
+    "5": {
       "topic": "Weston / Boston / Massachusetts",
       "article": {
         "title": "Warren declines to say if she voted for Schumer or Van Hollen in Senate leadership vote",
@@ -74,31 +94,11 @@
         "topic": "Weston / Boston / Massachusetts"
       },
       "summary": {
-        "id": 4,
+        "id": 5,
         "zh_title": "沃伦拒绝透露在参议院领导投票中投票给谁",
         "zh_summary": "沃伦表示：“现在一切都在向前发展。”",
         "en_title": "Warren declines to say if she voted for Schumer or Van Hollen in Senate leadership vote",
-        "en_summary": "Warren said, 'It’s all about moving forward now.'"
-      }
-    },
-    "5": {
-      "topic": "Weston / Boston / Massachusetts",
-      "article": {
-        "title": "Chihuahua attacked and killed by other dog in Randolph, owner says",
-        "description": "The pitbull was euthanized following the attack, the victim's owner said. The post Chihuahua attacked and killed by other dog in Randolph, owner says appeared first on Boston.com .",
-        "url": "https://www.boston.com/news/local-news/2026/12/01/chihuahua-attacked-and-killed-by-other-dog-in-randolph-owner-says/",
-        "source": "Boston.com",
-        "published": "2026-12-02T03:02:01+00:00",
-        "image": "assets/news/70d92d5b1f7d7c9ce332fd9e.webp",
-        "placeholder": false,
-        "topic": "Weston / Boston / Massachusetts"
-      },
-      "summary": {
-        "id": 5,
-        "zh_title": "拉德福德一只吉娃娃被其他狗攻击致死",
-        "zh_summary": "受害者的主人表示，攻击后的比特犬被安乐死。",
-        "en_title": "Chihuahua attacked and killed by other dog in Randolph, owner says",
-        "en_summary": "The victim's owner said the pitbull was euthanized following the attack."
+        "en_summary": "Warren declined to disclose whether she voted for Schumer or Van Hollen in the Senate leadership vote, stating, 'It’s all about moving forward now.'"
       }
     },
     "6": {
@@ -108,15 +108,15 @@
         "description": "Nvidia chips were used to train an Iranian-owned satellite's AI, according to documents reviewed by CNBC. The satellite targeted U.S. military bases.",
         "url": "https://www.cnbc.com/2026/12/03/nvidia-china-iran-satellite-attack.html",
         "source": "CNBC",
-        "published": "2026-12-03T14:05:40+00:00",
+        "published": "2026-12-03T17:53:01+00:00",
         "image": "assets/news/c0c7fe3e182c715462ab94fb.jpg",
         "placeholder": false,
         "topic": "World News / Global"
       },
       "summary": {
         "id": 6,
-        "zh_title": "英伟达芯片帮助训练中国卫星的人工智能",
-        "zh_summary": "据CNBC审查的文件显示，英伟达芯片被用于训练一颗伊朗拥有的卫星的人工智能，该卫星瞄准美国军事基地。",
+        "zh_title": "Nvidia芯片帮助训练中国卫星的AI",
+        "zh_summary": "Nvidia芯片被用于训练一颗伊朗拥有的卫星的AI，该卫星瞄准了美国军事基地。",
         "en_title": "Nvidia’s chips helped train a Chinese satellite’s AI. Then Iran used it to attack the U.S.",
         "en_summary": "Nvidia chips were used to train an Iranian-owned satellite's AI, which targeted U.S. military bases."
       }
@@ -136,9 +136,9 @@
       "summary": {
         "id": 7,
         "zh_title": "洛克希德·马丁推出更便宜的导弹",
-        "zh_summary": "洛克希德表示，JASSM ACE GL导弹的射程约为560英里，成本可低至JASSM-ER的一半，具备多种发射选项。",
+        "zh_summary": "洛克希德表示，JASSM ACE GL导弹的射程约为560英里，成本可低至JASSM-ER的一半。",
         "en_title": "Lockheed Martin unveils cheaper missile as wars strain weapons stockpiles",
-        "en_summary": "Lockheed says JASSM ACE GL will offer a range of around 560 miles and cost up to half as much as JASSM-ER, with ground, air and surface launch options."
+        "en_summary": "Lockheed Martin has unveiled the JASSM ACE GL missile, which offers a range of around 560 miles and costs up to half as much as the JASSM-ER."
       }
     },
     "8": {
@@ -156,9 +156,9 @@
       "summary": {
         "id": 8,
         "zh_title": "莫迪推动重新划分印度选区获得议会批准",
-        "zh_summary": "莫迪表示，重新划分法案将确保“女性在决策过程中的更大发言权”。",
+        "zh_summary": "莫迪表示，重新划分法案将确保女性在决策过程中的更大发言权。",
         "en_title": "Modi’s push to redraw India's electoral map gets parliamentary approval as rivals warn of power grab",
-        "en_summary": "Modi says delimitation bills will ensure 'greater say for women in the decision-making process' and 'ensure a greater canvas for fulfilling the aspirations of a rising India.'"
+        "en_summary": "Modi's delimitation bills have received parliamentary approval, aimed at ensuring 'greater say for women in the decision-making process.'"
       }
     },
     "9": {
@@ -176,12 +176,32 @@
       "summary": {
         "id": 9,
         "zh_title": "欧元区通胀从三年高点回落",
-        "zh_summary": "欧洲受到与伊朗战争和持续的俄乌战争相关的能源价格冲击的严重影响。",
+        "zh_summary": "欧洲受到与伊朗战争和持续的俄乌战争相关的能源价格冲击。",
         "en_title": "Euro zone inflation eases from three-year high — but rate hike still looms",
-        "en_summary": "Europe has been hit hard by an energy price shock tied to the Iran war and the ongoing Russia-Ukraine war."
+        "en_summary": "Euro zone inflation has eased from a three-year high, but the region continues to face challenges from energy price shocks linked to the Iran war and the ongoing Russia-Ukraine conflict."
       }
     },
     "10": {
+      "topic": "World News / Global",
+      "article": {
+        "title": "'Do not ignore this’: Tech giants urge post-quantum encryption after NSA cybersecurity warning",
+        "description": "Tech giants issued a call on Thursday for firms to adopt stronger encryption to resist quantum computers after a breakthrough in cryptographic discoveries.",
+        "url": "https://www.cnbc.com/2026/12/03/tech-microsoft-anthropic-quantum-crypto-nsa-warning.html",
+        "source": "CNBC",
+        "published": "2026-12-03T15:00:11+00:00",
+        "image": "assets/news/aa4cb80215dd9f6bdab1b7de.jpg",
+        "placeholder": false,
+        "topic": "World News / Global"
+      },
+      "summary": {
+        "id": 10,
+        "zh_title": "科技巨头呼吁采用后量子加密",
+        "zh_summary": "科技巨头在NSA网络安全警告后呼吁企业采用更强的加密技术以抵御量子计算机。",
+        "en_title": "'Do not ignore this’: Tech giants urge post-quantum encryption after NSA cybersecurity warning",
+        "en_summary": "Tech giants have urged firms to adopt stronger encryption to resist quantum computers following a breakthrough in cryptographic discoveries."
+      }
+    },
+    "11": {
       "topic": "World News / Global",
       "article": {
         "title": "What will happen to Warren Buffett’s $158 billion fortune?",
@@ -194,31 +214,11 @@
         "topic": "World News / Global"
       },
       "summary": {
-        "id": 10,
+        "id": 11,
         "zh_title": "沃伦·巴菲特的1580亿美元财富将如何处理？",
         "zh_summary": "沃伦·巴菲特的遗产计划面临历史上最大的慈善挑战之一：如何在短时间内捐赠超过1580亿美元。",
         "en_title": "What will happen to Warren Buffett’s $158 billion fortune?",
-        "en_summary": "Warren Buffett's estate plan sets up one of the largest philanthropic challenges in history: how to give away more than $158 billion on a short timeline."
-      }
-    },
-    "11": {
-      "topic": "World News / Global",
-      "article": {
-        "title": "'Do not ignore this’: Tech giants urge post-quantum encryption after NSA cybersecurity warning",
-        "description": "Tech giants issued a call on Thursday for firms to adopt stronger encryption to resist quantum computers after a breakthrough in cryptographic discoveries.",
-        "url": "https://www.cnbc.com/2026/12/03/tech-microsoft-anthropic-quantum-crypto-nsa-warning.html",
-        "source": "CNBC",
-        "published": "2026-12-03T11:46:16+00:00",
-        "image": "assets/news/aa4cb80215dd9f6bdab1b7de.jpg",
-        "placeholder": false,
-        "topic": "World News / Global"
-      },
-      "summary": {
-        "id": 11,
-        "zh_title": "科技巨头呼吁采用后量子加密",
-        "zh_summary": "科技巨头在NSA网络安全警告后呼吁企业采用更强的加密技术以抵御量子计算机。",
-        "en_title": "'Do not ignore this’: Tech giants urge post-quantum encryption after NSA cybersecurity warning",
-        "en_summary": "Tech giants issued a call for firms to adopt stronger encryption to resist quantum computers after a breakthrough in cryptographic discoveries."
+        "en_summary": "Warren Buffett's estate plan presents one of the largest philanthropic challenges in history: how to give away more than $158 billion on a short timeline."
       }
     },
     "12": {
@@ -236,12 +236,32 @@
       "summary": {
         "id": 12,
         "zh_title": "11月创纪录的“疯狂”高温",
-        "zh_summary": "地球11月的平均温度飙升至许多气候模型预计要到2030年代才会达到的水平，科学家称这些读数为“可怕”、“疯狂”。",
+        "zh_summary": "地球11月的平均温度飙升至许多气候模型预计要到2030年代才能达到的水平。",
         "en_title": "'Crazy' November record heat hit levels not expected until the 2030s",
         "en_summary": "Earth's average temperature for November soared to a level of warmth many climate models didn't expect for seven or eight more years."
       }
     },
     "13": {
+      "topic": "World News / Global",
+      "article": {
+        "title": "German embassy in Kyiv damaged as eight killed in Russian drone attacks, Ukraine says",
+        "description": "Six others have been killed in a Russian air strike on the main bus terminal in Ukraine's second largest city, Kharkiv, local officials say.",
+        "url": "https://www.bbc.com/news/articles/cx7v2m90p87qo",
+        "source": "BBC News",
+        "published": "2026-12-02T16:35:27Z",
+        "image": "assets/news/e7dd50bb6259304472141cc0.jpg",
+        "placeholder": false,
+        "topic": "World News / Global"
+      },
+      "summary": {
+        "id": 13,
+        "zh_title": "基辅德国大使馆遭损坏，八人在俄无人机袭击中遇难",
+        "zh_summary": "乌克兰官员称，俄军空袭乌克兰第二大城市哈尔科夫的主要公交总站，造成六人遇难。",
+        "en_title": "German embassy in Kyiv damaged as eight killed in Russian drone attacks, Ukraine says",
+        "en_summary": "Eight people have been killed in Russian drone attacks, including damage to the German embassy in Kyiv and a strike on a bus terminal in Kharkiv."
+      }
+    },
+    "14": {
       "topic": "World News / Global",
       "article": {
         "title": "Supreme Court  tackles its latest gun controversy in test of AR-15-style weapons bans",
@@ -254,51 +274,31 @@
         "topic": "World News / Global"
       },
       "summary": {
-        "id": 13,
-        "zh_title": "最高法院处理最新枪支争议",
-        "zh_summary": "最高法院周三听取一起重大枪支案件的辩论，该案件还评估各州的权利。",
-        "en_title": "Supreme Court tackles its latest gun controversy in test of AR-15-style weapons bans",
-        "en_summary": "The Supreme Court hears arguments in a major gun case that also assesses states' rights."
-      }
-    },
-    "14": {
-      "topic": "World News / Global",
-      "article": {
-        "title": "Major crypto political donors lend Trump Media $450 million to help repay debt",
-        "description": "Coinbase and Blockchain.com collectively lent Trump Media $450 million through affiliates to help repay debt tied to its bitcoin bet.",
-        "url": "https://www.cnbc.com/2026/12/03/trump-media-coinbase-blockchain-crypto-loans.html",
-        "source": "CNBC",
-        "published": "2026-12-03T14:23:01+00:00",
-        "image": "assets/news/5eb0ea6212f9bda21c8757af.jpg",
-        "placeholder": false,
-        "topic": "World News / Global"
-      },
-      "summary": {
         "id": 14,
-        "zh_title": "主要加密政治捐赠者向特朗普媒体借款4.5亿美元",
-        "zh_summary": "Coinbase和Blockchain.com通过附属公司向特朗普媒体借款4.5亿美元，以帮助偿还与其比特币投资相关的债务。",
-        "en_title": "Major crypto political donors lend Trump Media $450 million to help repay debt",
-        "en_summary": "Coinbase and Blockchain.com collectively lent Trump Media $450 million through affiliates to help repay debt tied to its bitcoin bet."
+        "zh_title": "最高法院处理最新枪支争议",
+        "zh_summary": "最高法院在周三听取了一起主要枪支案件的辩论，该案件还评估了各州的权利。",
+        "en_title": "Supreme Court tackles its latest gun controversy in test of AR-15-style weapons bans",
+        "en_summary": "The Supreme Court is hearing arguments in a major gun case that assesses states' rights regarding AR-15-style weapons bans."
       }
     },
     "15": {
       "topic": "World News / Global",
       "article": {
-        "title": "Our top 10 things to watch in the stock market Thursday",
-        "description": "Cybersecurity concerns are crushing bitcoin and hurting the stock market.",
-        "url": "https://www.cnbc.com/investingclub/2026/12/03/our-top-10-things-to-watch-in-the-stock-market-thursday.html",
+        "title": "Toyota expects record RAV4 U.S. sales in 2027 after tough transition year",
+        "description": "The RAV4 is a crucial product for the Japanese automaker and has been among the bestselling vehicles in the U.S. for a decade but sales have fallen in 2026.",
+        "url": "https://www.cnbc.com/2026/12/03/toyota-rav4-sales-2027.html",
         "source": "CNBC",
-        "published": "2026-12-03T14:05:32+00:00",
-        "image": "assets/news/f90f05cb6fca3f1cd4edf992.jpg",
+        "published": "2026-12-03T17:12:30+00:00",
+        "image": "assets/news/78d672d9c227f0898cc440e2.jpg",
         "placeholder": false,
         "topic": "World News / Global"
       },
       "summary": {
         "id": 15,
-        "zh_title": "我们周四股市关注的十大事项",
-        "zh_summary": "网络安全问题正在压制比特币并影响股市。",
-        "en_title": "Our top 10 things to watch in the stock market Thursday",
-        "en_summary": "Cybersecurity concerns are crushing bitcoin and hurting the stock market."
+        "zh_title": "丰田预计2027年RAV4在美国销量创纪录",
+        "zh_summary": "RAV4是丰田的重要产品，尽管2026年销量下降，但预计2027年将创下新高。",
+        "en_title": "Toyota expects record RAV4 U.S. sales in 2027 after tough transition year",
+        "en_summary": "Toyota expects record sales for the RAV4 in the U.S. in 2027, despite a tough transition year and a decline in sales in 2026."
       }
     }
   }
