@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-03",
+  "checked_at": "2026-12-04",
   "slots": {
     "1": {
       "topic": "Weston / Boston / Massachusetts",
@@ -16,9 +16,9 @@
       "summary": {
         "id": 1,
         "zh_title": "西顿62英亩开发用地重新上市",
-        "zh_summary": "西顿的一块62英亩土地因老年住房开发计划停滞而重新上市，适合多种选项，包括独栋住宅。",
+        "zh_summary": "由于老年住房开发计划停滞，西顿的一块62英亩土地被重新推向市场，适合多种选项，包括独栋住宅。",
         "en_title": "62-Acre Development Site Back on Market in Weston",
-        "en_summary": "A 62-acre parcel in Weston is being marketed for sale as suitable for a variety of options including single-family homes after a senior housing development plan stalled."
+        "en_summary": "After a senior housing development plan stalled, a 62-acre parcel in Weston is being marketed for sale as suitable for a variety of options including single-family homes."
       }
     },
     "2": {
@@ -36,12 +36,32 @@
       "summary": {
         "id": 2,
         "zh_title": "哈佛大学推迟国会议员迎新活动",
-        "zh_summary": "哈佛大学因新当选的国会议员拒绝越过研究生罢工线而推迟迎新活动。",
+        "zh_summary": "哈佛大学因新当选的国会议员拒绝越过研究生罢工线而推迟了迎新活动。",
         "en_title": "Harvard postpones event for incoming members of Congress after new lawmakers refuse to cross grad student picket line",
-        "en_summary": "Harvard has postponed an event for incoming members of Congress after new lawmakers refused to cross the graduate student picket line."
+        "en_summary": "\"In postponing this historic event, Harvard would rather risk the reputation and influence they could have held with this incoming class than pay their workers more than $26,000 a year.\""
       }
     },
     "3": {
+      "topic": "Weston / Boston / Massachusetts",
+      "article": {
+        "title": "Hyannis Main Street is getting a major makeover, including a switch to 2-way traffic",
+        "description": "Barnstable officials expect to complete the downtown transformation by late fall 2027 or early 2028. The post Hyannis Main Street is getting a major makeover, including a switch to 2-way traffic appeared first on Boston.com .",
+        "url": "https://www.boston.com/news/local-news/2026/12/04/hyannis-main-street-is-getting-a-major-makeover-including-a-switch-to-2-way-traffic/",
+        "source": "Boston.com",
+        "published": "2026-12-04T17:38:25+00:00",
+        "image": "assets/news/dd49004f3ceab0d33da25371.webp",
+        "placeholder": false,
+        "topic": "Weston / Boston / Massachusetts"
+      },
+      "summary": {
+        "id": 3,
+        "zh_title": "海安主街将进行重大改造",
+        "zh_summary": "巴恩斯特布尔官员预计将在2027年秋季末或2028年初完成市中心的改造。",
+        "en_title": "Hyannis Main Street is getting a major makeover, including a switch to 2-way traffic",
+        "en_summary": "Barnstable officials expect to complete the downtown transformation by late fall 2027 or early 2028."
+      }
+    },
+    "4": {
       "topic": "Weston / Boston / Massachusetts",
       "article": {
         "title": "NFL insider: Drake Maye has ‘cloudier case’ for a major extension compared to other 2024 QBs",
@@ -54,14 +74,14 @@
         "topic": "Weston / Boston / Massachusetts"
       },
       "summary": {
-        "id": 3,
+        "id": 4,
         "zh_title": "NFL内部人士：德雷克·梅耶的续约前景不明朗",
-        "zh_summary": "德雷克·梅耶有资格在本赛季与爱国者队签署新合同，但续约前景不如其他2024年四分卫明朗。",
+        "zh_summary": "德雷克·梅耶有资格在本赛季与爱国者队签署新合同。",
         "en_title": "NFL insider: Drake Maye has ‘cloudier case’ for a major extension compared to other 2024 QBs",
-        "en_summary": "Drake Maye is eligible to sign a new contract with the Patriots this offseason, but his case for a major extension is less clear compared to other 2024 quarterbacks."
+        "en_summary": "Drake Maye is eligible to sign a new contract with the Patriots this offseason."
       }
     },
-    "4": {
+    "5": {
       "topic": "Weston / Boston / Massachusetts",
       "article": {
         "title": "With QB returning, Boston College football needs to plug the gaps to improve on 5-7 record",
@@ -74,54 +94,54 @@
         "topic": "Weston / Boston / Massachusetts"
       },
       "summary": {
-        "id": 4,
-        "zh_title": "波士顿学院足球需填补空缺以改善战绩",
-        "zh_summary": "波士顿学院足球队需要填补阵容空缺，以改善5胜7负的战绩，教练比尔·奥布莱恩表示保留每位球员几乎不可能。",
-        "en_title": "With QB returning, Boston College football needs to plug the gaps to improve on 5-7 record",
-        "en_summary": "Boston College football needs to fill gaps to improve on their 5-7 record, as coach Bill O’Brien acknowledges that retaining every player on the roster is nearly impossible."
-      }
-    },
-    "5": {
-      "topic": "Weston / Boston / Massachusetts",
-      "article": {
-        "title": "Livestream: Nvidia CEO Jensen Huang testifying at Senate Banking Committee hearing",
-        "description": "Thursday's hearing is ostensibly meant to focus on the debate over AI technology restrictions and how the U.S. can preserve a competitive advantage, but Huang will be repeatedly pressed about something more personal: his interactions with Alice Huang, a former top executive at Megaspeed reportedly linked to Chinese intelligence. The post Livestream: Nvidia CEO Jensen Huang testifying at Senate Banking Committee hearing appeared first on Boston.com .",
-        "url": "https://www.boston.com/news/national-news/2026/12/03/livestream-nvidia-ceo-jensen-huang-testifying-at-senate-banking-committee-hearing/",
-        "source": "Boston.com",
-        "published": "2026-12-03T14:41:30+00:00",
-        "image": "assets/news/f4124e54be853716eca65811.webp",
-        "placeholder": false,
-        "topic": "Weston / Boston / Massachusetts"
-      },
-      "summary": {
         "id": 5,
-        "zh_title": "Nvidia首席执行官在参议院银行委员会听证会作证",
-        "zh_summary": "Nvidia首席执行官黄仁勋将在参议院银行委员会听证会上作证，讨论AI技术限制及其个人事务。",
-        "en_title": "Livestream: Nvidia CEO Jensen Huang testifying at Senate Banking Committee hearing",
-        "en_summary": "Nvidia CEO Jensen Huang will testify at a Senate Banking Committee hearing focused on AI technology restrictions and his personal interactions with a former executive linked to Chinese intelligence."
+        "zh_title": "波士顿学院足球需填补空缺以改善战绩",
+        "zh_summary": "比尔·奥布莱恩表示，保留每位球员几乎是不可能的，球队需要评估谁会回来，谁会离开。",
+        "en_title": "With QB returning, Boston College football needs to plug the gaps to improve on 5-7 record",
+        "en_summary": "Bill O’Brien knows retaining every player on the roster is nearly impossible."
       }
     },
     "6": {
       "topic": "World News / Global",
       "article": {
-        "title": "AI is fueling a cyberattack explosion. The cryptography finding is a 'major earthquake'",
-        "description": "Cybersecurity teams are facing rising AI-assisted attacks as Anthropic’s research has added urgency to post-quantum migration",
-        "url": "https://www.cnbc.com/2026/12/03/ai-cybersecurity-post-quantum-encryption.html",
+        "title": "Trump says he ‘saw nothing criminal’ in Huang’s testimony, wants Congress to wrap hearings",
+        "description": "Nvidia CEO Jensen Huang was grilled by senators about his affair with a suspected Chinese spy whose company is under investigation for possible chip diversion.",
+        "url": "https://www.cnbc.com/2026/12/04/trump-jensen-huang-nvidia-china.html",
         "source": "CNBC",
-        "published": "2026-12-03T23:47:56+00:00",
-        "image": "assets/news/c76d8c34bbd109ba1ecf0085.jpg",
+        "published": "2026-12-04T16:50:00+00:00",
+        "image": "assets/news/4759b2193b798da03974e219.jpg",
         "placeholder": false,
         "topic": "World News / Global"
       },
       "summary": {
         "id": 6,
-        "zh_title": "AI助推网络攻击激增",
-        "zh_summary": "网络安全团队面临日益增加的AI辅助攻击，Anthropic的研究加快了后量子迁移的紧迫性。",
-        "en_title": "AI is fueling a cyberattack explosion. The cryptography finding is a 'major earthquake'",
-        "en_summary": "Cybersecurity teams are facing rising AI-assisted attacks as Anthropic’s research has added urgency to post-quantum migration."
+        "zh_title": "特朗普称未见黄仁勋证词中有犯罪行为",
+        "zh_summary": "英伟达首席执行官黄仁勋因与一名涉嫌中国间谍的关系而受到参议员的质询。",
+        "en_title": "Trump says he ‘saw nothing criminal’ in Huang’s testimony, wants Congress to wrap hearings",
+        "en_summary": "Nvidia CEO Jensen Huang was grilled by senators about his affair with a suspected Chinese spy whose company is under investigation for possible chip diversion."
       }
     },
     "7": {
+      "topic": "World News / Global",
+      "article": {
+        "title": "Sen. Van Hollen on Nvidia scandal: 'Howard Lutnick is right at the middle of this'",
+        "description": "Sen. Chris Van Hollen says Commerce Secretary Howard Lutnick knew about warnings of Nvidia chip smuggling to China and \"did nothing about it.\"",
+        "url": "https://www.npr.org/2026/12/04/nx-s1-6063602/nvidia-jensen-huang-van-hollen-trump-lutnick",
+        "source": "NPR",
+        "published": "2026-12-04T11:42:37+00:00",
+        "image": "assets/news/c6020c6b67e1b27413737985.webp",
+        "placeholder": false,
+        "topic": "World News / Global"
+      },
+      "summary": {
+        "id": 7,
+        "zh_title": "范霍伦参议员谈英伟达丑闻",
+        "zh_summary": "范霍伦参议员表示，商务部长霍华德·卢特尼克知道英伟达芯片走私中国的警告，但“没有采取任何行动”。",
+        "en_title": "Sen. Van Hollen on Nvidia scandal: 'Howard Lutnick is right at the middle of this'",
+        "en_summary": "Sen. Chris Van Hollen says Commerce Secretary Howard Lutnick knew about warnings of Nvidia chip smuggling to China and 'did nothing about it.'"
+      }
+    },
+    "8": {
       "topic": "World News / Global",
       "article": {
         "title": "Anthropic to join Nasdaq-100 Index under fast-entry rules for newly listed companies",
@@ -134,31 +154,11 @@
         "topic": "World News / Global"
       },
       "summary": {
-        "id": 7,
-        "zh_title": "Anthropic将以快速入选规则加入纳斯达克100指数",
-        "zh_summary": "Anthropic将在12月根据新上市公司的加速入选程序加入纳斯达克100指数。",
+        "id": 8,
+        "zh_title": "Anthropic将加入纳斯达克100指数",
+        "zh_summary": "Anthropic将在12月根据新上市公司的快速入选规则加入纳斯达克100指数。",
         "en_title": "Anthropic to join Nasdaq-100 Index under fast-entry rules for newly listed companies",
         "en_summary": "Anthropic will join the Nasdaq-100 Index in December under an accelerated inclusion process for newly listed companies."
-      }
-    },
-    "8": {
-      "topic": "World News / Global",
-      "article": {
-        "title": "Nvidia’s chips helped train a Chinese satellite’s AI. Then Iran used it to attack the U.S.",
-        "description": "Nvidia chips were used to train an Iranian-owned satellite's AI, according to documents reviewed by CNBC. The satellite targeted U.S. military bases.",
-        "url": "https://www.cnbc.com/2026/12/03/nvidia-china-iran-satellite-attack.html",
-        "source": "CNBC",
-        "published": "2026-12-03T17:53:01+00:00",
-        "image": "assets/news/c0c7fe3e182c715462ab94fb.jpg",
-        "placeholder": false,
-        "topic": "World News / Global"
-      },
-      "summary": {
-        "id": 8,
-        "zh_title": "Nvidia芯片帮助训练中国卫星的AI",
-        "zh_summary": "Nvidia芯片被用于训练一颗伊朗拥有的卫星的AI，该卫星针对美国军事基地。",
-        "en_title": "Nvidia’s chips helped train a Chinese satellite’s AI. Then Iran used it to attack the U.S.",
-        "en_summary": "Nvidia chips were used to train an Iranian-owned satellite's AI, which targeted U.S. military bases."
       }
     },
     "9": {
@@ -176,9 +176,9 @@
       "summary": {
         "id": 9,
         "zh_title": "洛克希德·马丁推出更便宜的导弹",
-        "zh_summary": "洛克希德·马丁表示，JASSM ACE GL导弹的射程约为560英里，成本可低至JASSM-ER的一半。",
+        "zh_summary": "洛克希德表示，JASSM ACE GL的射程约为560英里，成本可低至JASSM-ER的一半。",
         "en_title": "Lockheed Martin unveils cheaper missile as wars strain weapons stockpiles",
-        "en_summary": "Lockheed Martin says the JASSM ACE GL will offer a range of around 560 miles and cost up to half as much as the JASSM-ER."
+        "en_summary": "Lockheed says JASSM ACE GL will offer a range of around 560 miles and cost up to half as much as JASSM-ER."
       }
     },
     "10": {
@@ -195,13 +195,53 @@
       },
       "summary": {
         "id": 10,
-        "zh_title": "莫迪推动印度选举地图重绘获得议会批准",
-        "zh_summary": "莫迪表示，重新划分选区法案将确保女性在决策过程中的更大发言权。",
+        "zh_title": "莫迪推动重新划分印度选区",
+        "zh_summary": "莫迪表示，重新划分法案将确保“女性在决策过程中的更大发言权”。",
         "en_title": "Modi’s push to redraw India's electoral map gets parliamentary approval as rivals warn of power grab",
         "en_summary": "Modi says delimitation bills will ensure 'greater say for women in the decision-making process' and 'ensure a greater canvas for fulfilling the aspirations of a rising India.'"
       }
     },
     "11": {
+      "topic": "World News / Global",
+      "article": {
+        "title": "Planes drop leaflets over Havana calling for free Cuban elections",
+        "description": "Two small planes dropped leaflets over Havana, demanding rights including free elections and free speech, in a move denounced by Cuban President Miguel Díaz-Canel as an anti-government provocation.",
+        "url": "https://www.npr.org/2026/12/04/nx-s1-6065247/planes-drop-leaflets-cuba",
+        "source": "NPR",
+        "published": "2026-12-04T17:45:22+00:00",
+        "image": "assets/news/fd469057e03db00e45979793.jpg",
+        "placeholder": false,
+        "topic": "World News / Global"
+      },
+      "summary": {
+        "id": 11,
+        "zh_title": "飞机在哈瓦那投放传单呼吁自由选举",
+        "zh_summary": "两架小型飞机在哈瓦那投放传单，要求包括自由选举和言论自由的权利。",
+        "en_title": "Planes drop leaflets over Havana calling for free Cuban elections",
+        "en_summary": "Two small planes dropped leaflets over Havana, demanding rights including free elections and free speech."
+      }
+    },
+    "12": {
+      "topic": "World News / Global",
+      "article": {
+        "title": "The cyber industry’s 'open secret': AI attacks are overwhelming the firms meant to stop them",
+        "description": "Cybersecurity teams are facing rising AI-assisted attacks as Anthropic’s research has added urgency to post-quantum migration",
+        "url": "https://www.cnbc.com/2026/12/03/ai-cybersecurity-post-quantum-encryption.html",
+        "source": "CNBC",
+        "published": "2026-12-04T13:58:13+00:00",
+        "image": "assets/news/b4867b7304c361328f3128b4.jpg",
+        "placeholder": false,
+        "topic": "World News / Global"
+      },
+      "summary": {
+        "id": 12,
+        "zh_title": "网络行业面临AI攻击激增",
+        "zh_summary": "网络安全团队正面临日益增加的AI辅助攻击，迫切需要进行后量子迁移。",
+        "en_title": "The cyber industry’s 'open secret': AI attacks are overwhelming the firms meant to stop them",
+        "en_summary": "Cybersecurity teams are facing rising AI-assisted attacks as Anthropic’s research has added urgency to post-quantum migration."
+      }
+    },
+    "13": {
       "topic": "World News / Global",
       "article": {
         "title": "Euro zone inflation eases from three-year high — but rate hike still looms",
@@ -214,14 +254,14 @@
         "topic": "World News / Global"
       },
       "summary": {
-        "id": 11,
+        "id": 13,
         "zh_title": "欧元区通胀从三年高点回落",
         "zh_summary": "欧洲受到与伊朗战争和持续的俄乌战争相关的能源价格冲击。",
         "en_title": "Euro zone inflation eases from three-year high — but rate hike still looms",
         "en_summary": "Europe has been hit hard by an energy price shock tied to the Iran war and the ongoing Russia-Ukraine war."
       }
     },
-    "12": {
+    "14": {
       "topic": "World News / Global",
       "article": {
         "title": "'Do not ignore this’: Tech giants urge post-quantum encryption after NSA cybersecurity warning",
@@ -234,71 +274,31 @@
         "topic": "World News / Global"
       },
       "summary": {
-        "id": 12,
-        "zh_title": "科技巨头呼吁采用后量子加密",
-        "zh_summary": "科技巨头在NSA网络安全警告后呼吁企业采用更强的加密技术，以抵御量子计算机的威胁。",
-        "en_title": "'Do not ignore this’: Tech giants urge post-quantum encryption after NSA cybersecurity warning",
-        "en_summary": "Tech giants issued a call for firms to adopt stronger encryption to resist quantum computers after a breakthrough in cryptographic discoveries."
-      }
-    },
-    "13": {
-      "topic": "World News / Global",
-      "article": {
-        "title": "What will happen to Warren Buffett’s $158 billion fortune?",
-        "description": "Warren Buffett's estate plan sets up one of the largest philanthropic challenges in history: how to give away more than $158 billion on a short timeline.",
-        "url": "https://www.cnbc.com/2026/12/03/what-will-happen-to-warren-buffetts-158-billion-fortune.html",
-        "source": "CNBC",
-        "published": "2026-12-03T12:59:57+00:00",
-        "image": "assets/news/c355b44f3b26ac5b46c97986.jpg",
-        "placeholder": false,
-        "topic": "World News / Global"
-      },
-      "summary": {
-        "id": 13,
-        "zh_title": "沃伦·巴菲特的1580亿美元财富将如何处理？",
-        "zh_summary": "沃伦·巴菲特的遗产计划面临历史上最大的慈善挑战：如何在短时间内捐赠超过1580亿美元。",
-        "en_title": "What will happen to Warren Buffett’s $158 billion fortune?",
-        "en_summary": "Warren Buffett's estate plan sets up one of the largest philanthropic challenges in history: how to give away more than $158 billion on a short timeline."
-      }
-    },
-    "14": {
-      "topic": "World News / Global",
-      "article": {
-        "title": "'Crazy' November record heat hit levels not expected until the 2030s",
-        "description": "Earth's average temperature for November soared to a level of warmth many climate models didn't expect for seven or eight more years. Scientists called the readings \"horrifying,\" \"insane\" and \"crazy.\"",
-        "url": "https://www.npr.org/2026/12/03/g-s1-156750/climate-november-record-heat",
-        "source": "NPR",
-        "published": "2026-12-03T06:55:46+00:00",
-        "image": "assets/news/4dfd89b81c07de23cf51eef2.webp",
-        "placeholder": false,
-        "topic": "World News / Global"
-      },
-      "summary": {
         "id": 14,
-        "zh_title": "11月创纪录的高温超出预期",
-        "zh_summary": "11月的全球平均气温达到了许多气候模型预计要到2030年代才能达到的水平，科学家称这些读数为“可怕”、“疯狂”。",
-        "en_title": "'Crazy' November record heat hit levels not expected until the 2030s",
-        "en_summary": "Earth's average temperature for November soared to a level of warmth many climate models didn't expect for seven or eight more years."
+        "zh_title": "科技巨头呼吁加强后量子加密",
+        "zh_summary": "科技巨头呼吁企业采用更强的加密技术，以抵御量子计算机的威胁。",
+        "en_title": "'Do not ignore this’: Tech giants urge post-quantum encryption after NSA cybersecurity warning",
+        "en_summary": "Tech giants issued a call on Thursday for firms to adopt stronger encryption to resist quantum computers after a breakthrough in cryptographic discoveries."
       }
     },
     "15": {
       "topic": "World News / Global",
       "article": {
-        "title": "Stock market today: Live updates",
-        "description": "November's highly anticipated jobs report is due on Friday.",
-        "url": "https://www.cnbc.com/2026/12/02/stock-market-today-live-updates.html",
+        "title": "Business leaders warn AI boom could be leaving Black Americans behind",
+        "description": "Business leaders expressed concern this week about the human impact of artificial intelligence, especially on minority communities.",
+        "url": "https://www.cnbc.com/2026/12/04/ai-black-workers-jobs.html",
         "source": "CNBC",
-        "published": "2026-12-02T23:11:51Z",
-        "image": "assets/news/f801c25e2dfee2f1c565311c.jpg",
+        "published": "2026-12-04T21:24:04+00:00",
+        "image": "assets/news/8a7f0a8df68b0eddb9265ed7.jpg",
         "placeholder": false,
         "topic": "World News / Global"
       },
       "summary": {
         "id": 15,
-        "zh_title": "今日股市：实时更新",
-        "zh_summary": "11月备受期待的就业报告将于周五发布。",
-        "en_title": "Stock market today: Live updates",
-        "en_summary": "November's highly anticipated jobs report is due on Friday."
+        "zh_title": "商业领袖警告AI繁荣可能使黑人美国人落后",
+        "zh_summary": "商业领袖对人工智能的社会影响表示担忧，特别是对少数族裔社区的影响。",
+        "en_title": "Business leaders warn AI boom could be leaving Black Americans behind",
+        "en_summary": "Business leaders expressed concern this week about the human impact of artificial intelligence, especially on minority communities."
       }
     }
   }
