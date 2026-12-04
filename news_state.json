@@ -16,7 +16,7 @@
       "summary": {
         "id": 1,
         "zh_title": "西顿62英亩开发用地重新上市",
-        "zh_summary": "在老年住房开发计划停滞后，西顿的一块62英亩土地被重新推向市场，适合多种选项，包括独栋住宅。",
+        "zh_summary": "西顿的一块62英亩土地因老年住房开发计划停滞而重新上市，适合多种选项，包括独栋住宅。",
         "en_title": "62-Acre Development Site Back on Market in Weston",
         "en_summary": "A 62-acre parcel in Weston is being marketed for sale as suitable for a variety of options including single-family homes after a senior housing development plan stalled."
       }
@@ -36,12 +36,52 @@
       "summary": {
         "id": 2,
         "zh_title": "哈佛大学推迟国会议员迎新活动",
-        "zh_summary": "哈佛大学因新当选的国会议员拒绝越过研究生罢工线而推迟了迎新活动。",
+        "zh_summary": "哈佛大学因新当选的国会议员拒绝越过研究生罢工线而推迟迎新活动。",
         "en_title": "Harvard postpones event for incoming members of Congress after new lawmakers refuse to cross grad student picket line",
-        "en_summary": "Harvard has postponed an event for incoming members of Congress after new lawmakers refused to cross a graduate student picket line."
+        "en_summary": "Harvard has postponed an event for incoming members of Congress after new lawmakers refused to cross the graduate student picket line."
       }
     },
     "3": {
+      "topic": "Weston / Boston / Massachusetts",
+      "article": {
+        "title": "NFL insider: Drake Maye has ‘cloudier case’ for a major extension compared to other 2024 QBs",
+        "description": "Drake Maye is eligible to sign a new contract with the Patriots this offseason. The post NFL insider: Drake Maye has ‘cloudier case’ for a major extension compared to other 2024 QBs appeared first on Boston.com .",
+        "url": "https://www.boston.com/sports/new-england-patriots/2026/12/03/new-england-patriots-nfl-football-jeremy-fowler-drake-maye-espn-contract-extension/",
+        "source": "Boston.com",
+        "published": "2026-12-04T03:29:28+00:00",
+        "image": "assets/news/952cb9c1106fdf4f9673590a.webp",
+        "placeholder": false,
+        "topic": "Weston / Boston / Massachusetts"
+      },
+      "summary": {
+        "id": 3,
+        "zh_title": "NFL内部人士：德雷克·梅耶的续约前景不明朗",
+        "zh_summary": "德雷克·梅耶有资格在本赛季与爱国者队签署新合同，但续约前景不如其他2024年四分卫明朗。",
+        "en_title": "NFL insider: Drake Maye has ‘cloudier case’ for a major extension compared to other 2024 QBs",
+        "en_summary": "Drake Maye is eligible to sign a new contract with the Patriots this offseason, but his case for a major extension is less clear compared to other 2024 quarterbacks."
+      }
+    },
+    "4": {
+      "topic": "Weston / Boston / Massachusetts",
+      "article": {
+        "title": "With QB returning, Boston College football needs to plug the gaps to improve on 5-7 record",
+        "description": "Bill O’Brien knows retaining every player on the roster is nearly impossible. “You have to see who comes back and who leaves,” O’Brien said. “That’s something that we don’t know right now.” Last season, Boston College football lost 31 players to the transfer portal. O’Brien has watched athletes like Reed Harris (Arizona State) and Omar […] The post With QB returning, Boston College football needs to plug the gaps to improve on 5-7 record appeared first on Boston.com .",
+        "url": "https://www.boston.com/sports/college-sports/2026/12/03/boston-college-football-offseason-preview-mason-mckenzie-bill-obrien/",
+        "source": "Boston.com",
+        "published": "2026-12-03T20:14:02+00:00",
+        "image": "assets/news/484daed3a84c9e34d1c5c250.webp",
+        "placeholder": false,
+        "topic": "Weston / Boston / Massachusetts"
+      },
+      "summary": {
+        "id": 4,
+        "zh_title": "波士顿学院足球需填补空缺以改善战绩",
+        "zh_summary": "波士顿学院足球队需要填补阵容空缺，以改善5胜7负的战绩，教练比尔·奥布莱恩表示保留每位球员几乎不可能。",
+        "en_title": "With QB returning, Boston College football needs to plug the gaps to improve on 5-7 record",
+        "en_summary": "Boston College football needs to fill gaps to improve on their 5-7 record, as coach Bill O’Brien acknowledges that retaining every player on the roster is nearly impossible."
+      }
+    },
+    "5": {
       "topic": "Weston / Boston / Massachusetts",
       "article": {
         "title": "Livestream: Nvidia CEO Jensen Huang testifying at Senate Banking Committee hearing",
@@ -54,54 +94,54 @@
         "topic": "Weston / Boston / Massachusetts"
       },
       "summary": {
-        "id": 3,
-        "zh_title": "Nvidia首席执行官黄仁勋在参议院银行委员会听证会作证",
-        "zh_summary": "黄仁勋在听证会上将被反复询问与前高管艾丽斯·黄的互动，尽管听证会表面上是关于AI技术限制的辩论。",
-        "en_title": "Livestream: Nvidia CEO Jensen Huang testifying at Senate Banking Committee hearing",
-        "en_summary": "Jensen Huang will be pressed about his interactions with Alice Huang during a Senate Banking Committee hearing focused on AI technology restrictions."
-      }
-    },
-    "4": {
-      "topic": "Weston / Boston / Massachusetts",
-      "article": {
-        "title": "AG will not bring charges in man’s death at South Bay jail, opens use-of-force civil rights investigation",
-        "description": "Attorney General Andrea Campbell said there is “insufficient evidence” for criminal charges in the death of 32-year-old Shacoby Kenny at the South Bay House of Correction. The post AG will not bring charges in man’s death at South Bay jail, opens use-of-force civil rights investigation appeared first on Boston.com .",
-        "url": "https://www.boston.com/news/local-news/2026/12/02/attorney-general-inmate-death-south-bay-shacoby-kenny/",
-        "source": "Boston.com",
-        "published": "2026-12-03T03:56:07+00:00",
-        "image": "assets/news/94bddd3c7afe8369ec5efa08.webp",
-        "placeholder": false,
-        "topic": "Weston / Boston / Massachusetts"
-      },
-      "summary": {
-        "id": 4,
-        "zh_title": "检察长不会对南湾监狱男子死亡提起指控",
-        "zh_summary": "检察长安德里亚·坎贝尔表示，关于32岁男子在南湾监狱死亡的案件缺乏足够证据提起刑事指控。",
-        "en_title": "AG will not bring charges in man’s death at South Bay jail, opens use-of-force civil rights investigation",
-        "en_summary": "Attorney General Andrea Campbell stated there is 'insufficient evidence' for criminal charges in the death of Shacoby Kenny at the South Bay House of Correction."
-      }
-    },
-    "5": {
-      "topic": "Weston / Boston / Massachusetts",
-      "article": {
-        "title": "Warren declines to say if she voted for Schumer or Van Hollen in Senate leadership vote",
-        "description": "\"It’s all about moving forward now.\" Warren said. The post Warren declines to say if she voted for Schumer or Van Hollen in Senate leadership vote appeared first on Boston.com .",
-        "url": "https://www.boston.com/news/politics/2026/12/02/warren-declines-to-say-if-she-voted-for-schumer-or-van-hollen-in-senate-leadership-vote/",
-        "source": "Boston.com",
-        "published": "2026-12-02T23:27:11+00:00",
-        "image": "assets/news/94d6ccee542de3fa5ae4c246.webp",
-        "placeholder": false,
-        "topic": "Weston / Boston / Massachusetts"
-      },
-      "summary": {
         "id": 5,
-        "zh_title": "沃伦拒绝透露在参议院领导投票中投票给谁",
-        "zh_summary": "沃伦表示：“现在一切都在向前发展。”",
-        "en_title": "Warren declines to say if she voted for Schumer or Van Hollen in Senate leadership vote",
-        "en_summary": "Warren declined to disclose whether she voted for Schumer or Van Hollen in the Senate leadership vote, stating, 'It’s all about moving forward now.'"
+        "zh_title": "Nvidia首席执行官在参议院银行委员会听证会作证",
+        "zh_summary": "Nvidia首席执行官黄仁勋将在参议院银行委员会听证会上作证，讨论AI技术限制及其个人事务。",
+        "en_title": "Livestream: Nvidia CEO Jensen Huang testifying at Senate Banking Committee hearing",
+        "en_summary": "Nvidia CEO Jensen Huang will testify at a Senate Banking Committee hearing focused on AI technology restrictions and his personal interactions with a former executive linked to Chinese intelligence."
       }
     },
     "6": {
+      "topic": "World News / Global",
+      "article": {
+        "title": "AI is fueling a cyberattack explosion. The cryptography finding is a 'major earthquake'",
+        "description": "Cybersecurity teams are facing rising AI-assisted attacks as Anthropic’s research has added urgency to post-quantum migration",
+        "url": "https://www.cnbc.com/2026/12/03/ai-cybersecurity-post-quantum-encryption.html",
+        "source": "CNBC",
+        "published": "2026-12-03T23:47:56+00:00",
+        "image": "assets/news/c76d8c34bbd109ba1ecf0085.jpg",
+        "placeholder": false,
+        "topic": "World News / Global"
+      },
+      "summary": {
+        "id": 6,
+        "zh_title": "AI助推网络攻击激增",
+        "zh_summary": "网络安全团队面临日益增加的AI辅助攻击，Anthropic的研究加快了后量子迁移的紧迫性。",
+        "en_title": "AI is fueling a cyberattack explosion. The cryptography finding is a 'major earthquake'",
+        "en_summary": "Cybersecurity teams are facing rising AI-assisted attacks as Anthropic’s research has added urgency to post-quantum migration."
+      }
+    },
+    "7": {
+      "topic": "World News / Global",
+      "article": {
+        "title": "Anthropic to join Nasdaq-100 Index under fast-entry rules for newly listed companies",
+        "description": "Anthropic will join the Nasdaq-100 Index in December under an accelerated inclusion process for newly listed companies, Nasdaq said.",
+        "url": "https://www.cnbc.com/2026/12/03/anthropic-will-join-the-nasdaq-100-on-dec-21.html",
+        "source": "CNBC",
+        "published": "2026-12-04T01:49:17+00:00",
+        "image": "assets/news/04990e045b07b45c01f057f3.jpg",
+        "placeholder": false,
+        "topic": "World News / Global"
+      },
+      "summary": {
+        "id": 7,
+        "zh_title": "Anthropic将以快速入选规则加入纳斯达克100指数",
+        "zh_summary": "Anthropic将在12月根据新上市公司的加速入选程序加入纳斯达克100指数。",
+        "en_title": "Anthropic to join Nasdaq-100 Index under fast-entry rules for newly listed companies",
+        "en_summary": "Anthropic will join the Nasdaq-100 Index in December under an accelerated inclusion process for newly listed companies."
+      }
+    },
+    "8": {
       "topic": "World News / Global",
       "article": {
         "title": "Nvidia’s chips helped train a Chinese satellite’s AI. Then Iran used it to attack the U.S.",
@@ -114,14 +154,14 @@
         "topic": "World News / Global"
       },
       "summary": {
-        "id": 6,
+        "id": 8,
         "zh_title": "Nvidia芯片帮助训练中国卫星的AI",
-        "zh_summary": "Nvidia芯片被用于训练一颗伊朗拥有的卫星的AI，该卫星瞄准了美国军事基地。",
+        "zh_summary": "Nvidia芯片被用于训练一颗伊朗拥有的卫星的AI，该卫星针对美国军事基地。",
         "en_title": "Nvidia’s chips helped train a Chinese satellite’s AI. Then Iran used it to attack the U.S.",
         "en_summary": "Nvidia chips were used to train an Iranian-owned satellite's AI, which targeted U.S. military bases."
       }
     },
-    "7": {
+    "9": {
       "topic": "World News / Global",
       "article": {
         "title": "Lockheed Martin unveils cheaper missile as wars strain weapons stockpiles",
@@ -134,14 +174,14 @@
         "topic": "World News / Global"
       },
       "summary": {
-        "id": 7,
+        "id": 9,
         "zh_title": "洛克希德·马丁推出更便宜的导弹",
-        "zh_summary": "洛克希德表示，JASSM ACE GL导弹的射程约为560英里，成本可低至JASSM-ER的一半。",
+        "zh_summary": "洛克希德·马丁表示，JASSM ACE GL导弹的射程约为560英里，成本可低至JASSM-ER的一半。",
         "en_title": "Lockheed Martin unveils cheaper missile as wars strain weapons stockpiles",
-        "en_summary": "Lockheed Martin has unveiled the JASSM ACE GL missile, which offers a range of around 560 miles and costs up to half as much as the JASSM-ER."
+        "en_summary": "Lockheed Martin says the JASSM ACE GL will offer a range of around 560 miles and cost up to half as much as the JASSM-ER."
       }
     },
-    "8": {
+    "10": {
       "topic": "World News / Global",
       "article": {
         "title": "Modi’s push to redraw India's electoral map gets parliamentary approval as rivals warn of power grab",
@@ -154,14 +194,14 @@
         "topic": "World News / Global"
       },
       "summary": {
-        "id": 8,
-        "zh_title": "莫迪推动重新划分印度选区获得议会批准",
-        "zh_summary": "莫迪表示，重新划分法案将确保女性在决策过程中的更大发言权。",
+        "id": 10,
+        "zh_title": "莫迪推动印度选举地图重绘获得议会批准",
+        "zh_summary": "莫迪表示，重新划分选区法案将确保女性在决策过程中的更大发言权。",
         "en_title": "Modi’s push to redraw India's electoral map gets parliamentary approval as rivals warn of power grab",
-        "en_summary": "Modi's delimitation bills have received parliamentary approval, aimed at ensuring 'greater say for women in the decision-making process.'"
+        "en_summary": "Modi says delimitation bills will ensure 'greater say for women in the decision-making process' and 'ensure a greater canvas for fulfilling the aspirations of a rising India.'"
       }
     },
-    "9": {
+    "11": {
       "topic": "World News / Global",
       "article": {
         "title": "Euro zone inflation eases from three-year high — but rate hike still looms",
@@ -174,14 +214,14 @@
         "topic": "World News / Global"
       },
       "summary": {
-        "id": 9,
+        "id": 11,
         "zh_title": "欧元区通胀从三年高点回落",
         "zh_summary": "欧洲受到与伊朗战争和持续的俄乌战争相关的能源价格冲击。",
         "en_title": "Euro zone inflation eases from three-year high — but rate hike still looms",
-        "en_summary": "Euro zone inflation has eased from a three-year high, but the region continues to face challenges from energy price shocks linked to the Iran war and the ongoing Russia-Ukraine conflict."
+        "en_summary": "Europe has been hit hard by an energy price shock tied to the Iran war and the ongoing Russia-Ukraine war."
       }
     },
-    "10": {
+    "12": {
       "topic": "World News / Global",
       "article": {
         "title": "'Do not ignore this’: Tech giants urge post-quantum encryption after NSA cybersecurity warning",
@@ -194,14 +234,14 @@
         "topic": "World News / Global"
       },
       "summary": {
-        "id": 10,
+        "id": 12,
         "zh_title": "科技巨头呼吁采用后量子加密",
-        "zh_summary": "科技巨头在NSA网络安全警告后呼吁企业采用更强的加密技术以抵御量子计算机。",
+        "zh_summary": "科技巨头在NSA网络安全警告后呼吁企业采用更强的加密技术，以抵御量子计算机的威胁。",
         "en_title": "'Do not ignore this’: Tech giants urge post-quantum encryption after NSA cybersecurity warning",
-        "en_summary": "Tech giants have urged firms to adopt stronger encryption to resist quantum computers following a breakthrough in cryptographic discoveries."
+        "en_summary": "Tech giants issued a call for firms to adopt stronger encryption to resist quantum computers after a breakthrough in cryptographic discoveries."
       }
     },
-    "11": {
+    "13": {
       "topic": "World News / Global",
       "article": {
         "title": "What will happen to Warren Buffett’s $158 billion fortune?",
@@ -214,14 +254,14 @@
         "topic": "World News / Global"
       },
       "summary": {
-        "id": 11,
+        "id": 13,
         "zh_title": "沃伦·巴菲特的1580亿美元财富将如何处理？",
-        "zh_summary": "沃伦·巴菲特的遗产计划面临历史上最大的慈善挑战之一：如何在短时间内捐赠超过1580亿美元。",
+        "zh_summary": "沃伦·巴菲特的遗产计划面临历史上最大的慈善挑战：如何在短时间内捐赠超过1580亿美元。",
         "en_title": "What will happen to Warren Buffett’s $158 billion fortune?",
-        "en_summary": "Warren Buffett's estate plan presents one of the largest philanthropic challenges in history: how to give away more than $158 billion on a short timeline."
+        "en_summary": "Warren Buffett's estate plan sets up one of the largest philanthropic challenges in history: how to give away more than $158 billion on a short timeline."
       }
     },
-    "12": {
+    "14": {
       "topic": "World News / Global",
       "article": {
         "title": "'Crazy' November record heat hit levels not expected until the 2030s",
@@ -234,71 +274,31 @@
         "topic": "World News / Global"
       },
       "summary": {
-        "id": 12,
-        "zh_title": "11月创纪录的“疯狂”高温",
-        "zh_summary": "地球11月的平均温度飙升至许多气候模型预计要到2030年代才能达到的水平。",
+        "id": 14,
+        "zh_title": "11月创纪录的高温超出预期",
+        "zh_summary": "11月的全球平均气温达到了许多气候模型预计要到2030年代才能达到的水平，科学家称这些读数为“可怕”、“疯狂”。",
         "en_title": "'Crazy' November record heat hit levels not expected until the 2030s",
         "en_summary": "Earth's average temperature for November soared to a level of warmth many climate models didn't expect for seven or eight more years."
-      }
-    },
-    "13": {
-      "topic": "World News / Global",
-      "article": {
-        "title": "German embassy in Kyiv damaged as eight killed in Russian drone attacks, Ukraine says",
-        "description": "Six others have been killed in a Russian air strike on the main bus terminal in Ukraine's second largest city, Kharkiv, local officials say.",
-        "url": "https://www.bbc.com/news/articles/cx7v2m90p87qo",
-        "source": "BBC News",
-        "published": "2026-12-02T16:35:27Z",
-        "image": "assets/news/e7dd50bb6259304472141cc0.jpg",
-        "placeholder": false,
-        "topic": "World News / Global"
-      },
-      "summary": {
-        "id": 13,
-        "zh_title": "基辅德国大使馆遭损坏，八人在俄无人机袭击中遇难",
-        "zh_summary": "乌克兰官员称，俄军空袭乌克兰第二大城市哈尔科夫的主要公交总站，造成六人遇难。",
-        "en_title": "German embassy in Kyiv damaged as eight killed in Russian drone attacks, Ukraine says",
-        "en_summary": "Eight people have been killed in Russian drone attacks, including damage to the German embassy in Kyiv and a strike on a bus terminal in Kharkiv."
-      }
-    },
-    "14": {
-      "topic": "World News / Global",
-      "article": {
-        "title": "Supreme Court  tackles its latest gun controversy in test of AR-15-style weapons bans",
-        "description": "The Supreme Court hears arguments Wednesday in a major gun case that also assesses states' rights.",
-        "url": "https://www.npr.org/2026/12/02/nx-s1-6037796/supreme-court-ar-15-semi-automatic-weapon-ban",
-        "source": "NPR",
-        "published": "2026-12-02T10:00:00+00:00",
-        "image": "assets/news/f9cd0434b7a3e7f22f09bc42.webp",
-        "placeholder": false,
-        "topic": "World News / Global"
-      },
-      "summary": {
-        "id": 14,
-        "zh_title": "最高法院处理最新枪支争议",
-        "zh_summary": "最高法院在周三听取了一起主要枪支案件的辩论，该案件还评估了各州的权利。",
-        "en_title": "Supreme Court tackles its latest gun controversy in test of AR-15-style weapons bans",
-        "en_summary": "The Supreme Court is hearing arguments in a major gun case that assesses states' rights regarding AR-15-style weapons bans."
       }
     },
     "15": {
       "topic": "World News / Global",
       "article": {
-        "title": "Toyota expects record RAV4 U.S. sales in 2027 after tough transition year",
-        "description": "The RAV4 is a crucial product for the Japanese automaker and has been among the bestselling vehicles in the U.S. for a decade but sales have fallen in 2026.",
-        "url": "https://www.cnbc.com/2026/12/03/toyota-rav4-sales-2027.html",
+        "title": "Stock market today: Live updates",
+        "description": "November's highly anticipated jobs report is due on Friday.",
+        "url": "https://www.cnbc.com/2026/12/02/stock-market-today-live-updates.html",
         "source": "CNBC",
-        "published": "2026-12-03T17:12:30+00:00",
-        "image": "assets/news/78d672d9c227f0898cc440e2.jpg",
+        "published": "2026-12-02T23:11:51Z",
+        "image": "assets/news/f801c25e2dfee2f1c565311c.jpg",
         "placeholder": false,
         "topic": "World News / Global"
       },
       "summary": {
         "id": 15,
-        "zh_title": "丰田预计2027年RAV4在美国销量创纪录",
-        "zh_summary": "RAV4是丰田的重要产品，尽管2026年销量下降，但预计2027年将创下新高。",
-        "en_title": "Toyota expects record RAV4 U.S. sales in 2027 after tough transition year",
-        "en_summary": "Toyota expects record sales for the RAV4 in the U.S. in 2027, despite a tough transition year and a decline in sales in 2026."
+        "zh_title": "今日股市：实时更新",
+        "zh_summary": "11月备受期待的就业报告将于周五发布。",
+        "en_title": "Stock market today: Live updates",
+        "en_summary": "November's highly anticipated jobs report is due on Friday."
       }
     }
   }
