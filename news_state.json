@@ -15,7 +15,7 @@
       },
       "summary": {
         "id": 1,
-        "zh_title": "波士顿警方寻求帮助识别与入室盗窃调查相关的人",
+        "zh_title": "波士顿警方寻求帮助识别与入室盗窃调查有关的人",
         "zh_summary": "警方表示，此人涉嫌与11月11日在多切斯特发生的入室盗窃调查有关。",
         "en_title": "Boston police seek help IDing person in connection with burglary investigation",
         "en_summary": "The person is allegedly connected to an investigation into a burglary that occurred in Dorchester on Nov. 11, police said."
@@ -36,7 +36,7 @@
       "summary": {
         "id": 2,
         "zh_title": "哈佛大学推迟迎接新国会议员的活动",
-        "zh_summary": "哈佛大学因新国会议员拒绝越过研究生罢工线而推迟这一历史性活动。",
+        "zh_summary": "哈佛大学因新国会议员拒绝越过研究生罢工线而推迟此历史性活动。",
         "en_title": "Harvard postpones event for incoming members of Congress after new lawmakers refuse to cross grad student picket line",
         "en_summary": "In postponing this historic event, Harvard would rather risk the reputation and influence they could have held with this incoming class than pay their workers more than $26,000 a year."
       }
@@ -84,21 +84,21 @@
     "5": {
       "topic": "Weston / Boston / Massachusetts",
       "article": {
-        "title": "With QB returning, Boston College football needs to plug the gaps to improve on 5-7 record",
-        "description": "Bill O’Brien knows retaining every player on the roster is nearly impossible. “You have to see who comes back and who leaves,” O’Brien said. “That’s something that we don’t know right now.” Last season, Boston College football lost 31 players to the transfer portal. O’Brien has watched athletes like Reed Harris (Arizona State) and Omar […] The post With QB returning, Boston College football needs to plug the gaps to improve on 5-7 record appeared first on Boston.com .",
-        "url": "https://www.boston.com/sports/college-sports/2026/12/03/boston-college-football-offseason-preview-mason-mckenzie-bill-obrien/",
+        "title": "Boston City Council will hear proposal to make 3 a.m. last call at city’s bars permanent",
+        "description": "The city previously extended its last call temporarily during the summer amid a wave of events like the FIFA World Cup. The post Boston City Council will hear proposal to make 3 a.m. last call at city’s bars permanent appeared first on Boston.com .",
+        "url": "https://www.boston.com/news/breweries-bars/2026/12/06/boston-city-council-will-hear-proposal-to-make-3-a-m-last-call-at-citys-bars-permanent/",
         "source": "Boston.com",
-        "published": "2026-12-03T20:14:02+00:00",
-        "image": "assets/news/484daed3a84c9e34d1c5c250.webp",
+        "published": "2026-12-06T16:14:57+00:00",
+        "image": "assets/news/4c91f8362563fca55b57a44c.webp",
         "placeholder": false,
         "topic": "Weston / Boston / Massachusetts"
       },
       "summary": {
         "id": 5,
-        "zh_title": "波士顿学院足球队需填补空缺以改善5-7战绩",
-        "zh_summary": "比尔·奥布莱恩表示，保留每位球员几乎是不可能的，需观察谁会回来，谁会离开。",
-        "en_title": "With QB returning, Boston College football needs to plug the gaps to improve on 5-7 record",
-        "en_summary": "Bill O’Brien knows retaining every player on the roster is nearly impossible."
+        "zh_title": "波士顿市议会将听取将凌晨3点最后叫酒时间永久化的提案",
+        "zh_summary": "该市之前在夏季期间因一系列活动临时延长了最后叫酒时间。",
+        "en_title": "Boston City Council will hear proposal to make 3 a.m. last call at city’s bars permanent",
+        "en_summary": "The city previously extended its last call temporarily during the summer amid a wave of events like the FIFA World Cup."
       }
     },
     "6": {
@@ -115,8 +115,8 @@
       },
       "summary": {
         "id": 6,
-        "zh_title": "OpenAI和Anthropic加快防止密码攻击的努力",
-        "zh_summary": "他们表示，研究人员在测试未发布的AI模型时发现了一些保护互联网的密码学的弱点。",
+        "zh_title": "OpenAI和Anthropic加快防止加密攻击的努力",
+        "zh_summary": "他们表示，研究人员在测试未发布的AI模型时发现了一些保护互联网的加密弱点。",
         "en_title": "OpenAI and Anthropic say they are speeding up efforts to prevent cryptography attacks",
         "en_summary": "They said their researchers separately found weaknesses in some of the cryptography that protects the internet while testing unreleased AI models."
       }
@@ -136,7 +136,7 @@
       "summary": {
         "id": 7,
         "zh_title": "我们关注的下周股市五大要点",
-        "zh_summary": "礼来和强生将举行投资者日，Costco将发布财报，以及美联储2026年的最后一次利率决定。",
+        "zh_summary": "礼来和强生将举行投资者日，Costco将发布财报，以及美联储在2026年的最后一次利率决定。",
         "en_title": "5 big things we're watching in the stock market in the week ahead",
         "en_summary": "Eli Lilly and J&J hold investor days. Costco reports earnings. Plus, the Fed's last rate decision of 2026."
       }
@@ -156,7 +156,7 @@
       "summary": {
         "id": 8,
         "zh_title": "詹森·黄再次离开英伟达的可能性上升",
-        "zh_summary": "黄在国会听证会上面临来自两党关于他与前Megaspeed高管艾丽斯·黄关系的尖锐问题。",
+        "zh_summary": "黄在国会听证会上面临来自两党对他与前Megaspeed高管艾丽斯·黄关系的尖锐质询。",
         "en_title": "Odds that Jensen Huang departs Nvidia again rise after congressional testimony",
         "en_summary": "Huang faced tough questions from both sides of the aisle over his relationship with former Megaspeed executive Alice Huang."
       }
@@ -175,10 +175,10 @@
       },
       "summary": {
         "id": 9,
-        "zh_title": "网络攻击使药品制造商和IVF诊所的敏感患者数据面临风险",
-        "zh_summary": "今年日益增长的医疗网络攻击事件显示，敏感患者记录经常落入黑客之手。",
+        "zh_title": "网络攻击使敏感患者数据面临风险",
+        "zh_summary": "今年日益增长的医疗网络攻击事件显示，敏感患者记录经常落入黑客之手，即使运营仍在进行。",
         "en_title": "From drugmakers to IVF clinics, cyberattacks put sensitive patient data at risk",
-        "en_summary": "A growing list of healthcare cyber breaches this year shows how often sensitive patient records can end up in hackers’ hands."
+        "en_summary": "A growing list of healthcare cyber breaches this year shows how often sensitive patient records can end up in hackers’ hands, even when operations keep running."
       }
     },
     "10": {
@@ -195,8 +195,8 @@
       },
       "summary": {
         "id": 10,
-        "zh_title": "特朗普称他在黄的证词中“没有看到任何犯罪行为”",
-        "zh_summary": "英伟达首席执行官詹森·黄在国会议员面前被质询，涉及他与一名涉嫌中国间谍的关系。",
+        "zh_title": "特朗普称他在黄的证词中‘没有看到任何犯罪行为’",
+        "zh_summary": "英伟达首席执行官詹森·黄在国会听证会上被参议员质询，涉及他与一名涉嫌中国间谍的关系。",
         "en_title": "Trump says he ‘saw nothing criminal’ in Huang’s testimony, wants Congress to wrap hearings",
         "en_summary": "Nvidia CEO Jensen Huang was grilled by senators about his affair with a suspected Chinese spy whose company is under investigation for possible chip diversion."
       }
@@ -215,8 +215,8 @@
       },
       "summary": {
         "id": 11,
-        "zh_title": "MI6首席指责俄罗斯进行破坏、暗杀和网络攻击",
-        "zh_summary": "在多哈的一次意外演讲中，布莱斯·梅特雷维利警告说，2027年将是一个“复杂、争议”的“无和平世界”。",
+        "zh_title": "MI6负责人指责俄罗斯进行破坏、暗杀和网络攻击",
+        "zh_summary": "在多哈的一次意外演讲中，布莱斯·梅特雷维利警告说，她在2027年看到一个‘不和平的世界’。",
         "en_title": "MI6 chief accuses Russia of sabotage, assassinations and cyber attacks",
         "en_summary": "In a surprise speech in Doha, Blaise Metreweli warns that in 2027 she sees a 'world of unpeace' that is 'complex, contested' and 'on an escalatory path'."
       }
@@ -236,32 +236,12 @@
       "summary": {
         "id": 12,
         "zh_title": "以色列空袭杀死哈马斯军事首领",
-        "zh_summary": "此次空袭发生在特朗普政府的和平委员会试图推进哈马斯解除武装和以色列军队撤出该地区的计划时。",
+        "zh_summary": "此次空袭发生在特朗普政府的和平委员会试图推动哈马斯解除武装和以色列军队撤出该地区的计划之际。",
         "en_title": "Israeli strike kills Hamas military chief in Gaza",
         "en_summary": "The strike comes as the Trump administration's Board of Peace attempts to advance a plan for Hamas to disarm and Israeli forces to withdraw from the territory."
       }
     },
     "13": {
-      "topic": "World News / Global",
-      "article": {
-        "title": "Senate Democratic leader Chuck Schumer says he will not seek reelection in 2028",
-        "description": "Schumer told The New York Times it was \"time to pass the torch\" to the next generation.",
-        "url": "https://www.npr.org/2026/12/06/g-s1-157724/senate-democratic-leader-chuck-schumer-says-he-will-not-seek-reelection-in-2028",
-        "source": "NPR",
-        "published": "2026-12-06T12:25:35+00:00",
-        "image": "assets/news/fb5b469bb1a64180e65b3e39.webp",
-        "placeholder": false,
-        "topic": "World News / Global"
-      },
-      "summary": {
-        "id": 13,
-        "zh_title": "参议院民主党领袖查克·舒默表示他将不寻求2028年连任",
-        "zh_summary": "舒默告诉《纽约时报》，是“时候把火炬传递给下一代”。",
-        "en_title": "Senate Democratic leader Chuck Schumer says he will not seek reelection in 2028",
-        "en_summary": "Schumer told The New York Times it was 'time to pass the torch' to the next generation."
-      }
-    },
-    "14": {
       "topic": "World News / Global",
       "article": {
         "title": "Lockheed Martin unveils cheaper missile as wars strain weapons stockpiles",
@@ -274,14 +254,14 @@
         "topic": "World News / Global"
       },
       "summary": {
-        "id": 14,
-        "zh_title": "洛克希德·马丁推出更便宜的导弹以应对战争对武器库存的压力",
-        "zh_summary": "洛克希德表示，JASSM ACE GL的射程约为560英里，成本可低至JASSM-ER的一半，具有地面、空中和海面发射选项。",
+        "id": 13,
+        "zh_title": "洛克希德·马丁推出更便宜的导弹",
+        "zh_summary": "洛克希德表示，JASSM ACE GL将提供约560英里的射程，成本是JASSM-ER的一半，并提供地面、空中和海面发射选项。",
         "en_title": "Lockheed Martin unveils cheaper missile as wars strain weapons stockpiles",
         "en_summary": "Lockheed says JASSM ACE GL will offer a range of around 560 miles and cost up to half as much as JASSM-ER, with ground, air and surface launch options."
       }
     },
-    "15": {
+    "14": {
       "topic": "World News / Global",
       "article": {
         "title": "Modi’s push to redraw India's electoral map gets parliamentary approval as rivals warn of power grab",
@@ -294,11 +274,31 @@
         "topic": "World News / Global"
       },
       "summary": {
-        "id": 15,
+        "id": 14,
         "zh_title": "莫迪推动重新划定印度选举地图获得议会批准",
-        "zh_summary": "莫迪表示，重新划界法案将确保“女性在决策过程中的更大发言权”。",
+        "zh_summary": "莫迪表示，划界法案将确保‘女性在决策过程中的更大发言权’。",
         "en_title": "Modi’s push to redraw India's electoral map gets parliamentary approval as rivals warn of power grab",
         "en_summary": "Modi says delimitation bills will ensure 'greater say for women in the decision-making process' and 'ensure a greater canvas for fulfilling the aspirations of a rising India.'"
+      }
+    },
+    "15": {
+      "topic": "World News / Global",
+      "article": {
+        "title": "Warren Buffett buried in 'small ceremony,' according to the AP",
+        "description": "Warren Buffett was buried Thursday in a \"small ceremony,\" his son Howard told the Associated Press.",
+        "url": "https://www.cnbc.com/2026/12/05/warren-buffett-buried-in-small-ceremony-according-to-the-ap.html",
+        "source": "CNBC",
+        "published": "2026-12-05T17:47:58+00:00",
+        "image": "assets/news/b6777d159b1ad98a48abf949.jpg",
+        "placeholder": false,
+        "topic": "World News / Global"
+      },
+      "summary": {
+        "id": 15,
+        "zh_title": "沃伦·巴菲特在‘小型仪式’中下葬",
+        "zh_summary": "沃伦·巴菲特于周四在‘小型仪式’中下葬，他的儿子霍华德告诉美联社。",
+        "en_title": "Warren Buffett buried in 'small ceremony,' according to the AP",
+        "en_summary": "Warren Buffett was buried Thursday in a 'small ceremony,' his son Howard told the Associated Press."
       }
     }
   }
