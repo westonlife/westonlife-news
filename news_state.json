@@ -1,24 +1,24 @@
 {
-  "checked_at": "2026-12-04",
+  "checked_at": "2026-12-06",
   "slots": {
     "1": {
       "topic": "Weston / Boston / Massachusetts",
       "article": {
-        "title": "62-Acre Development Site Back on Market in Weston",
-        "description": "After a senior housing development plan stalled, a 62-acre parcel in Weston is being marketed for sale as suitable for a variety of options including single-family homes.",
-        "url": "https://bankerandtradesman.com/62-acre-development-site-back-on-market-in-weston/",
-        "source": "Banker & Tradesman Massachusetts",
-        "published": "2026-12-02T16:10:41+00:00",
-        "image": "assets/news/43aaec18e43723d83ecf48af.webp",
+        "title": "Boston police seek help IDing person in connection with burglary investigation",
+        "description": "The person is allegedly connected to an investigation into a burglary that occurred in Dorchester on Nov. 11, police said. The post Boston police seek help IDing person in connection with burglary investigation appeared first on Boston.com .",
+        "url": "https://www.boston.com/news/crime/2026/12/06/boston-police-seek-help-iding-person-in-connection-with-burglary-investigation/",
+        "source": "Boston.com",
+        "published": "2026-12-06T15:22:52+00:00",
+        "image": "assets/news/fb77b08de13b2bfeb2ad4e67.webp",
         "placeholder": false,
         "topic": "Weston / Boston / Massachusetts"
       },
       "summary": {
         "id": 1,
-        "zh_title": "韦斯顿62英亩开发用地重新上市",
-        "zh_summary": "韦斯顿的一块62英亩土地因老年住房开发计划停滞而重新上市，适合多种选项，包括独栋住宅。",
-        "en_title": "62-Acre Development Site Back on Market in Weston",
-        "en_summary": "A 62-acre parcel in Weston is being marketed for sale as suitable for a variety of options including single-family homes after a senior housing development plan stalled."
+        "zh_title": "波士顿警方寻求帮助识别与入室盗窃调查相关的人",
+        "zh_summary": "警方表示，此人涉嫌与11月11日在多切斯特发生的入室盗窃调查有关。",
+        "en_title": "Boston police seek help IDing person in connection with burglary investigation",
+        "en_summary": "The person is allegedly connected to an investigation into a burglary that occurred in Dorchester on Nov. 11, police said."
       }
     },
     "2": {
@@ -35,10 +35,10 @@
       },
       "summary": {
         "id": 2,
-        "zh_title": "哈佛大学推迟国会新成员活动",
-        "zh_summary": "哈佛大学因新立法者拒绝越过研究生罢工线而推迟了迎接国会新成员的活动。",
+        "zh_title": "哈佛大学推迟迎接新国会议员的活动",
+        "zh_summary": "哈佛大学因新国会议员拒绝越过研究生罢工线而推迟这一历史性活动。",
         "en_title": "Harvard postpones event for incoming members of Congress after new lawmakers refuse to cross grad student picket line",
-        "en_summary": "Harvard has postponed an event for incoming members of Congress after new lawmakers refused to cross the graduate student picket line."
+        "en_summary": "In postponing this historic event, Harvard would rather risk the reputation and influence they could have held with this incoming class than pay their workers more than $26,000 a year."
       }
     },
     "3": {
@@ -56,9 +56,9 @@
       "summary": {
         "id": 3,
         "zh_title": "海安尼斯主街将进行重大改造",
-        "zh_summary": "海安尼斯主街将进行重大改造，包括改为双向交通。",
+        "zh_summary": "巴恩斯特布尔官员预计将在2027年秋季末或2028年初完成市中心的改造。",
         "en_title": "Hyannis Main Street is getting a major makeover, including a switch to 2-way traffic",
-        "en_summary": "Hyannis Main Street is set to undergo a major makeover, including a switch to 2-way traffic."
+        "en_summary": "Barnstable officials expect to complete the downtown transformation by late fall 2027 or early 2028."
       }
     },
     "4": {
@@ -75,10 +75,10 @@
       },
       "summary": {
         "id": 4,
-        "zh_title": "NFL内部人士：德雷克·梅耶的续约前景不明",
-        "zh_summary": "德雷克·梅耶有资格在本赛季与爱国者队签署新合同，但续约前景不如其他2024年四分卫明朗。",
+        "zh_title": "NFL内部人士：德雷克·梅耶的续约前景不如其他2024年四分卫",
+        "zh_summary": "德雷克·梅耶有资格在本赛季与爱国者队签署新合同。",
         "en_title": "NFL insider: Drake Maye has ‘cloudier case’ for a major extension compared to other 2024 QBs",
-        "en_summary": "Drake Maye is eligible to sign a new contract with the Patriots this offseason, but his case for a major extension is less clear compared to other 2024 quarterbacks."
+        "en_summary": "Drake Maye is eligible to sign a new contract with the Patriots this offseason."
       }
     },
     "5": {
@@ -95,13 +95,93 @@
       },
       "summary": {
         "id": 5,
-        "zh_title": "波士顿学院足球需填补空缺以改善战绩",
-        "zh_summary": "波士顿学院足球队需要填补空缺，以改善5胜7负的战绩，教练比尔·奥布莱恩表示保留每位球员几乎不可能。",
+        "zh_title": "波士顿学院足球队需填补空缺以改善5-7战绩",
+        "zh_summary": "比尔·奥布莱恩表示，保留每位球员几乎是不可能的，需观察谁会回来，谁会离开。",
         "en_title": "With QB returning, Boston College football needs to plug the gaps to improve on 5-7 record",
-        "en_summary": "Boston College football needs to fill gaps to improve on their 5-7 record, as Coach Bill O’Brien acknowledges that retaining every player is nearly impossible."
+        "en_summary": "Bill O’Brien knows retaining every player on the roster is nearly impossible."
       }
     },
     "6": {
+      "topic": "World News / Global",
+      "article": {
+        "title": "OpenAI and Anthropic say they are speeding up efforts to prevent cryptography attacks",
+        "description": "They said their researchers separately found weaknesses in some of the cryptography that protects the internet while testing unreleased AI models.",
+        "url": "https://www.cnbc.com/2026/12/06/openai-anthropic-accelerating-efforts-to-prevent-cryptography-attacks.html",
+        "source": "CNBC",
+        "published": "2026-12-06T10:24:14+00:00",
+        "image": "assets/news/c4bac796dd30a0db99a312ff.jpg",
+        "placeholder": false,
+        "topic": "World News / Global"
+      },
+      "summary": {
+        "id": 6,
+        "zh_title": "OpenAI和Anthropic加快防止密码攻击的努力",
+        "zh_summary": "他们表示，研究人员在测试未发布的AI模型时发现了一些保护互联网的密码学的弱点。",
+        "en_title": "OpenAI and Anthropic say they are speeding up efforts to prevent cryptography attacks",
+        "en_summary": "They said their researchers separately found weaknesses in some of the cryptography that protects the internet while testing unreleased AI models."
+      }
+    },
+    "7": {
+      "topic": "World News / Global",
+      "article": {
+        "title": "5 big things we're watching in the stock market in the week ahead",
+        "description": "Eli Lilly and J&J hold investor days. Costco reports earnings. Plus, the Fed's last rate decision of 2026.",
+        "url": "https://www.cnbc.com/investingclub/2026/12/06/5-big-things-were-watching-in-the-stock-market-in-the-week-ahead.html",
+        "source": "CNBC",
+        "published": "2026-12-06T16:09:14+00:00",
+        "image": "assets/news/a682e711d7a0d67739f42966.jpg",
+        "placeholder": false,
+        "topic": "World News / Global"
+      },
+      "summary": {
+        "id": 7,
+        "zh_title": "我们关注的下周股市五大要点",
+        "zh_summary": "礼来和强生将举行投资者日，Costco将发布财报，以及美联储2026年的最后一次利率决定。",
+        "en_title": "5 big things we're watching in the stock market in the week ahead",
+        "en_summary": "Eli Lilly and J&J hold investor days. Costco reports earnings. Plus, the Fed's last rate decision of 2026."
+      }
+    },
+    "8": {
+      "topic": "World News / Global",
+      "article": {
+        "title": "Odds that Jensen Huang departs Nvidia again rise after congressional testimony",
+        "description": "Huang faced tough questions from both sides of the aisle over his relationship with former Megaspeed executive Alice Huang.",
+        "url": "https://www.cnbc.com/2026/12/04/odds-jensen-huang-departs-nvidia-again-rise-after-testimony.html",
+        "source": "CNBC",
+        "published": "2026-12-04T22:49:18+00:00",
+        "image": "assets/news/d69b86041212b035dab62a16.jpg",
+        "placeholder": false,
+        "topic": "World News / Global"
+      },
+      "summary": {
+        "id": 8,
+        "zh_title": "詹森·黄再次离开英伟达的可能性上升",
+        "zh_summary": "黄在国会听证会上面临来自两党关于他与前Megaspeed高管艾丽斯·黄关系的尖锐问题。",
+        "en_title": "Odds that Jensen Huang departs Nvidia again rise after congressional testimony",
+        "en_summary": "Huang faced tough questions from both sides of the aisle over his relationship with former Megaspeed executive Alice Huang."
+      }
+    },
+    "9": {
+      "topic": "World News / Global",
+      "article": {
+        "title": "From drugmakers to IVF clinics, cyberattacks put sensitive patient data at risk",
+        "description": "A growing list of healthcare cyber breaches this year shows how often sensitive patient records can end up in hackers’ hands, even when operations keep running.",
+        "url": "https://www.cnbc.com/2026/12/06/cyber-attacks-health-pharma-patients.html",
+        "source": "CNBC",
+        "published": "2026-12-06T06:00:01+00:00",
+        "image": "assets/news/c0429952d3e84e84431f08da.jpg",
+        "placeholder": false,
+        "topic": "World News / Global"
+      },
+      "summary": {
+        "id": 9,
+        "zh_title": "网络攻击使药品制造商和IVF诊所的敏感患者数据面临风险",
+        "zh_summary": "今年日益增长的医疗网络攻击事件显示，敏感患者记录经常落入黑客之手。",
+        "en_title": "From drugmakers to IVF clinics, cyberattacks put sensitive patient data at risk",
+        "en_summary": "A growing list of healthcare cyber breaches this year shows how often sensitive patient records can end up in hackers’ hands."
+      }
+    },
+    "10": {
       "topic": "World News / Global",
       "article": {
         "title": "Trump says he ‘saw nothing criminal’ in Huang’s testimony, wants Congress to wrap hearings",
@@ -114,54 +194,74 @@
         "topic": "World News / Global"
       },
       "summary": {
-        "id": 6,
-        "zh_title": "特朗普称未见黄仁勋证词中有犯罪行为",
-        "zh_summary": "特朗普表示他在黄仁勋的证词中未见任何犯罪行为，并希望国会结束听证会。",
+        "id": 10,
+        "zh_title": "特朗普称他在黄的证词中“没有看到任何犯罪行为”",
+        "zh_summary": "英伟达首席执行官詹森·黄在国会议员面前被质询，涉及他与一名涉嫌中国间谍的关系。",
         "en_title": "Trump says he ‘saw nothing criminal’ in Huang’s testimony, wants Congress to wrap hearings",
-        "en_summary": "Trump claims he saw nothing criminal in Jensen Huang's testimony and wants Congress to conclude its hearings."
+        "en_summary": "Nvidia CEO Jensen Huang was grilled by senators about his affair with a suspected Chinese spy whose company is under investigation for possible chip diversion."
       }
     },
-    "7": {
+    "11": {
       "topic": "World News / Global",
       "article": {
-        "title": "Sen. Van Hollen on Nvidia scandal: 'Howard Lutnick is right at the middle of this'",
-        "description": "Sen. Chris Van Hollen says Commerce Secretary Howard Lutnick knew about warnings of Nvidia chip smuggling to China and \"did nothing about it.\"",
-        "url": "https://www.npr.org/2026/12/04/nx-s1-6063602/nvidia-jensen-huang-van-hollen-trump-lutnick",
+        "title": "MI6 chief accuses Russia of sabotage, assassinations and cyber attacks",
+        "description": "In a surprise speech in Doha, Blaise Metreweli warns that in 2027 she sees a \"world of unpeace\" that is \"complex, contested\" and \"on an escalatory path\".",
+        "url": "https://www.bbc.com/news/articles/c63rgz4d957qo",
+        "source": "BBC News",
+        "published": "2026-12-05T13:00:48Z",
+        "image": "assets/news/fbc02f0c91f020dcc358d580.jpg",
+        "placeholder": false,
+        "topic": "World News / Global"
+      },
+      "summary": {
+        "id": 11,
+        "zh_title": "MI6首席指责俄罗斯进行破坏、暗杀和网络攻击",
+        "zh_summary": "在多哈的一次意外演讲中，布莱斯·梅特雷维利警告说，2027年将是一个“复杂、争议”的“无和平世界”。",
+        "en_title": "MI6 chief accuses Russia of sabotage, assassinations and cyber attacks",
+        "en_summary": "In a surprise speech in Doha, Blaise Metreweli warns that in 2027 she sees a 'world of unpeace' that is 'complex, contested' and 'on an escalatory path'."
+      }
+    },
+    "12": {
+      "topic": "World News / Global",
+      "article": {
+        "title": "Israeli strike kills Hamas military chief in Gaza",
+        "description": "The strike comes as the Trump administration's Board of Peace attempts to advance a plan for Hamas to disarm and Israeli forces to withdraw from the territory.",
+        "url": "https://www.npr.org/2026/12/06/nx-s1-6067055/israeli-strike-kills-hamas-military-chief-in-gaza",
         "source": "NPR",
-        "published": "2026-12-04T11:42:37+00:00",
-        "image": "assets/news/c6020c6b67e1b27413737985.webp",
+        "published": "2026-12-06T14:55:35+00:00",
+        "image": "assets/news/0d75248bb29e20bdd75796bb.webp",
         "placeholder": false,
         "topic": "World News / Global"
       },
       "summary": {
-        "id": 7,
-        "zh_title": "范霍伦参议员谈英伟达丑闻",
-        "zh_summary": "范霍伦参议员表示，商务部长霍华德·卢特尼克知晓英伟达芯片走私中国的警告，但未采取行动。",
-        "en_title": "Sen. Van Hollen on Nvidia scandal: 'Howard Lutnick is right at the middle of this'",
-        "en_summary": "Sen. Chris Van Hollen claims that Commerce Secretary Howard Lutnick was aware of warnings regarding Nvidia chip smuggling to China and did nothing about it."
+        "id": 12,
+        "zh_title": "以色列空袭杀死哈马斯军事首领",
+        "zh_summary": "此次空袭发生在特朗普政府的和平委员会试图推进哈马斯解除武装和以色列军队撤出该地区的计划时。",
+        "en_title": "Israeli strike kills Hamas military chief in Gaza",
+        "en_summary": "The strike comes as the Trump administration's Board of Peace attempts to advance a plan for Hamas to disarm and Israeli forces to withdraw from the territory."
       }
     },
-    "8": {
+    "13": {
       "topic": "World News / Global",
       "article": {
-        "title": "Anthropic to join Nasdaq-100 Index under fast-entry rules for newly listed companies",
-        "description": "Anthropic will join the Nasdaq-100 Index in December under an accelerated inclusion process for newly listed companies, Nasdaq said.",
-        "url": "https://www.cnbc.com/2026/12/03/anthropic-will-join-the-nasdaq-100-on-dec-21.html",
-        "source": "CNBC",
-        "published": "2026-12-04T01:49:17+00:00",
-        "image": "assets/news/04990e045b07b45c01f057f3.jpg",
+        "title": "Senate Democratic leader Chuck Schumer says he will not seek reelection in 2028",
+        "description": "Schumer told The New York Times it was \"time to pass the torch\" to the next generation.",
+        "url": "https://www.npr.org/2026/12/06/g-s1-157724/senate-democratic-leader-chuck-schumer-says-he-will-not-seek-reelection-in-2028",
+        "source": "NPR",
+        "published": "2026-12-06T12:25:35+00:00",
+        "image": "assets/news/fb5b469bb1a64180e65b3e39.webp",
         "placeholder": false,
         "topic": "World News / Global"
       },
       "summary": {
-        "id": 8,
-        "zh_title": "Anthropic将加入纳斯达克100指数",
-        "zh_summary": "Anthropic将在12月根据新上市公司的快速入选规则加入纳斯达克100指数。",
-        "en_title": "Anthropic to join Nasdaq-100 Index under fast-entry rules for newly listed companies",
-        "en_summary": "Anthropic will join the Nasdaq-100 Index in December under an accelerated inclusion process for newly listed companies."
+        "id": 13,
+        "zh_title": "参议院民主党领袖查克·舒默表示他将不寻求2028年连任",
+        "zh_summary": "舒默告诉《纽约时报》，是“时候把火炬传递给下一代”。",
+        "en_title": "Senate Democratic leader Chuck Schumer says he will not seek reelection in 2028",
+        "en_summary": "Schumer told The New York Times it was 'time to pass the torch' to the next generation."
       }
     },
-    "9": {
+    "14": {
       "topic": "World News / Global",
       "article": {
         "title": "Lockheed Martin unveils cheaper missile as wars strain weapons stockpiles",
@@ -174,14 +274,14 @@
         "topic": "World News / Global"
       },
       "summary": {
-        "id": 9,
-        "zh_title": "洛克希德·马丁推出更便宜的导弹",
-        "zh_summary": "洛克希德·马丁表示，JASSM ACE GL导弹将提供约560英里的射程，成本是JASSM-ER的一半。",
+        "id": 14,
+        "zh_title": "洛克希德·马丁推出更便宜的导弹以应对战争对武器库存的压力",
+        "zh_summary": "洛克希德表示，JASSM ACE GL的射程约为560英里，成本可低至JASSM-ER的一半，具有地面、空中和海面发射选项。",
         "en_title": "Lockheed Martin unveils cheaper missile as wars strain weapons stockpiles",
-        "en_summary": "Lockheed Martin has unveiled the JASSM ACE GL missile, which offers a range of around 560 miles and costs up to half as much as the JASSM-ER."
+        "en_summary": "Lockheed says JASSM ACE GL will offer a range of around 560 miles and cost up to half as much as JASSM-ER, with ground, air and surface launch options."
       }
     },
-    "10": {
+    "15": {
       "topic": "World News / Global",
       "article": {
         "title": "Modi’s push to redraw India's electoral map gets parliamentary approval as rivals warn of power grab",
@@ -194,111 +294,11 @@
         "topic": "World News / Global"
       },
       "summary": {
-        "id": 10,
-        "zh_title": "莫迪推动重新划分印度选区",
-        "zh_summary": "莫迪表示，重新划分法案将确保女性在决策过程中的更大发言权。",
-        "en_title": "Modi’s push to redraw India's electoral map gets parliamentary approval as rivals warn of power grab",
-        "en_summary": "Modi's delimitation bills have received parliamentary approval, aiming to ensure greater representation for women in decision-making."
-      }
-    },
-    "11": {
-      "topic": "World News / Global",
-      "article": {
-        "title": "Planes drop leaflets over Havana calling for free Cuban elections",
-        "description": "Two small planes dropped leaflets over Havana, demanding rights including free elections and free speech, in a move denounced by Cuban President Miguel Díaz-Canel as an anti-government provocation.",
-        "url": "https://www.npr.org/2026/12/04/nx-s1-6065247/planes-drop-leaflets-cuba",
-        "source": "NPR",
-        "published": "2026-12-04T17:45:22+00:00",
-        "image": "assets/news/fd469057e03db00e45979793.jpg",
-        "placeholder": false,
-        "topic": "World News / Global"
-      },
-      "summary": {
-        "id": 11,
-        "zh_title": "飞机在哈瓦那投放传单呼吁自由选举",
-        "zh_summary": "两架小型飞机在哈瓦那投放传单，要求包括自由选举和言论自由的权利。",
-        "en_title": "Planes drop leaflets over Havana calling for free Cuban elections",
-        "en_summary": "Two small planes dropped leaflets over Havana demanding rights including free elections and free speech."
-      }
-    },
-    "12": {
-      "topic": "World News / Global",
-      "article": {
-        "title": "The cyber industry’s 'open secret': AI attacks are overwhelming the firms meant to stop them",
-        "description": "Cybersecurity teams are facing rising AI-assisted attacks as Anthropic’s research has added urgency to post-quantum migration",
-        "url": "https://www.cnbc.com/2026/12/03/ai-cybersecurity-post-quantum-encryption.html",
-        "source": "CNBC",
-        "published": "2026-12-04T13:58:13+00:00",
-        "image": "assets/news/b4867b7304c361328f3128b4.jpg",
-        "placeholder": false,
-        "topic": "World News / Global"
-      },
-      "summary": {
-        "id": 12,
-        "zh_title": "网络行业面临AI攻击的挑战",
-        "zh_summary": "网络安全团队正面临日益增加的AI辅助攻击，迫切需要进行后量子迁移。",
-        "en_title": "The cyber industry’s 'open secret': AI attacks are overwhelming the firms meant to stop them",
-        "en_summary": "Cybersecurity teams are overwhelmed by rising AI-assisted attacks, highlighting the urgency for post-quantum migration."
-      }
-    },
-    "13": {
-      "topic": "World News / Global",
-      "article": {
-        "title": "Euro zone inflation eases from three-year high — but rate hike still looms",
-        "description": "Europe has been hit hard by an energy price shock tied to the Iran war and the ongoing Russia-Ukraine war.",
-        "url": "https://www.cnbc.com/2026/12/01/euro-zone-inflation-interest-rates.html",
-        "source": "CNBC",
-        "published": "2026-12-01T10:21:12Z",
-        "image": "assets/news/6a26180dc6237cd1c0b09c84.jpg",
-        "placeholder": false,
-        "topic": "World News / Global"
-      },
-      "summary": {
-        "id": 13,
-        "zh_title": "欧元区通胀从三年高点回落",
-        "zh_summary": "欧元区受到与伊朗战争和持续的俄乌战争相关的能源价格冲击。",
-        "en_title": "Euro zone inflation eases from three-year high — but rate hike still looms",
-        "en_summary": "Euro zone inflation has eased from a three-year high, but the region continues to face challenges from energy price shocks related to the Iran war and the ongoing Russia-Ukraine conflict."
-      }
-    },
-    "14": {
-      "topic": "World News / Global",
-      "article": {
-        "title": "Stock market today: Live updates",
-        "description": "The Wall Street Journal reported that OpenAI was struggling to meet its internal revenue targets for the fourth quarter.",
-        "url": "https://www.cnbc.com/2026/12/03/stock-market-today-live-updates.html",
-        "source": "CNBC",
-        "published": "2026-12-03T23:10:34Z",
-        "image": "assets/news/14cffb1550e8817f3aa92c29.jpg",
-        "placeholder": false,
-        "topic": "World News / Global"
-      },
-      "summary": {
-        "id": 14,
-        "zh_title": "今日股市：实时更新",
-        "zh_summary": "《华尔街日报》报道OpenAI在第四季度内部收入目标方面面临困难。",
-        "en_title": "Stock market today: Live updates",
-        "en_summary": "The Wall Street Journal reported that OpenAI is struggling to meet its internal revenue targets for the fourth quarter."
-      }
-    },
-    "15": {
-      "topic": "World News / Global",
-      "article": {
-        "title": "'Do not ignore this’: Tech giants urge post-quantum encryption after NSA cybersecurity warning",
-        "description": "Tech giants issued a call on Thursday for firms to adopt stronger encryption to resist quantum computers after a breakthrough in cryptographic discoveries.",
-        "url": "https://www.cnbc.com/2026/12/03/tech-microsoft-anthropic-quantum-crypto-nsa-warning.html",
-        "source": "CNBC",
-        "published": "2026-12-03T15:00:11+00:00",
-        "image": "assets/news/aa4cb80215dd9f6bdab1b7de.jpg",
-        "placeholder": false,
-        "topic": "World News / Global"
-      },
-      "summary": {
         "id": 15,
-        "zh_title": "科技巨头呼吁采用后量子加密",
-        "zh_summary": "科技巨头呼吁企业在NSA网络安全警告后采用更强的加密技术，以抵御量子计算机的威胁。",
-        "en_title": "'Do not ignore this’: Tech giants urge post-quantum encryption after NSA cybersecurity warning",
-        "en_summary": "Tech giants are urging firms to adopt stronger encryption to resist quantum computers following a cybersecurity warning from the NSA."
+        "zh_title": "莫迪推动重新划定印度选举地图获得议会批准",
+        "zh_summary": "莫迪表示，重新划界法案将确保“女性在决策过程中的更大发言权”。",
+        "en_title": "Modi’s push to redraw India's electoral map gets parliamentary approval as rivals warn of power grab",
+        "en_summary": "Modi says delimitation bills will ensure 'greater say for women in the decision-making process' and 'ensure a greater canvas for fulfilling the aspirations of a rising India.'"
       }
     }
   }
