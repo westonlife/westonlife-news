@@ -11,3 +11,12 @@ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',
  var s=document.createElement('script');s.id='coco-quantum-js-loader';s.src='/coco-quantum-home.js';
  document.head.appendChild(s);
 })();
+
+/* 2026-12-05: Add independent latest commentary.
+   Original healthspan / quantum loaders ABOVE are unchanged. No counter access. */
+(function(){'use strict';
+ if(document.getElementById('coco-liang-js-loader-20261205'))return;
+ var s=document.createElement('script');s.id='coco-liang-js-loader-20261205';
+ s.src='/coco-liang-20261205-home.js?v=20261205';
+ document.head.appendChild(s);
+})();
