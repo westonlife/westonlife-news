@@ -1,0 +1,2 @@
+<!-- 仅插入现有抗衰老栏目最新文章列表顶部；不要替换整个栏目或计数器。假定目录位于网站根目录。 -->
+<a href="/weston-longevity-20261206/" class="latest-article"><img src="/weston-longevity-20261206/assets/228_1796558552.jpeg" alt="CBA-NE年会讲座" style="width:100%;max-width:480px;height:auto"><h3>如何健康地活到100岁？哈佛营养学研究揭示长寿的科学路径</h3><p>2026年12月6日 · 哈佛营养学研究与健康衰老科学</p></a>
