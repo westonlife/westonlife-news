@@ -1,7 +1,47 @@
 {
-  "checked_at": "2026-12-06",
+  "checked_at": "2026-12-07",
   "slots": {
     "1": {
+      "topic": "Weston / Boston / Massachusetts",
+      "article": {
+        "title": "Americans observe the 85th anniversary of Pearl Harbor attack that thrust the US into WWII",
+        "description": "Just over 2,400 Americans were killed in the air raid, which also sank five U.S. battleships and destroyed more than 180 planes. The post Americans observe the 85th anniversary of Pearl Harbor attack that thrust the US into WWII appeared first on Boston.com .",
+        "url": "https://www.boston.com/news/national-news/2026/12/07/americans-observe-the-85th-anniversary-of-pearl-harbor-attack-that-thrust-the-us-into-wwii/",
+        "source": "Boston.com",
+        "published": "2026-12-07T21:24:06+00:00",
+        "image": "assets/news/f547912d56b7b1cc8d6c304e.webp",
+        "placeholder": false,
+        "topic": "Weston / Boston / Massachusetts"
+      },
+      "summary": {
+        "id": 1,
+        "zh_title": "美国人纪念珍珠港袭击85周年",
+        "zh_summary": "美国人观察珍珠港袭击85周年，该事件使美国卷入第二次世界大战。",
+        "en_title": "Americans observe the 85th anniversary of Pearl Harbor attack that thrust the US into WWII",
+        "en_summary": "Americans observe the 85th anniversary of the Pearl Harbor attack, which thrust the US into WWII."
+      }
+    },
+    "2": {
+      "topic": "Weston / Boston / Massachusetts",
+      "article": {
+        "title": "Report of South End home invasion leads to 3 arrests, confiscation of pink gun",
+        "description": "Two of the suspects are facing home invasion charges, police said. The post Report of South End home invasion leads to 3 arrests, confiscation of pink gun appeared first on Boston.com .",
+        "url": "https://www.boston.com/news/crime/2026/12/07/report-of-south-end-home-invasion-leads-to-3-arrests-confiscation-of-pink-gun/",
+        "source": "Boston.com",
+        "published": "2026-12-07T20:48:48+00:00",
+        "image": "assets/news/c82603acea073ec7b46a3029.webp",
+        "placeholder": false,
+        "topic": "Weston / Boston / Massachusetts"
+      },
+      "summary": {
+        "id": 2,
+        "zh_title": "南区入室盗窃报告导致3人被捕，查获粉色手枪",
+        "zh_summary": "警方表示，两名嫌疑人面临入室盗窃指控。",
+        "en_title": "Report of South End home invasion leads to 3 arrests, confiscation of pink gun",
+        "en_summary": "Police said two of the suspects are facing home invasion charges."
+      }
+    },
+    "3": {
       "topic": "Weston / Boston / Massachusetts",
       "article": {
         "title": "Boston police seek help IDing person in connection with burglary investigation",
@@ -14,14 +54,34 @@
         "topic": "Weston / Boston / Massachusetts"
       },
       "summary": {
-        "id": 1,
-        "zh_title": "波士顿警方寻求帮助识别与入室盗窃调查有关的人",
-        "zh_summary": "警方表示，此人涉嫌与11月11日在多切斯特发生的入室盗窃调查有关。",
+        "id": 3,
+        "zh_title": "波士顿警方寻求帮助识别与盗窃调查相关的人",
+        "zh_summary": "警方表示，该人涉嫌与11月11日在多切斯特发生的盗窃调查有关。",
         "en_title": "Boston police seek help IDing person in connection with burglary investigation",
-        "en_summary": "The person is allegedly connected to an investigation into a burglary that occurred in Dorchester on Nov. 11, police said."
+        "en_summary": "The person is allegedly connected to an investigation into a burglary that occurred in Dorchester on Nov. 11."
       }
     },
-    "2": {
+    "4": {
+      "topic": "Weston / Boston / Massachusetts",
+      "article": {
+        "title": "President Trump wants the Fed to cut interest rates. Here's why mortgage rates could rise instead",
+        "description": "As the Federal Reserve is expected to raise interest rates this week and President Donald Trump pushes for a massive rate cut, an economist said the housing market is struggling, but lower inflation, not just a Fed cut, is the path to lower mortgage rates.",
+        "url": "https://www.wcvb.com/article/president-trump-wants-the-fed-to-cut-interest-rates-heres-why-mortgage-rates-could-rise-instead/74633841",
+        "source": "WCVB Boston",
+        "published": "2026-12-08T00:53:00+00:00",
+        "image": "assets/news/1aaf777d917ce77449b844dd.jpg",
+        "placeholder": false,
+        "topic": "Weston / Boston / Massachusetts"
+      },
+      "summary": {
+        "id": 4,
+        "zh_title": "特朗普希望美联储降息，抵押贷款利率可能反而上升",
+        "zh_summary": "经济学家表示，尽管特朗普推动大幅降息，但降低通胀才是降低抵押贷款利率的关键。",
+        "en_title": "President Trump wants the Fed to cut interest rates. Here's why mortgage rates could rise instead",
+        "en_summary": "An economist said the housing market is struggling, but lower inflation, not just a Fed cut, is the path to lower mortgage rates."
+      }
+    },
+    "5": {
       "topic": "Weston / Boston / Massachusetts",
       "article": {
         "title": "Harvard postpones event for incoming members of Congress after new lawmakers refuse to cross grad student picket line",
@@ -34,71 +94,11 @@
         "topic": "Weston / Boston / Massachusetts"
       },
       "summary": {
-        "id": 2,
-        "zh_title": "哈佛大学推迟迎接新国会议员的活动",
-        "zh_summary": "哈佛大学因新国会议员拒绝越过研究生罢工线而推迟此历史性活动。",
-        "en_title": "Harvard postpones event for incoming members of Congress after new lawmakers refuse to cross grad student picket line",
-        "en_summary": "In postponing this historic event, Harvard would rather risk the reputation and influence they could have held with this incoming class than pay their workers more than $26,000 a year."
-      }
-    },
-    "3": {
-      "topic": "Weston / Boston / Massachusetts",
-      "article": {
-        "title": "Hyannis Main Street is getting a major makeover, including a switch to 2-way traffic",
-        "description": "Barnstable officials expect to complete the downtown transformation by late fall 2027 or early 2028. The post Hyannis Main Street is getting a major makeover, including a switch to 2-way traffic appeared first on Boston.com .",
-        "url": "https://www.boston.com/news/local-news/2026/12/04/hyannis-main-street-is-getting-a-major-makeover-including-a-switch-to-2-way-traffic/",
-        "source": "Boston.com",
-        "published": "2026-12-04T17:38:25+00:00",
-        "image": "assets/news/dd49004f3ceab0d33da25371.webp",
-        "placeholder": false,
-        "topic": "Weston / Boston / Massachusetts"
-      },
-      "summary": {
-        "id": 3,
-        "zh_title": "海安尼斯主街将进行重大改造",
-        "zh_summary": "巴恩斯特布尔官员预计将在2027年秋季末或2028年初完成市中心的改造。",
-        "en_title": "Hyannis Main Street is getting a major makeover, including a switch to 2-way traffic",
-        "en_summary": "Barnstable officials expect to complete the downtown transformation by late fall 2027 or early 2028."
-      }
-    },
-    "4": {
-      "topic": "Weston / Boston / Massachusetts",
-      "article": {
-        "title": "NFL insider: Drake Maye has ‘cloudier case’ for a major extension compared to other 2024 QBs",
-        "description": "Drake Maye is eligible to sign a new contract with the Patriots this offseason. The post NFL insider: Drake Maye has ‘cloudier case’ for a major extension compared to other 2024 QBs appeared first on Boston.com .",
-        "url": "https://www.boston.com/sports/new-england-patriots/2026/12/03/new-england-patriots-nfl-football-jeremy-fowler-drake-maye-espn-contract-extension/",
-        "source": "Boston.com",
-        "published": "2026-12-04T03:29:28+00:00",
-        "image": "assets/news/952cb9c1106fdf4f9673590a.webp",
-        "placeholder": false,
-        "topic": "Weston / Boston / Massachusetts"
-      },
-      "summary": {
-        "id": 4,
-        "zh_title": "NFL内部人士：德雷克·梅耶的续约前景不如其他2024年四分卫",
-        "zh_summary": "德雷克·梅耶有资格在本赛季与爱国者队签署新合同。",
-        "en_title": "NFL insider: Drake Maye has ‘cloudier case’ for a major extension compared to other 2024 QBs",
-        "en_summary": "Drake Maye is eligible to sign a new contract with the Patriots this offseason."
-      }
-    },
-    "5": {
-      "topic": "Weston / Boston / Massachusetts",
-      "article": {
-        "title": "Boston City Council will hear proposal to make 3 a.m. last call at city’s bars permanent",
-        "description": "The city previously extended its last call temporarily during the summer amid a wave of events like the FIFA World Cup. The post Boston City Council will hear proposal to make 3 a.m. last call at city’s bars permanent appeared first on Boston.com .",
-        "url": "https://www.boston.com/news/breweries-bars/2026/12/06/boston-city-council-will-hear-proposal-to-make-3-a-m-last-call-at-citys-bars-permanent/",
-        "source": "Boston.com",
-        "published": "2026-12-06T16:14:57+00:00",
-        "image": "assets/news/4c91f8362563fca55b57a44c.webp",
-        "placeholder": false,
-        "topic": "Weston / Boston / Massachusetts"
-      },
-      "summary": {
         "id": 5,
-        "zh_title": "波士顿市议会将听取将凌晨3点最后叫酒时间永久化的提案",
-        "zh_summary": "该市之前在夏季期间因一系列活动临时延长了最后叫酒时间。",
-        "en_title": "Boston City Council will hear proposal to make 3 a.m. last call at city’s bars permanent",
-        "en_summary": "The city previously extended its last call temporarily during the summer amid a wave of events like the FIFA World Cup."
+        "zh_title": "哈佛大学推迟国会议员迎新活动",
+        "zh_summary": "哈佛大学因新当选的立法者拒绝越过研究生罢工线而推迟活动。",
+        "en_title": "Harvard postpones event for incoming members of Congress after new lawmakers refuse to cross grad student picket line",
+        "en_summary": "Harvard postponed this historic event due to new lawmakers refusing to cross the graduate student picket line."
       }
     },
     "6": {
@@ -118,10 +118,90 @@
         "zh_title": "OpenAI和Anthropic加快防止加密攻击的努力",
         "zh_summary": "他们表示，研究人员在测试未发布的AI模型时发现了一些保护互联网的加密弱点。",
         "en_title": "OpenAI and Anthropic say they are speeding up efforts to prevent cryptography attacks",
-        "en_summary": "They said their researchers separately found weaknesses in some of the cryptography that protects the internet while testing unreleased AI models."
+        "en_summary": "They said their researchers separately found weaknesses in some of the cryptography that protects the internet."
       }
     },
     "7": {
+      "topic": "World News / Global",
+      "article": {
+        "title": "The Fed is likely to raise interest rates on Dec. 9 — here's what that means for borrowers",
+        "description": "The Federal Reserve is widely expected to raise its benchmark interest rate by a quarter percentage point at its December meeting.",
+        "url": "https://www.cnbc.com/2026/12/07/fed-december-interest-rate-hike-borrowers.html",
+        "source": "CNBC",
+        "published": "2026-12-07T18:39:32+00:00",
+        "image": "assets/news/49f953532d976bbd8566c962.jpg",
+        "placeholder": false,
+        "topic": "World News / Global"
+      },
+      "summary": {
+        "id": 7,
+        "zh_title": "美联储可能在12月9日加息",
+        "zh_summary": "美联储预计将在12月会议上将基准利率提高四分之一个百分点。",
+        "en_title": "The Fed is likely to raise interest rates on Dec. 9 — here's what that means for borrowers",
+        "en_summary": "The Federal Reserve is widely expected to raise its benchmark interest rate by a quarter percentage point at its December meeting."
+      }
+    },
+    "8": {
+      "topic": "World News / Global",
+      "article": {
+        "title": "Gadi Eisenkot set to become Israel's new PM. And, Chuck Schumer won't seek reelection",
+        "description": "Gadi Eisenkot says he has secured enough support to form a governing coalition and oust Benjamin Netanyahu. And, after securing the Senate Majority Leader position, Schumer says he'll retire in 2028.",
+        "url": "https://www.npr.org/2026/12/07/g-s1-157811/up-first-newsletter-gadi-eisenkot-israel-chuck-schumer-government-shutdown-nvidia-mike-waltz",
+        "source": "NPR",
+        "published": "2026-12-07T12:09:08+00:00",
+        "image": "assets/news/73653ac592975f685ccff2f7.webp",
+        "placeholder": false,
+        "topic": "World News / Global"
+      },
+      "summary": {
+        "id": 8,
+        "zh_title": "加迪·艾森科特将成为以色列新总理",
+        "zh_summary": "加迪·艾森科特表示他已获得足够支持以组建执政联盟，并将推翻本杰明·内塔尼亚胡。",
+        "en_title": "Gadi Eisenkot set to become Israel's new PM. And, Chuck Schumer won't seek reelection",
+        "en_summary": "Gadi Eisenkot says he has secured enough support to form a governing coalition and oust Benjamin Netanyahu."
+      }
+    },
+    "9": {
+      "topic": "World News / Global",
+      "article": {
+        "title": "Nvidia lawyer says earliest China chip diversion concern he recalls likely involved Supermicro",
+        "description": "Nvidia blocked several deals involving Supermicro after looking into who would buy the servers, general counsel Tim Teter told two House committees.",
+        "url": "https://www.cnbc.com/2026/12/08/nvidia-blocked-several-prospective-supermicro-deals-tim-teter-says.html",
+        "source": "CNBC",
+        "published": "2026-12-08T02:17:56+00:00",
+        "image": "assets/news/136762eea2d9af91874eb1be.jpg",
+        "placeholder": false,
+        "topic": "World News / Global"
+      },
+      "summary": {
+        "id": 9,
+        "zh_title": "Nvidia律师称最早的中国芯片转移担忧可能涉及Supermicro",
+        "zh_summary": "Nvidia在调查Supermicro的服务器买家后，阻止了几笔交易。",
+        "en_title": "Nvidia lawyer says earliest China chip diversion concern he recalls likely involved Supermicro",
+        "en_summary": "Nvidia blocked several deals involving Supermicro after looking into who would buy the servers."
+      }
+    },
+    "10": {
+      "topic": "World News / Global",
+      "article": {
+        "title": "Major 401(k) provider faces multiday outage: How to protect your retirement savings from cyber threats",
+        "description": "In the wake of \"suspicious activity,\" Principal Financial Group took systems offline. Experts explain how to protect a nest egg from cybersecurity threats.",
+        "url": "https://www.cnbc.com/2026/12/07/principal-outage-401k-cybersecurity.html",
+        "source": "CNBC",
+        "published": "2026-12-08T00:07:59+00:00",
+        "image": "assets/news/09b4521aac6c68648bb7e333.jpg",
+        "placeholder": false,
+        "topic": "World News / Global"
+      },
+      "summary": {
+        "id": 10,
+        "zh_title": "主要401(k)提供商面临多日停机",
+        "zh_summary": "在“可疑活动”之后，Principal Financial Group关闭了系统。",
+        "en_title": "Major 401(k) provider faces multiday outage: How to protect your retirement savings from cyber threats",
+        "en_summary": "In the wake of 'suspicious activity,' Principal Financial Group took systems offline."
+      }
+    },
+    "11": {
       "topic": "World News / Global",
       "article": {
         "title": "5 big things we're watching in the stock market in the week ahead",
@@ -134,171 +214,91 @@
         "topic": "World News / Global"
       },
       "summary": {
-        "id": 7,
-        "zh_title": "我们关注的下周股市五大要点",
-        "zh_summary": "礼来和强生将举行投资者日，Costco将发布财报，以及美联储在2026年的最后一次利率决定。",
-        "en_title": "5 big things we're watching in the stock market in the week ahead",
-        "en_summary": "Eli Lilly and J&J hold investor days. Costco reports earnings. Plus, the Fed's last rate decision of 2026."
-      }
-    },
-    "8": {
-      "topic": "World News / Global",
-      "article": {
-        "title": "Odds that Jensen Huang departs Nvidia again rise after congressional testimony",
-        "description": "Huang faced tough questions from both sides of the aisle over his relationship with former Megaspeed executive Alice Huang.",
-        "url": "https://www.cnbc.com/2026/12/04/odds-jensen-huang-departs-nvidia-again-rise-after-testimony.html",
-        "source": "CNBC",
-        "published": "2026-12-04T22:49:18+00:00",
-        "image": "assets/news/d69b86041212b035dab62a16.jpg",
-        "placeholder": false,
-        "topic": "World News / Global"
-      },
-      "summary": {
-        "id": 8,
-        "zh_title": "詹森·黄再次离开英伟达的可能性上升",
-        "zh_summary": "黄在国会听证会上面临来自两党对他与前Megaspeed高管艾丽斯·黄关系的尖锐质询。",
-        "en_title": "Odds that Jensen Huang departs Nvidia again rise after congressional testimony",
-        "en_summary": "Huang faced tough questions from both sides of the aisle over his relationship with former Megaspeed executive Alice Huang."
-      }
-    },
-    "9": {
-      "topic": "World News / Global",
-      "article": {
-        "title": "From drugmakers to IVF clinics, cyberattacks put sensitive patient data at risk",
-        "description": "A growing list of healthcare cyber breaches this year shows how often sensitive patient records can end up in hackers’ hands, even when operations keep running.",
-        "url": "https://www.cnbc.com/2026/12/06/cyber-attacks-health-pharma-patients.html",
-        "source": "CNBC",
-        "published": "2026-12-06T06:00:01+00:00",
-        "image": "assets/news/c0429952d3e84e84431f08da.jpg",
-        "placeholder": false,
-        "topic": "World News / Global"
-      },
-      "summary": {
-        "id": 9,
-        "zh_title": "网络攻击使敏感患者数据面临风险",
-        "zh_summary": "今年日益增长的医疗网络攻击事件显示，敏感患者记录经常落入黑客之手，即使运营仍在进行。",
-        "en_title": "From drugmakers to IVF clinics, cyberattacks put sensitive patient data at risk",
-        "en_summary": "A growing list of healthcare cyber breaches this year shows how often sensitive patient records can end up in hackers’ hands, even when operations keep running."
-      }
-    },
-    "10": {
-      "topic": "World News / Global",
-      "article": {
-        "title": "Trump says he ‘saw nothing criminal’ in Huang’s testimony, wants Congress to wrap hearings",
-        "description": "Nvidia CEO Jensen Huang was grilled by senators about his affair with a suspected Chinese spy whose company is under investigation for possible chip diversion.",
-        "url": "https://www.cnbc.com/2026/12/04/trump-jensen-huang-nvidia-china.html",
-        "source": "CNBC",
-        "published": "2026-12-04T16:50:00+00:00",
-        "image": "assets/news/4759b2193b798da03974e219.jpg",
-        "placeholder": false,
-        "topic": "World News / Global"
-      },
-      "summary": {
-        "id": 10,
-        "zh_title": "特朗普称他在黄的证词中‘没有看到任何犯罪行为’",
-        "zh_summary": "英伟达首席执行官詹森·黄在国会听证会上被参议员质询，涉及他与一名涉嫌中国间谍的关系。",
-        "en_title": "Trump says he ‘saw nothing criminal’ in Huang’s testimony, wants Congress to wrap hearings",
-        "en_summary": "Nvidia CEO Jensen Huang was grilled by senators about his affair with a suspected Chinese spy whose company is under investigation for possible chip diversion."
-      }
-    },
-    "11": {
-      "topic": "World News / Global",
-      "article": {
-        "title": "MI6 chief accuses Russia of sabotage, assassinations and cyber attacks",
-        "description": "In a surprise speech in Doha, Blaise Metreweli warns that in 2027 she sees a \"world of unpeace\" that is \"complex, contested\" and \"on an escalatory path\".",
-        "url": "https://www.bbc.com/news/articles/c63rgz4d957qo",
-        "source": "BBC News",
-        "published": "2026-12-05T13:00:48Z",
-        "image": "assets/news/fbc02f0c91f020dcc358d580.jpg",
-        "placeholder": false,
-        "topic": "World News / Global"
-      },
-      "summary": {
         "id": 11,
-        "zh_title": "MI6负责人指责俄罗斯进行破坏、暗杀和网络攻击",
-        "zh_summary": "在多哈的一次意外演讲中，布莱斯·梅特雷维利警告说，她在2027年看到一个‘不和平的世界’。",
-        "en_title": "MI6 chief accuses Russia of sabotage, assassinations and cyber attacks",
-        "en_summary": "In a surprise speech in Doha, Blaise Metreweli warns that in 2027 she sees a 'world of unpeace' that is 'complex, contested' and 'on an escalatory path'."
+        "zh_title": "我们关注的股市五大动态",
+        "zh_summary": "Eli Lilly和J&J举行投资者日，Costco发布财报。",
+        "en_title": "5 big things we're watching in the stock market in the week ahead",
+        "en_summary": "Eli Lilly and J&J hold investor days. Costco reports earnings."
       }
     },
     "12": {
       "topic": "World News / Global",
       "article": {
-        "title": "Israeli strike kills Hamas military chief in Gaza",
-        "description": "The strike comes as the Trump administration's Board of Peace attempts to advance a plan for Hamas to disarm and Israeli forces to withdraw from the territory.",
-        "url": "https://www.npr.org/2026/12/06/nx-s1-6067055/israeli-strike-kills-hamas-military-chief-in-gaza",
-        "source": "NPR",
-        "published": "2026-12-06T14:55:35+00:00",
-        "image": "assets/news/0d75248bb29e20bdd75796bb.webp",
+        "title": "The Fed's looming interest rate increase is the easy part. What comes next will be harder",
+        "description": "Raising rates might be the easiest decision the Fed will have to make for a while.",
+        "url": "https://www.cnbc.com/2026/12/07/fed-rate-hike-december-2026-outlook.html",
+        "source": "CNBC",
+        "published": "2026-12-07T20:42:19+00:00",
+        "image": "assets/news/9f04929ff7fb14736494cbcb.jpg",
         "placeholder": false,
         "topic": "World News / Global"
       },
       "summary": {
         "id": 12,
-        "zh_title": "以色列空袭杀死哈马斯军事首领",
-        "zh_summary": "此次空袭发生在特朗普政府的和平委员会试图推动哈马斯解除武装和以色列军队撤出该地区的计划之际。",
-        "en_title": "Israeli strike kills Hamas military chief in Gaza",
-        "en_summary": "The strike comes as the Trump administration's Board of Peace attempts to advance a plan for Hamas to disarm and Israeli forces to withdraw from the territory."
+        "zh_title": "美联储即将加息，接下来的决定将更难",
+        "zh_summary": "加息可能是美联储在一段时间内做出的最简单决定。",
+        "en_title": "The Fed's looming interest rate increase is the easy part. What comes next will be harder",
+        "en_summary": "Raising rates might be the easiest decision the Fed will have to make for a while."
       }
     },
     "13": {
       "topic": "World News / Global",
       "article": {
-        "title": "Lockheed Martin unveils cheaper missile as wars strain weapons stockpiles",
-        "description": "Lockheed says JASSM ACE GL will offer a range of around 560 miles and cost up to half as much as JASSM-ER, with ground, air and surface launch options.",
-        "url": "https://www.cnbc.com/2026/12/03/lockheed-martin-missile-patriots-defense.html",
+        "title": "Kalshi wants the Supreme Court to punt on sports prediction markets case",
+        "description": "The event contract platform said in a brief on Monday that lower courts need to reconsider previous decisions based on new rules from regulators.",
+        "url": "https://www.cnbc.com/2026/12/07/kalshi-wants-scotus-to-punt-on-sports-prediction-markets-case.html",
         "source": "CNBC",
-        "published": "2026-12-03T14:03:18+00:00",
-        "image": "assets/news/819c7fed9ac2d7a3dd125d8e.jpg",
+        "published": "2026-12-07T20:14:20+00:00",
+        "image": "assets/news/57de0276750545c1c6162347.jpg",
         "placeholder": false,
         "topic": "World News / Global"
       },
       "summary": {
         "id": 13,
-        "zh_title": "洛克希德·马丁推出更便宜的导弹",
-        "zh_summary": "洛克希德表示，JASSM ACE GL将提供约560英里的射程，成本是JASSM-ER的一半，并提供地面、空中和海面发射选项。",
-        "en_title": "Lockheed Martin unveils cheaper missile as wars strain weapons stockpiles",
-        "en_summary": "Lockheed says JASSM ACE GL will offer a range of around 560 miles and cost up to half as much as JASSM-ER, with ground, air and surface launch options."
+        "zh_title": "Kalshi希望最高法院推迟体育预测市场案件",
+        "zh_summary": "该事件合约平台在周一的简报中表示，低级法院需要根据监管机构的新规则重新考虑先前的决定。",
+        "en_title": "Kalshi wants the Supreme Court to punt on sports prediction markets case",
+        "en_summary": "The event contract platform said in a brief on Monday that lower courts need to reconsider previous decisions based on new rules from regulators."
       }
     },
     "14": {
       "topic": "World News / Global",
       "article": {
-        "title": "Modi’s push to redraw India's electoral map gets parliamentary approval as rivals warn of power grab",
-        "description": "Modi says delimitation bills will ensure \"greater say for women in the decision-making process\" and \"ensure a greater canvas for fulfilling the aspirations of a rising India.\"",
-        "url": "https://www.cnbc.com/2026/12/03/india-modi-democracy-parliament-expansion.html",
-        "source": "CNBC",
-        "published": "2026-12-03T10:51:31+00:00",
-        "image": "assets/news/ba28a092b4fd4ebd47297bb4.jpg",
+        "title": "Trump wants to fund his arch with TikTok settlement money. Critics call it illegal",
+        "description": "The White House has confirmed reports that it plans to fund President Trump's D.C. arch with $300 million from a recent settlement with TikTok over children's privacy violations.",
+        "url": "https://www.npr.org/2026/12/07/nx-s1-6067974/trump-arch-tiktok-settlement-money",
+        "source": "NPR",
+        "published": "2026-12-07T21:38:10+00:00",
+        "image": "assets/news/e13e82eb540326a94b84f224.webp",
         "placeholder": false,
         "topic": "World News / Global"
       },
       "summary": {
         "id": 14,
-        "zh_title": "莫迪推动重新划定印度选举地图获得议会批准",
-        "zh_summary": "莫迪表示，划界法案将确保‘女性在决策过程中的更大发言权’。",
-        "en_title": "Modi’s push to redraw India's electoral map gets parliamentary approval as rivals warn of power grab",
-        "en_summary": "Modi says delimitation bills will ensure 'greater say for women in the decision-making process' and 'ensure a greater canvas for fulfilling the aspirations of a rising India.'"
+        "zh_title": "特朗普希望用TikTok和解款项资助他的拱门",
+        "zh_summary": "白宫确认计划用与TikTok达成的3亿美元和解款项资助特朗普的华盛顿拱门。",
+        "en_title": "Trump wants to fund his arch with TikTok settlement money. Critics call it illegal",
+        "en_summary": "The White House has confirmed reports that it plans to fund President Trump's D.C. arch with $300 million from a recent settlement with TikTok."
       }
     },
     "15": {
       "topic": "World News / Global",
       "article": {
-        "title": "Warren Buffett buried in 'small ceremony,' according to the AP",
-        "description": "Warren Buffett was buried Thursday in a \"small ceremony,\" his son Howard told the Associated Press.",
-        "url": "https://www.cnbc.com/2026/12/05/warren-buffett-buried-in-small-ceremony-according-to-the-ap.html",
+        "title": "China tested space weapon that can intercept missiles from orbit in 'first ever,' top U.S. official says",
+        "description": "The test raises the stakes for Washington in the emerging area of military competition in space, including intercepting missiles from orbit.",
+        "url": "https://www.cnbc.com/2026/12/07/space-weapons-china-test-orbit.html",
         "source": "CNBC",
-        "published": "2026-12-05T17:47:58+00:00",
-        "image": "assets/news/b6777d159b1ad98a48abf949.jpg",
+        "published": "2026-12-07T16:36:35+00:00",
+        "image": "assets/news/4fbbe3e1616fc79479b18bf1.jpg",
         "placeholder": false,
         "topic": "World News / Global"
       },
       "summary": {
         "id": 15,
-        "zh_title": "沃伦·巴菲特在‘小型仪式’中下葬",
-        "zh_summary": "沃伦·巴菲特于周四在‘小型仪式’中下葬，他的儿子霍华德告诉美联社。",
-        "en_title": "Warren Buffett buried in 'small ceremony,' according to the AP",
-        "en_summary": "Warren Buffett was buried Thursday in a 'small ceremony,' his son Howard told the Associated Press."
+        "zh_title": "中国测试可以从轨道拦截导弹的太空武器",
+        "zh_summary": "这一测试提高了华盛顿在太空军事竞争中的风险，包括从轨道拦截导弹。",
+        "en_title": "China tested space weapon that can intercept missiles from orbit in 'first ever,' top U.S. official says",
+        "en_summary": "The test raises the stakes for Washington in the emerging area of military competition in space."
       }
     }
   }
