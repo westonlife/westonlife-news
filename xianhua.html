@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>我不答应 | Weston Life</title>
+<meta name="description" content="我们依法纳税、创造就业、丰富社区的文化底蕴并维护法治精神。一个为建设和维系这个国家付出如此之多的群体，理应享有完全的尊严、法律下的平等保护，以及在街头安全行走的基本权利。">
+<style>
+  :root { color-scheme: light; }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: #fbfaf6; color: #202625; }
+  .xh { --serif: "Songti SC","Noto Serif CJK SC","Source Han Serif SC","STSong",Georgia,serif;
+        --sans: -apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft Yahei",Arial,sans-serif;
+        padding: 0 clamp(18px,5vw,72px) 4rem; font-family: var(--sans); }
+  .xh a { color: #315348; text-decoration-thickness: 1px; text-underline-offset: .24em; }
+  .xh a:focus-visible { outline: 3px solid #85412e; outline-offset: 4px; }
+  .xh nav { display: flex; justify-content: space-between; align-items: baseline; gap: 1em;
+            padding: 1.15rem 0 .9rem; border-bottom: 1px solid #555f54; margin: 0 auto; max-width: 940px; }
+  .xh .brand { font: 700 clamp(1.25rem,2.6vw,1.6rem)/1.2 Georgia,serif; color: #293c32;
+               text-transform: uppercase; letter-spacing: .055em; text-decoration: none; }
+  .xh .back { font: 500 .92rem/1.5 var(--sans); }
+  .xh .lead { max-width: 940px; margin: 0 auto; padding-top: clamp(1.6rem,5vw,3.5rem); }
+  .xh h1 { max-width: 19em; margin: 0 0 clamp(1.5rem,3.8vw,2.45rem); font-family: var(--serif);
+           font-size: clamp(1.85rem,4.15vw,3.3rem); line-height: 1.43; font-weight: 700;
+           letter-spacing: .005em; text-wrap: balance; overflow-wrap: anywhere; }
+  .xh .opening-quote { margin: -0.8rem 0 1.8rem; padding-left: 1rem; border-left: 3px solid #89967d; }
+  .xh .opening-quote p { margin: 0; font: 500 clamp(1.08rem,2.4vw,1.4rem)/1.7 var(--serif); }
+  .xh .opening-quote cite { display: block; margin-top: .3rem; font: 500 .94rem/1.5 var(--sans); color: #4b584a; }
+  .xh .cover { display: grid; grid-template-columns: 1fr .635fr; gap: clamp(3px,.6vw,7px);
+               max-width: 850px; margin: 0 auto; align-items: stretch; }
+  .xh .photo,.xh .poster { display: block; width: 100%; min-width: 0; }
+  .xh .photo { height: 100%; object-fit: cover; object-position: center; }
+  .xh .poster { height: auto; }
+  .xh .portrait-frame { position: relative; min-height: 0; }
+  .xh .portrait-frame img { position: absolute; inset: 0; }
+  .xh .copy { max-width: 738px; margin: clamp(2rem,6vw,4.1rem) auto 0; }
+  .xh h2 { margin: 0 0 1.55rem; font: 700 clamp(1.6rem,3vw,2.25rem)/1.45 var(--serif); }
+  .xh .pair { padding: 1.4rem 0; border-top: 1px solid #d9dbd2; }
+  .xh .pair p, .xh li p { margin: 0; }
+  .xh .english { font: 400 clamp(1.06rem,2.3vw,1.2rem)/1.68 Georgia,"Times New Roman",serif; color: #485146; }
+  .xh .chinese { font: 400 clamp(1.06rem,2.35vw,1.21rem)/1.92 var(--sans); }
+  .xh .english + .chinese { margin-top: .75rem; }
+  .xh .appeal { margin: 0 0 .65rem; padding-top: 1.5rem; border-top: 1px solid #d9dbd2;
+                font: 600 clamp(1.07rem,2.5vw,1.26rem)/1.8 var(--sans); }
+  .xh ol { padding-left: 1.9rem; margin: 0 0 1.25rem; }
+  .xh li { padding: .7rem 0 .7rem .14rem; }
+  .xh li::marker { color: #51634d; font: 600 1.1rem Georgia,serif; }
+  .xh footer { max-width: 738px; margin: 2rem auto 0; padding-top: 1rem; border-top: 1px solid #b9c1b2; }
+  @media print { .xh { padding: 0; } .xh nav,.xh footer { display: none; }
+                 .xh .cover { max-width: 380px; } .xh h2,.xh .appeal { break-after: avoid; } }
+
+  .xh .feature-layout { display: grid; grid-template-columns: minmax(0,1.6fr) minmax(230px,1fr); gap: clamp(1rem,3vw,2rem); align-items: start; }
+  .xh .feature-layout .cover { width: 100%; }
+  .xh .comment { background: #eff1e9; border-top: 3px solid #687458; padding: clamp(1rem,2.7vw,1.6rem); scroll-margin-top: 1rem; }
+  .xh .comment h2 { color: #394836; font-size: clamp(1.15rem,2.7vw,1.45rem); margin: 0 0 .9em; }
+  .xh .comment p { font: 400 1rem/1.85 var(--sans); margin: 0; }
+  .xh .comment p + p { margin-top: .65em; }
+  .xh .comment .signature { margin-top: .8em; text-align: right; color: #405143; }
+  .xh .jump-links { display: flex; flex-wrap: wrap; gap: 1.25rem; margin: -.55rem 0 1.3rem; font: 500 .94rem/1.5 var(--sans); }
+  .xh .poster-link { display: block; }
+  .xh .close-poster { display: none; }
+  .xh .poster-link:target { position: fixed; z-index: 2; inset: 0; padding: 3rem 1rem 1rem; background: rgba(16,20,22,.96); }
+  .xh .poster-link:target .poster { width: 100%; height: 100%; object-fit: contain; }
+  .xh .poster-link:target + .close-poster { position: fixed; display: block; inset: .5rem 1rem auto auto; z-index: 3; background: #fff; color: #273929; padding: .35rem .75rem; border-radius: 3px; }
+  @media (max-width: 750px) { .xh .feature-layout { grid-template-columns: 1fr; } }
+  @media print { .xh .jump-links { display: none; } }
+</style>
+</head>
+<body><div class="xh">
+<nav aria-label="网站导航"><a class="brand" href="https://westonlife.org/" lang="en">Weston Life</a><a class="back" href="https://westonlife.org/">返回首页</a></nav>
+<main><article>
+<header class="lead">
+<h1>我不答应</h1>
+<blockquote class="opening-quote"><p>抛掉实验室的白大褂，我愿挺身而出，为了那自由的梦想</p><cite>——宪华</cite></blockquote>
+<div class="jump-links"><a href="#original">阅读中英原文</a><a href="#yingzhong">应中的三个建议</a></div>
+<div class="feature-layout"><div class="cover" id="cover">
+<div class="portrait-frame"><img class="photo" src="xianhua-lab.jpg" width="1320" height="1556" alt="身穿白大褂、戴着护目镜在实验室工作的男子"></div>
+<a href="#poster-full" class="poster-link" id="poster-full" aria-label="放大查看活动海报"><img class="poster" src="xianhua-poster.webp" width="526" height="829" alt="12 月 12 日 National Jacky Liang Day 活动海报，列有波士顿等参与城市"></a><a href="#cover" class="close-poster">关闭大图</a>
+</div>
+<aside id="yingzhong" class="comment" aria-labelledby="yingzhong-title">
+<h2 id="yingzhong-title">应中的三个建议</h2>
+<p>开头应该以谴责暴力，弱化针对华人犯罪，来吸引更多的同情者。</p>
+<p>第二，是谴责犯罪后，纽约警务、司法部门不力，来进一步把人气拉满。</p>
+<p>第三，是上述事件是否有针对族裔的犯罪事实，特别是有针对性的对华裔的暴力犯罪。</p>
+<p class="signature">——应中</p>
+</aside></div>
+</header>
+<div class="copy" id="original">
+<h2>令人窒息的沉默</h2>
+<section class="pair"><p class="english" lang="en">We strongly condemn the brutal attack against Jacky Jiang, as well as the relentless wave of killings and violent assaults targeting Chinese Americans across New York City. For far too long, members of our community—from elders walking down the street to hardworking residents simply going about their daily lives—have been subjected to unprovoked, vicious violence. What happened to Jacky Jiang is not an isolated incident; it is part of a devastating and unacceptable pattern of targeted attacks that continues to rob families of their loved ones and force an entire community to live in constant fear.</p>
+<p class="chinese">我们强烈谴责针对 Jacky Jiang 的残暴袭击，以及在纽约市屡屡发生的针对华裔美国人的杀戮与暴力袭击浪潮。长期以来，我们社区的成员——从在街头行走的长者，到仅仅在过着日常生活的勤劳居民——一直遭受着无端且恶毒的暴力侵害。发生在 Jacky Jiang 身上的悲剧并非孤立事件，而是一系列针对性袭击中令人痛心且不可接受的缩影。这种暴力不断夺走家庭的挚爱亲人，并迫使整个社区长期生活在恐惧之中。</p></section>
+<section class="pair"><p class="english" lang="en">Chinese Americans are vital builders and pillars of this nation, not second-class citizens. For generations, from laying the tracks of the Transcontinental Railroad to driving breakthroughs in science, medicine, technology, education, small businesses, and the civic life of New York City, Chinese Americans have contributed immeasurably to America&#x27;s prosperity and resilience. We pay taxes, create jobs, enrich the cultural fabric of our neighborhoods, and uphold the rule of law. A community that has given so much to build and sustain this country deserves nothing less than full dignity, equal protection under the law, and the fundamental right to walk the streets in safety.</p>
+<p class="chinese">华裔美国人是这个国家不可或缺的建设者与支柱，绝非二等公民。 世世代代以来，从铺设横贯大陆铁路的先辈，到如今在科学、医学、科技、教育、小商业以及纽约市公共生活中推动进步的每一位成员，华裔美国人为美国的繁荣与韧性做出了不可估量的贡献。我们依法纳税、创造就业、丰富社区的文化底蕴并维护法治精神。一个为建设和维系这个国家付出如此之多的群体，理应享有完全的尊严、法律下的平等保护，以及在街头安全行走的基本权利。</p></section>
+<section class="pair"><p class="english" lang="en">Given the extreme severity and cruelty of the assault on Jacky Jiang, accountability must match the gravity of the crime. When a violent attack leaves a victim grievously harmed, age cannot serve as a shield against meaningful justice. The underage perpetrator responsible for this heinous act must be prosecuted to the fullest extent of the law and face adult charges. Treating severe, life-threatening violence with leniency only emboldens repeat offenders and sends the dangerous message that the lives and safety of Chinese Americans are expendable.</p>
+<p class="chinese">鉴于此次针对 Jacky Jiang 的袭击性质极其恶劣、手段残忍，问责力度必须与犯罪的严重程度相匹配。当一场暴力袭击导致受害者遭受重创时，年龄绝不能成为逃避实质性正义的挡箭牌。犯下这一令人发指罪行的未成年施暴者必须受到法律最严厉的制裁，并作为成年人接受起诉。对威胁生命的严重暴力行为姑息纵容，只会助长惯犯的气焰，并向社会传递一个危险的信号：华裔美国人的生命与安全是可以被随意牺牲的。</p></section>
+<section class="pair"><p class="english" lang="en">Equally unacceptable is the systemic indifference that follows these tragedies. Time and again, major media outlets have offered muted, fleeting coverage that fails to reflect the true scale and brutality of the violence inflicted upon our community. At the same time, the delayed and detached response from the Office of the Mayor of New York City, compounded by the deafening silence from federal lawmakers, demonstrates a profound failure of leadership. When elected officials and public institutions treat repeated attacks on Chinese Americans as routine news rather than a pressing public safety crisis, they deepen public distrust and abandon the very citizens they swore to protect.</p>
+<p class="chinese">同样令人无法接受的，是每次悲剧发生后随之而来的系统性冷漠。主流媒体一次又一次地只给出冷淡、短暂的报道，完全未能反映出我们社区所遭受暴力的真实规模与残酷程度。与此同时，纽约市长办公室迟缓且疏离的回应，加上联邦议员们令人窒息的沉默，暴露出领导力的严重缺失。当民选官员和公共机构将针对华裔美国人的屡次袭击视为日常新闻，而非紧迫的公共安全危机时，他们不仅加剧了公众的不信任，更辜负了他们曾宣誓要保护的公民。</p></section>
+<p class="appeal"><span lang="en">We demand immediate, decisive action from local prosecutors, city leadership, and federal representatives:</span> 我们要求地方检察官、市政领导层以及联邦代表立即采取果断行动</p>
+<ol><li><p class="english" lang="en">Full Accountability in the Courts: Prosecute the perpetrator of the attack on Jacky Jiang as an adult so that the punishment reflects the severity of the crime and serves as a real deterrent.</p>
+<p class="chinese">法庭上的全面问责： 将袭击 Jacky Jiang 的施暴者作为成年人起诉，使惩罚能够反映罪行的严重性，并起到真正的震慑作用。</p></li>
+<li><p class="english" lang="en">Transparent Investigation and Enforcement: Provide clear, public updates on the investigation and deploy sustained, effective safety measures in neighborhoods repeatedly targeted by anti-Asian violence.</p>
+<p class="chinese">透明的调查与执法： 公开提供清晰、透明的调查进展，并在屡次成为反亚裔暴力目标的社区部署持续、有效的安全防范措施。</p></li>
+<li><p class="english" lang="en">Equal Recognition and Protection: End the double standard in media coverage and political response by treating every assault and killing of a Chinese American with the urgency, gravity, and commitment to justice that every New Yorker deserves.</p>
+<p class="chinese">平等的重视与保护： 终结媒体报道和政治回应中的双重标准，以每一位纽约客都应享有的紧迫感、严肃态度和对正义的承诺，来对待每一起针对华裔美国人的袭击和杀戮事件。</p></li></ol>
+<section class="pair"><p class="english" lang="en">Our community refuses to stay silent while our neighbors are beaten and killed in the streets. We stand united with Jacky Jiang and every family affected by this ongoing violence, and we will continue to hold our leaders and institutions accountable until real safety and equal justice are delivered.</p>
+<p class="chinese">当我们的邻居在街头遭到殴打甚至杀害时，我们的社区绝不会保持沉默。我们坚定地与 Jacky Jiang 以及每一个受此持续暴力影响的家庭站在一起；在真正的安全与平等的正义得以伸张之前，我们将继续追究领导层与相关机构的责任。</p></section>
+</div>
+</article></main>
+<footer><a class="back" href="https://westonlife.org/">返回 Weston Life 首页</a></footer>
+</div></body></html>

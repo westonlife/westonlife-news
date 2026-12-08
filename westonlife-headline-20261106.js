@@ -21,3 +21,9 @@
  function init(){document.addEventListener('click',function(e){var b=e.target.closest&&e.target.closest('[data-wl-choice]');if(!b)return;var lang=b.getAttribute('data-wl-choice');setTimeout(function(){sync(lang)},0);});var lang='zh';try{lang=localStorage.getItem('westonlife-lang')||'zh'}catch(e){}sync(lang);}
  if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',init);else init();
 })();
+
+/* Weston Life: Xianhua 48-hour feature */
+if ((location.pathname === '/' || location.pathname === '/index.html') &&
+    Date.now() < Date.parse('2026-12-08T02:34:59Z') + 48 * 60 * 60 * 1000) {
+  import('/xianhua-feature.js').catch(function () {});
+}
