@@ -1,0 +1,297 @@
+name: 安装波士顿美食（不改首页文件）
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+
+concurrency:
+  group: install-boston-food-no-index-main
+  cancel-in-progress: false
+
+jobs:
+  install:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: 确认从 main 手动运行
+        shell: bash
+        run: |
+          set -euo pipefail
+          test "$GITHUB_REF" = "refs/heads/main" || { echo "::error::请选择 main 分支运行。"; exit 1; }
+      - name: 读取 main 最新内容
+        uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 1
+      - name: 安全安装并保持首页文件与计数器原样
+        id: install
+        shell: bash
+        run: |
+          set -euo pipefail
+          python3 - <<'PY'
+          #!/usr/bin/env python3
+          """Install this fixed Weston Life content release without writing index.html."""
+          import hashlib
+          import os
+          from pathlib import Path
+          import stat
+          import tempfile
+          import zipfile
+
+          ARCHIVE_NAME = "westonlife-boston-food-content.zip"
+          EXPECTED_ARCHIVE_SHA256 = 'a446056bbb2a58406d1105cf8016fcb666af142817af73727096652e94378f17'
+          EXPECTED_FILES = {'assets/boston-food/gong-palace-20261209/carving-watercolor.webp': {'size': 341164, 'sha256': '503b80e95ebc28d7b96001e785f5e0b01d595f4ae5e5a1fed42092c23ec97c3b'}, 'assets/boston-food/gong-palace-20261209/friends-watercolor.webp': {'size': 511492, 'sha256': 'd7e8807f7cbf51da5a9a7c043ea240cc6c920d03dcbf3c9d2349799eda0f5cef'}, 'assets/boston-food/gong-palace-20261209/george-watercolor.webp': {'size': 439248, 'sha256': 'fe51031d6832cf8dcb2b06c750ac1539fccb9cf05ceb020ebd64716e5ea68066'}, 'assets/boston-food/gong-palace-20261209/roast-duck.jpg': {'size': 481762, 'sha256': '6799054f63b0bc4335bb0b1d0def20469a7ab75f8f341da8866b034fe2d459b3'}, 'assets/boston-food/gong-palace-20261209/table.jpg': {'size': 596591, 'sha256': '78428048b08cd416428e137e18dc9ea6c95a88f343d2a94d7f69580b06cd57ef'}, 'assets/boston-food/gong-palace-20261209/xiaolongbao.jpg': {'size': 371567, 'sha256': '6528c8ee567b226e142444820f3b42b37ee473c9132722349d1110a9755da85b'}, 'boston-food/gong-palace.html': {'size': 16221, 'sha256': '65598ec92533bf815b86b45776efa0c35de2e356775bb80cee513b138ed4c1fd'}, 'westonlife-boston-food.js': {'size': 5590, 'sha256': '2ca5f41990b80c224c2c660fc7f2089c0a5e265f3d1a5f4fe56d3ac7a9b3b647'}}
+          SCRIPT_LINE = b'<script defer src="/westonlife-boston-food.js?v=20261209"></script>\n'
+          REQUIRED_LEGACY = (
+              "counter.js",
+              "guandan-jianghu.js",
+              "westonlife-guandan-invitation-20261108.js",
+          )
+
+
+          def fail(message):
+              raise RuntimeError(message)
+
+
+          def digest(data):
+              return hashlib.sha256(data).hexdigest()
+
+
+          def regular(path):
+              return path.is_file() and not path.is_symlink()
+
+
+          def snapshot(root):
+              """Hash every pre-existing regular file; record links without following them."""
+              records = {}
+              for directory, dirs, files in os.walk(root, followlinks=False):
+                  here = Path(directory)
+                  if here == root:
+                      dirs[:] = [d for d in dirs if d != ".git"]
+                      files = [f for f in files if f != ".git"]
+                  for name in list(dirs):
+                      path = here / name
+                      if path.is_symlink():
+                          records[path.relative_to(root).as_posix()] = ("symlink", os.readlink(path))
+                          dirs.remove(name)
+                  for name in files:
+                      path = here / name
+                      relative = path.relative_to(root).as_posix()
+                      if path.is_symlink():
+                          records[relative] = ("symlink", os.readlink(path))
+                      elif path.is_file():
+                          records[relative] = ("file", digest(path.read_bytes()), stat.S_IMODE(path.stat().st_mode))
+                      else:
+                          fail("Unexpected special file: " + relative)
+              return records
+
+
+          def write_atomic(path, content, mode):
+              temporary = None
+              try:
+                  with tempfile.NamedTemporaryFile(prefix=".boston-food-", dir=path.parent, delete=False) as handle:
+                      temporary = Path(handle.name)
+                      handle.write(content)
+                      handle.flush()
+                      os.fsync(handle.fileno())
+                  os.chmod(temporary, mode)
+                  os.replace(temporary, path)
+                  temporary = None
+              finally:
+                  if temporary is not None and temporary.exists():
+                      temporary.unlink()
+
+
+          INVITATION = "westonlife-guandan-invitation-20261108.js"
+          LOADER = b'\n/* BEGIN WESTONLIFE_BOSTON_FOOD_LOADER_20261209 */\n;(function () {\n  \'use strict\';\n  if (document.getElementById(\'wl-boston-food\') ||\n      document.querySelector(\'script[data-wl-boston-food-loader="20261209"], script[src="/westonlife-boston-food.js?v=20261209"]\')) return;\n  var script = document.createElement(\'script\');\n  script.src = \'/westonlife-boston-food.js?v=20261209\';\n  script.defer = true;\n  script.setAttribute(\'data-wl-boston-food-loader\', \'20261209\');\n  (document.head || document.documentElement).appendChild(script);\n})();\n/* END WESTONLIFE_BOSTON_FOOD_LOADER_20261209 */\n'
+          BEGIN_MARKER = b"/* BEGIN WESTONLIFE_BOSTON_FOOD_LOADER_20261209 */"
+          END_MARKER = b"/* END WESTONLIFE_BOSTON_FOOD_LOADER_20261209 */"
+
+
+          def install(root):
+              root = root.resolve()
+              index = root / "index.html"
+              cname = root / "CNAME"
+              archive = root / ARCHIVE_NAME
+              target = root / INVITATION
+              if not regular(cname) or cname.read_text(encoding="utf-8").strip() != "westonlife.org":
+                  fail("CNAME must identify westonlife.org. Nothing was installed.")
+              if not regular(index):
+                  fail("The existing index.html must be a regular file.")
+              original_index = index.read_bytes()
+              for legacy in REQUIRED_LEGACY:
+                  if not regular(root / legacy) or ("/" + legacy).encode() not in original_index:
+                      fail("Missing original file or homepage reference: " + legacy)
+              if not regular(archive):
+                  fail("Upload " + ARCHIVE_NAME + " to the repository root first.")
+              if digest(archive.read_bytes()) != EXPECTED_ARCHIVE_SHA256:
+                  fail("Archive SHA256 mismatch. Re-upload the matching content ZIP; no changes made.")
+
+              payload = {}
+              with zipfile.ZipFile(archive, "r") as package:
+                  entries = package.infolist()
+                  names = [entry.filename for entry in entries]
+                  if len(names) != len(EXPECTED_FILES) or len(set(names)) != len(names) or set(names) != set(EXPECTED_FILES):
+                      fail("The ZIP must contain exactly the eight approved file paths.")
+                  for entry in entries:
+                      name = entry.filename
+                      expected = EXPECTED_FILES[name]
+                      if entry.is_dir() or entry.flag_bits & 1 or stat.S_ISLNK(entry.external_attr >> 16):
+                          fail("Directories, encrypted entries and symbolic links are not allowed in the ZIP.")
+                      if entry.file_size != expected["size"]:
+                          fail("Unexpected uncompressed size: " + name)
+                      data = package.read(entry)
+                      if digest(data) != expected["sha256"]:
+                          fail("File SHA256 mismatch: " + name)
+                      destination = root / name
+                      for ancestor in destination.parents:
+                          if ancestor == root:
+                              break
+                          if ancestor.is_symlink() or (ancestor.exists() and not ancestor.is_dir()):
+                              fail("Unsafe destination directory: " + name)
+                      if destination.is_symlink():
+                          fail("A destination is a symbolic link: " + name)
+                      if destination.exists() and (not destination.is_file() or destination.read_bytes() != data):
+                          fail("An existing file has different contents; refusing to overwrite: " + name)
+                      payload[name] = data
+
+              original_loader = target.read_bytes()
+              begin_count = original_loader.count(BEGIN_MARKER)
+              end_count = original_loader.count(END_MARKER)
+              if begin_count or end_count:
+                  if begin_count != 1 or end_count != 1 or not original_loader.endswith(LOADER):
+                      fail("The existing Boston food loader marker or contents are damaged; no changes made.")
+                  updated_loader = original_loader
+              else:
+                  if b"westonlife-boston-food.js" in original_loader:
+                      fail("An unrecognized Boston food loader already exists; inspect it manually.")
+                  homepage_count = original_index.count(b"westonlife-boston-food.js")
+                  if homepage_count == 0:
+                      updated_loader = original_loader + LOADER
+                      if updated_loader[:-len(LOADER)] != original_loader:
+                          fail("Invitation JavaScript prefix preservation check failed.")
+                  elif homepage_count == 1 and original_index.count(SCRIPT_LINE) == 1:
+                      updated_loader = original_loader
+                  else:
+                      fail("The homepage has an unrecognized or duplicate Boston food script reference.")
+
+              before = snapshot(root)
+              target_mode = stat.S_IMODE(target.stat().st_mode)
+              created = []
+              created_directories = []
+              loader_written = False
+              try:
+                  for name, data in payload.items():
+                      destination = root / name
+                      if destination.exists():
+                          continue
+                      missing = []
+                      parent = destination.parent
+                      while parent != root and not parent.exists():
+                          missing.append(parent)
+                          parent = parent.parent
+                      for directory in reversed(missing):
+                          directory.mkdir()
+                          created_directories.append(directory)
+                      with destination.open("xb") as handle:
+                          created.append(destination)
+                          handle.write(data)
+                      os.chmod(destination, 0o644)
+                  if updated_loader != original_loader:
+                      if target.read_bytes() != original_loader:
+                          fail("Invitation JavaScript changed during installation; no overwrite was attempted.")
+                      write_atomic(target, updated_loader, target_mode)
+                      loader_written = True
+                  if target.read_bytes() != updated_loader:
+                      fail("Invitation JavaScript verification failed after writing.")
+                  if loader_written and target.read_bytes()[:-len(LOADER)] != original_loader:
+                      fail("The original invitation JavaScript prefix changed.")
+                  if index.read_bytes() != original_index:
+                      fail("The original index.html changed unexpectedly.")
+                  after = snapshot(root)
+                  for name, record in before.items():
+                      if name == INVITATION:
+                          continue
+                      if after.get(name) != record:
+                          fail("An original file changed unexpectedly: " + name)
+                  if stat.S_IMODE(target.stat().st_mode) != target_mode:
+                      fail("The invitation JavaScript file mode changed.")
+                  if set(after) - set(before) != {path.relative_to(root).as_posix() for path in created}:
+                      fail("Unexpected new or missing file after installation.")
+                  for name, expected in EXPECTED_FILES.items():
+                      if digest((root / name).read_bytes()) != expected["sha256"]:
+                          fail("Installed content verification failed: " + name)
+              except Exception:
+                  if loader_written and regular(target) and target.read_bytes() == updated_loader:
+                      write_atomic(target, original_loader, target_mode)
+                  for path in reversed(created):
+                      if path.exists() and not path.is_symlink():
+                          path.unlink()
+                  for directory in reversed(created_directories):
+                      if directory.exists():
+                          try:
+                              directory.rmdir()
+                          except OSError:
+                              pass
+                  raise
+
+              changed = bool(created or loader_written)
+              if os.environ.get("GITHUB_OUTPUT"):
+                  with open(os.environ["GITHUB_OUTPUT"], "a", encoding="utf-8") as handle:
+                      handle.write("changed=" + str(changed).lower() + "\n")
+              print("Installation verified: " + ("approved new content and appended loader installed." if changed else "already installed; no files changed."))
+              print("index.html and counter.js are byte-for-byte and mode-for-mode unchanged.")
+              return changed
+
+
+          if __name__ == "__main__":
+              install(Path.cwd())
+          PY
+      - name: 提交新增栏目
+        id: commit
+        if: steps.install.outputs.changed == 'true'
+        shell: bash
+        run: |
+          set -euo pipefail
+          git add -- westonlife-guandan-invitation-20261108.js \
+            westonlife-boston-food.js \
+            boston-food/gong-palace.html \
+            assets/boston-food/gong-palace-20261209/carving-watercolor.webp \
+            assets/boston-food/gong-palace-20261209/friends-watercolor.webp \
+            assets/boston-food/gong-palace-20261209/george-watercolor.webp \
+            assets/boston-food/gong-palace-20261209/roast-duck.jpg \
+            assets/boston-food/gong-palace-20261209/table.jpg \
+            assets/boston-food/gong-palace-20261209/xiaolongbao.jpg
+          if git diff --cached --quiet; then
+            echo "pushed=false" >> "$GITHUB_OUTPUT"
+            echo "没有文件变化，无需提交。" >> "$GITHUB_STEP_SUMMARY"
+            exit 0
+          fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'Add Boston food after Guandan without changing index.html'
+          git push origin HEAD:main
+          echo "pushed=true" >> "$GITHUB_OUTPUT"
+          echo "内容已提交到 main。首页文件与计数器保持原样；仅向原邀请赛脚本末尾追加独立加载器，原有脚本前缀通过逐字节校验。" >> "$GITHUB_STEP_SUMMARY"
+      - name: 请求现有 GitHub Pages 构建
+        if: steps.commit.outputs.pushed == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          if gh api --method POST "repos/$GITHUB_REPOSITORY/pages/builds" --jq '.status' > "$RUNNER_TEMP/boston-food-pages-status"; then
+            echo "已请求现有 GitHub Pages 构建；这表示请求已接受，仍需等待 Pages 完成。" >> "$GITHUB_STEP_SUMMARY"
+            echo "构建状态：$(cat "$RUNNER_TEMP/boston-food-pages-status")" >> "$GITHUB_STEP_SUMMARY"
+          else
+            echo "::warning::内容已提交，但无法自动请求现有 Pages 构建。请查看仓库的 Pages / Actions 构建状态；本流程未修改 Pages 配置。"
+            echo "内容已提交，但 Pages 构建请求失败或不受支持。请在 Pages / Actions 检查原有发布流程；不能据此认为网站已经上线。" >> "$GITHUB_STEP_SUMMARY"
+          fi
+      - name: 已安装时保持原样
+        if: steps.install.outputs.changed == 'false'
+        shell: bash
+        run: |
+          echo "相同栏目已安装，所有文件无变化，未重复提交或触发构建。" >> "$GITHUB_STEP_SUMMARY"
