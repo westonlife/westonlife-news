@@ -1,7 +1,27 @@
 {
-  "checked_at": "2026-12-07",
+  "checked_at": "2026-12-09",
   "slots": {
     "1": {
+      "topic": "Weston / Boston / Massachusetts",
+      "article": {
+        "title": "Panthers use record 5-goal burst to roll past Bruins 7-3",
+        "description": "Matthew Poitras, Mark Kastelic, and Casey Mittelstadt had goals for Boston, which wasted leads of 2-1 and 3-2. The post Panthers use record 5-goal burst to roll past Bruins 7-3 appeared first on Boston.com .",
+        "url": "https://www.boston.com/sports/boston-bruins/2026/12/08/panthers-use-record-5-goal-burst-to-roll-past-bruins-7-3/",
+        "source": "Boston.com",
+        "published": "2026-12-09T03:00:36+00:00",
+        "image": "assets/news/93d9c4cd3a6686d78f9f644b.webp",
+        "placeholder": false,
+        "topic": "Weston / Boston / Massachusetts"
+      },
+      "summary": {
+        "id": 1,
+        "zh_title": "黑豹队以创纪录的5球爆发击败布鲁因斯队7-3",
+        "zh_summary": "黑豹队以创纪录的5球爆发战胜布鲁因斯队，最终比分为7-3。",
+        "en_title": "Panthers use record 5-goal burst to roll past Bruins 7-3",
+        "en_summary": "The Panthers defeated the Bruins with a record 5-goal burst, ending the game at 7-3."
+      }
+    },
+    "2": {
       "topic": "Weston / Boston / Massachusetts",
       "article": {
         "title": "Americans observe the 85th anniversary of Pearl Harbor attack that thrust the US into WWII",
@@ -14,14 +34,14 @@
         "topic": "Weston / Boston / Massachusetts"
       },
       "summary": {
-        "id": 1,
+        "id": 2,
         "zh_title": "美国人纪念珍珠港袭击85周年",
-        "zh_summary": "美国人观察珍珠港袭击85周年，该事件使美国卷入第二次世界大战。",
+        "zh_summary": "美国人纪念珍珠港袭击85周年，该事件使美国卷入第二次世界大战。",
         "en_title": "Americans observe the 85th anniversary of Pearl Harbor attack that thrust the US into WWII",
-        "en_summary": "Americans observe the 85th anniversary of the Pearl Harbor attack, which thrust the US into WWII."
+        "en_summary": "Americans observe the 85th anniversary of the Pearl Harbor attack, which thrust the US into World War II."
       }
     },
-    "2": {
+    "3": {
       "topic": "Weston / Boston / Massachusetts",
       "article": {
         "title": "Report of South End home invasion leads to 3 arrests, confiscation of pink gun",
@@ -34,74 +54,114 @@
         "topic": "Weston / Boston / Massachusetts"
       },
       "summary": {
-        "id": 2,
-        "zh_title": "南区入室盗窃报告导致3人被捕，查获粉色手枪",
-        "zh_summary": "警方表示，两名嫌疑人面临入室盗窃指控。",
-        "en_title": "Report of South End home invasion leads to 3 arrests, confiscation of pink gun",
-        "en_summary": "Police said two of the suspects are facing home invasion charges."
-      }
-    },
-    "3": {
-      "topic": "Weston / Boston / Massachusetts",
-      "article": {
-        "title": "Boston police seek help IDing person in connection with burglary investigation",
-        "description": "The person is allegedly connected to an investigation into a burglary that occurred in Dorchester on Nov. 11, police said. The post Boston police seek help IDing person in connection with burglary investigation appeared first on Boston.com .",
-        "url": "https://www.boston.com/news/crime/2026/12/06/boston-police-seek-help-iding-person-in-connection-with-burglary-investigation/",
-        "source": "Boston.com",
-        "published": "2026-12-06T15:22:52+00:00",
-        "image": "assets/news/fb77b08de13b2bfeb2ad4e67.webp",
-        "placeholder": false,
-        "topic": "Weston / Boston / Massachusetts"
-      },
-      "summary": {
         "id": 3,
-        "zh_title": "波士顿警方寻求帮助识别与盗窃调查相关的人",
-        "zh_summary": "警方表示，该人涉嫌与11月11日在多切斯特发生的盗窃调查有关。",
-        "en_title": "Boston police seek help IDing person in connection with burglary investigation",
-        "en_summary": "The person is allegedly connected to an investigation into a burglary that occurred in Dorchester on Nov. 11."
+        "zh_title": "南区入室盗窃报告导致3人被捕，查获粉色手枪",
+        "zh_summary": "南区的入室盗窃报告导致3人被捕，并查获一把粉色手枪。",
+        "en_title": "Report of South End home invasion leads to 3 arrests, confiscation of pink gun",
+        "en_summary": "A report of a home invasion in the South End led to 3 arrests and the confiscation of a pink gun."
       }
     },
     "4": {
       "topic": "Weston / Boston / Massachusetts",
       "article": {
-        "title": "President Trump wants the Fed to cut interest rates. Here's why mortgage rates could rise instead",
-        "description": "As the Federal Reserve is expected to raise interest rates this week and President Donald Trump pushes for a massive rate cut, an economist said the housing market is struggling, but lower inflation, not just a Fed cut, is the path to lower mortgage rates.",
-        "url": "https://www.wcvb.com/article/president-trump-wants-the-fed-to-cut-interest-rates-heres-why-mortgage-rates-could-rise-instead/74633841",
-        "source": "WCVB Boston",
-        "published": "2026-12-08T00:53:00+00:00",
-        "image": "assets/news/1aaf777d917ce77449b844dd.jpg",
+        "title": "State’s highest court finds evidence of ‘racial motivation’ in Boston police officer traffic stops",
+        "description": "A Boston police officer disproportionately targeted Black drivers for traffic stops in Mattapan and Dorchester, a practice that led the state’s highest court on Friday to overturn a conviction based on evidence of discriminatory policing. Neil E. Tom Jr. filed the appeal after he was convicted in Dorchester Municipal Court for driving with a suspended […] The post State’s highest court finds evidence of ‘racial motivation’ in Boston police officer traffic stops appeared first on Boston.com .",
+        "url": "https://www.boston.com/news/the-boston-globe/2026/12/09/states-highest-court-finds-evidence-of-racial-motivation-in-boston-police-officer-traffic-stops/",
+        "source": "Boston.com",
+        "published": "2026-12-09T15:07:56+00:00",
+        "image": "assets/news/8788fa141314b3ec104238d1.webp",
         "placeholder": false,
         "topic": "Weston / Boston / Massachusetts"
       },
       "summary": {
         "id": 4,
-        "zh_title": "特朗普希望美联储降息，抵押贷款利率可能反而上升",
-        "zh_summary": "经济学家表示，尽管特朗普推动大幅降息，但降低通胀才是降低抵押贷款利率的关键。",
-        "en_title": "President Trump wants the Fed to cut interest rates. Here's why mortgage rates could rise instead",
-        "en_summary": "An economist said the housing market is struggling, but lower inflation, not just a Fed cut, is the path to lower mortgage rates."
+        "zh_title": "州最高法院发现波士顿警察交通拦截存在‘种族动机’",
+        "zh_summary": "州最高法院发现波士顿警察在交通拦截中存在针对黑人司机的种族动机。",
+        "en_title": "State’s highest court finds evidence of ‘racial motivation’ in Boston police officer traffic stops",
+        "en_summary": "The state’s highest court found evidence of racial motivation in traffic stops by a Boston police officer."
       }
     },
     "5": {
       "topic": "Weston / Boston / Massachusetts",
       "article": {
-        "title": "Harvard postpones event for incoming members of Congress after new lawmakers refuse to cross grad student picket line",
-        "description": "\"In postponing this historic event, Harvard would rather risk the reputation and influence they could have held with this incoming class than pay their workers more than $26,000 a year.\" The post Harvard postpones event for incoming members of Congress after new lawmakers refuse to cross grad student picket line appeared first on Boston.com .",
-        "url": "https://www.boston.com/news/local-news/2026/12/02/harvard-postpones-event-for-incoming-members-of-congress-after-new-lawmakers-refuse-to-cross-grad-student-picket-line/",
+        "title": "Jayson Tatum’s huge night leads Celtics over Hawks, into NBA Cup Finals: 7 takeaways",
+        "description": "The Celtics will have two days off before the final against the Spurs, which will take place at Hinkle Fieldhouse in Indiana. The post Jayson Tatum’s huge night leads Celtics over Hawks, into NBA Cup Finals: 7 takeaways appeared first on Boston.com .",
+        "url": "https://www.boston.com/sports/boston-celtics/2026/12/09/celtics-takeaways-nba-cup-win-hawks-jayson-tatum/",
         "source": "Boston.com",
-        "published": "2026-12-03T00:10:10+00:00",
-        "image": "assets/news/371522c727713d04fb7e0c29.webp",
+        "published": "2026-12-09T12:46:25+00:00",
+        "image": "assets/news/77a910bf1872d27d3ca694b7.webp",
         "placeholder": false,
         "topic": "Weston / Boston / Massachusetts"
       },
       "summary": {
         "id": 5,
-        "zh_title": "哈佛大学推迟国会议员迎新活动",
-        "zh_summary": "哈佛大学因新当选的立法者拒绝越过研究生罢工线而推迟活动。",
-        "en_title": "Harvard postpones event for incoming members of Congress after new lawmakers refuse to cross grad student picket line",
-        "en_summary": "Harvard postponed this historic event due to new lawmakers refusing to cross the graduate student picket line."
+        "zh_title": "杰森·塔图姆的精彩表现带领凯尔特人战胜老鹰，晋级NBA杯决赛",
+        "zh_summary": "杰森·塔图姆的精彩表现帮助凯尔特人战胜老鹰，晋级NBA杯决赛。",
+        "en_title": "Jayson Tatum’s huge night leads Celtics over Hawks, into NBA Cup Finals: 7 takeaways",
+        "en_summary": "Jayson Tatum's impressive performance led the Celtics to victory over the Hawks, advancing to the NBA Cup Finals."
       }
     },
     "6": {
+      "topic": "World News / Global",
+      "article": {
+        "title": "'Machine-speed’ defense: FBI warns hackers can strike in under three hours as AI speeds up attacks",
+        "description": "\"Being able to defend at machine speed is extremely important,\" the FBI's Cyber Division's Deputy Assistant Director Jason Bilnoski told CNBC.",
+        "url": "https://www.cnbc.com/2026/12/09/fbi-ai-cyberattacks-machine-speed.html",
+        "source": "CNBC",
+        "published": "2026-12-09T13:25:39+00:00",
+        "image": "assets/news/65448a8d825dd1de8f9900b6.jpg",
+        "placeholder": false,
+        "topic": "World News / Global"
+      },
+      "summary": {
+        "id": 6,
+        "zh_title": "FBI警告黑客可在三小时内发动攻击",
+        "zh_summary": "FBI警告称，黑客可以在三小时内发动攻击，强调以机器速度防御的重要性。",
+        "en_title": "'Machine-speed’ defense: FBI warns hackers can strike in under three hours as AI speeds up attacks",
+        "en_summary": "The FBI warns that hackers can strike in under three hours, emphasizing the importance of machine-speed defense."
+      }
+    },
+    "7": {
+      "topic": "World News / Global",
+      "article": {
+        "title": "Trump aide Natalie Harp emailed Fed board members to demand interest rate cuts",
+        "description": "Natalie Harp’s email to Fed governors conveying Trump’s views on interest rates shows the president escalating efforts to influence the central bank.",
+        "url": "https://www.cnbc.com/2026/12/08/trump-natalie-harp-fed-interest-rates.html",
+        "source": "CNBC",
+        "published": "2026-12-09T15:29:27+00:00",
+        "image": "assets/news/77eef5362307b97331265211.jpg",
+        "placeholder": false,
+        "topic": "World News / Global"
+      },
+      "summary": {
+        "id": 7,
+        "zh_title": "特朗普助手要求美联储董事会成员降低利率",
+        "zh_summary": "特朗普助手纳塔莉·哈普向美联储董事会成员发送电子邮件，要求降低利率。",
+        "en_title": "Trump aide Natalie Harp emailed Fed board members to demand interest rate cuts",
+        "en_summary": "Trump aide Natalie Harp emailed Fed board members demanding interest rate cuts."
+      }
+    },
+    "8": {
+      "topic": "World News / Global",
+      "article": {
+        "title": "Options traders see historic earnings move for this Nvidia-linked giant",
+        "description": "Oracle options are implying an historically large move when it reports next week",
+        "url": "https://www.cnbc.com/2026/12/09/options-traders-see-historic-earnings-move-for-this-nvidia-linked-giant.html",
+        "source": "CNBC",
+        "published": "2026-12-09T12:21:29+00:00",
+        "image": "assets/news/86a19d7503f23669df50597d.jpg",
+        "placeholder": false,
+        "topic": "World News / Global"
+      },
+      "summary": {
+        "id": 8,
+        "zh_title": "期权交易者预计与Nvidia相关的巨头将出现历史性收益波动",
+        "zh_summary": "期权交易者预计，Oracle在下周报告时将出现历史性的大幅波动。",
+        "en_title": "Options traders see historic earnings move for this Nvidia-linked giant",
+        "en_summary": "Options traders anticipate a historically large earnings move for Oracle when it reports next week."
+      }
+    },
+    "9": {
       "topic": "World News / Global",
       "article": {
         "title": "OpenAI and Anthropic say they are speeding up efforts to prevent cryptography attacks",
@@ -114,191 +174,131 @@
         "topic": "World News / Global"
       },
       "summary": {
-        "id": 6,
-        "zh_title": "OpenAI和Anthropic加快防止加密攻击的努力",
-        "zh_summary": "他们表示，研究人员在测试未发布的AI模型时发现了一些保护互联网的加密弱点。",
-        "en_title": "OpenAI and Anthropic say they are speeding up efforts to prevent cryptography attacks",
-        "en_summary": "They said their researchers separately found weaknesses in some of the cryptography that protects the internet."
-      }
-    },
-    "7": {
-      "topic": "World News / Global",
-      "article": {
-        "title": "The Fed is likely to raise interest rates on Dec. 9 — here's what that means for borrowers",
-        "description": "The Federal Reserve is widely expected to raise its benchmark interest rate by a quarter percentage point at its December meeting.",
-        "url": "https://www.cnbc.com/2026/12/07/fed-december-interest-rate-hike-borrowers.html",
-        "source": "CNBC",
-        "published": "2026-12-07T18:39:32+00:00",
-        "image": "assets/news/49f953532d976bbd8566c962.jpg",
-        "placeholder": false,
-        "topic": "World News / Global"
-      },
-      "summary": {
-        "id": 7,
-        "zh_title": "美联储可能在12月9日加息",
-        "zh_summary": "美联储预计将在12月会议上将基准利率提高四分之一个百分点。",
-        "en_title": "The Fed is likely to raise interest rates on Dec. 9 — here's what that means for borrowers",
-        "en_summary": "The Federal Reserve is widely expected to raise its benchmark interest rate by a quarter percentage point at its December meeting."
-      }
-    },
-    "8": {
-      "topic": "World News / Global",
-      "article": {
-        "title": "Gadi Eisenkot set to become Israel's new PM. And, Chuck Schumer won't seek reelection",
-        "description": "Gadi Eisenkot says he has secured enough support to form a governing coalition and oust Benjamin Netanyahu. And, after securing the Senate Majority Leader position, Schumer says he'll retire in 2028.",
-        "url": "https://www.npr.org/2026/12/07/g-s1-157811/up-first-newsletter-gadi-eisenkot-israel-chuck-schumer-government-shutdown-nvidia-mike-waltz",
-        "source": "NPR",
-        "published": "2026-12-07T12:09:08+00:00",
-        "image": "assets/news/73653ac592975f685ccff2f7.webp",
-        "placeholder": false,
-        "topic": "World News / Global"
-      },
-      "summary": {
-        "id": 8,
-        "zh_title": "加迪·艾森科特将成为以色列新总理",
-        "zh_summary": "加迪·艾森科特表示他已获得足够支持以组建执政联盟，并将推翻本杰明·内塔尼亚胡。",
-        "en_title": "Gadi Eisenkot set to become Israel's new PM. And, Chuck Schumer won't seek reelection",
-        "en_summary": "Gadi Eisenkot says he has secured enough support to form a governing coalition and oust Benjamin Netanyahu."
-      }
-    },
-    "9": {
-      "topic": "World News / Global",
-      "article": {
-        "title": "Nvidia lawyer says earliest China chip diversion concern he recalls likely involved Supermicro",
-        "description": "Nvidia blocked several deals involving Supermicro after looking into who would buy the servers, general counsel Tim Teter told two House committees.",
-        "url": "https://www.cnbc.com/2026/12/08/nvidia-blocked-several-prospective-supermicro-deals-tim-teter-says.html",
-        "source": "CNBC",
-        "published": "2026-12-08T02:17:56+00:00",
-        "image": "assets/news/136762eea2d9af91874eb1be.jpg",
-        "placeholder": false,
-        "topic": "World News / Global"
-      },
-      "summary": {
         "id": 9,
-        "zh_title": "Nvidia律师称最早的中国芯片转移担忧可能涉及Supermicro",
-        "zh_summary": "Nvidia在调查Supermicro的服务器买家后，阻止了几笔交易。",
-        "en_title": "Nvidia lawyer says earliest China chip diversion concern he recalls likely involved Supermicro",
-        "en_summary": "Nvidia blocked several deals involving Supermicro after looking into who would buy the servers."
+        "zh_title": "OpenAI和Anthropic加快防止加密攻击的努力",
+        "zh_summary": "OpenAI和Anthropic表示，他们正在加快防止加密攻击的努力。",
+        "en_title": "OpenAI and Anthropic say they are speeding up efforts to prevent cryptography attacks",
+        "en_summary": "OpenAI and Anthropic are speeding up efforts to prevent cryptography attacks."
       }
     },
     "10": {
       "topic": "World News / Global",
       "article": {
-        "title": "Major 401(k) provider faces multiday outage: How to protect your retirement savings from cyber threats",
-        "description": "In the wake of \"suspicious activity,\" Principal Financial Group took systems offline. Experts explain how to protect a nest egg from cybersecurity threats.",
-        "url": "https://www.cnbc.com/2026/12/07/principal-outage-401k-cybersecurity.html",
+        "title": "Trafigura to pay a record $8 billion to its 1,400 traders on Iran war windfall",
+        "description": "The Swiss commodities trader declared $8.05 billion in dividends, with most of the payout expected to go to top traders and senior executives.",
+        "url": "https://www.cnbc.com/2026/12/08/trafigura-earnings-oil-iran-war.html",
         "source": "CNBC",
-        "published": "2026-12-08T00:07:59+00:00",
-        "image": "assets/news/09b4521aac6c68648bb7e333.jpg",
+        "published": "2026-12-08T14:31:14Z",
+        "image": "assets/news/5bd820507428bfd9d557cf84.jpg",
         "placeholder": false,
         "topic": "World News / Global"
       },
       "summary": {
         "id": 10,
-        "zh_title": "主要401(k)提供商面临多日停机",
-        "zh_summary": "在“可疑活动”之后，Principal Financial Group关闭了系统。",
-        "en_title": "Major 401(k) provider faces multiday outage: How to protect your retirement savings from cyber threats",
-        "en_summary": "In the wake of 'suspicious activity,' Principal Financial Group took systems offline."
+        "zh_title": "Trafigura将向1400名交易员支付创纪录的80亿美元",
+        "zh_summary": "Trafigura宣布将向其1400名交易员支付创纪录的80亿美元分红。",
+        "en_title": "Trafigura to pay a record $8 billion to its 1,400 traders on Iran war windfall",
+        "en_summary": "Trafigura declared a record $8 billion in dividends to its 1,400 traders due to the Iran war windfall."
       }
     },
     "11": {
       "topic": "World News / Global",
       "article": {
-        "title": "5 big things we're watching in the stock market in the week ahead",
-        "description": "Eli Lilly and J&J hold investor days. Costco reports earnings. Plus, the Fed's last rate decision of 2026.",
-        "url": "https://www.cnbc.com/investingclub/2026/12/06/5-big-things-were-watching-in-the-stock-market-in-the-week-ahead.html",
+        "title": "Fed survey: After a December hike, inflation worries point to another one by spring",
+        "description": "Most of the survey respondents are convinced that the inflation problem facing Kevin Warsh and his Fed colleagues is broader than just energy.",
+        "url": "https://www.cnbc.com/2026/12/08/fed-survey-rate-hikes-inflation.html",
         "source": "CNBC",
-        "published": "2026-12-06T16:09:14+00:00",
-        "image": "assets/news/a682e711d7a0d67739f42966.jpg",
+        "published": "2026-12-08T12:00:01Z",
+        "image": "assets/news/847725f7fbcf5687aa6f32b5.jpg",
         "placeholder": false,
         "topic": "World News / Global"
       },
       "summary": {
         "id": 11,
-        "zh_title": "我们关注的股市五大动态",
-        "zh_summary": "Eli Lilly和J&J举行投资者日，Costco发布财报。",
-        "en_title": "5 big things we're watching in the stock market in the week ahead",
-        "en_summary": "Eli Lilly and J&J hold investor days. Costco reports earnings."
+        "zh_title": "美联储调查：12月加息后，通胀担忧指向春季再加息",
+        "zh_summary": "美联储调查显示，通胀问题可能在春季再次导致加息。",
+        "en_title": "Fed survey: After a December hike, inflation worries point to another one by spring",
+        "en_summary": "A Fed survey indicates that inflation concerns may lead to another rate hike by spring after December's increase."
       }
     },
     "12": {
       "topic": "World News / Global",
       "article": {
-        "title": "The Fed's looming interest rate increase is the easy part. What comes next will be harder",
-        "description": "Raising rates might be the easiest decision the Fed will have to make for a while.",
-        "url": "https://www.cnbc.com/2026/12/07/fed-rate-hike-december-2026-outlook.html",
+        "title": "Jamie Dimon, David Solomon to attend White House AI security meeting",
+        "description": "CEOs from JPMorgan Chase, Goldman Sachs and IBM are set to join JD Vance and Jay Clayton at a White House AI security roundtable.",
+        "url": "https://www.cnbc.com/2026/12/09/white-house-ai-security-meeting.html",
         "source": "CNBC",
-        "published": "2026-12-07T20:42:19+00:00",
-        "image": "assets/news/9f04929ff7fb14736494cbcb.jpg",
+        "published": "2026-12-09T14:35:28+00:00",
+        "image": "assets/news/9cbe61bf1321bb62f8b9ec09.jpg",
         "placeholder": false,
         "topic": "World News / Global"
       },
       "summary": {
         "id": 12,
-        "zh_title": "美联储即将加息，接下来的决定将更难",
-        "zh_summary": "加息可能是美联储在一段时间内做出的最简单决定。",
-        "en_title": "The Fed's looming interest rate increase is the easy part. What comes next will be harder",
-        "en_summary": "Raising rates might be the easiest decision the Fed will have to make for a while."
+        "zh_title": "杰米·戴蒙和大卫·所罗门将参加白宫AI安全会议",
+        "zh_summary": "杰米·戴蒙和大卫·所罗门将参加白宫的AI安全圆桌会议。",
+        "en_title": "Jamie Dimon, David Solomon to attend White House AI security meeting",
+        "en_summary": "Jamie Dimon and David Solomon are set to attend a White House AI security roundtable."
       }
     },
     "13": {
       "topic": "World News / Global",
       "article": {
-        "title": "Kalshi wants the Supreme Court to punt on sports prediction markets case",
-        "description": "The event contract platform said in a brief on Monday that lower courts need to reconsider previous decisions based on new rules from regulators.",
-        "url": "https://www.cnbc.com/2026/12/07/kalshi-wants-scotus-to-punt-on-sports-prediction-markets-case.html",
+        "title": "Wealthy households are being targeted by AI-driven cyberattacks. Many lack basic protections",
+        "description": "AI is accelerating cyberattacks and wealthy households are not prepared for it.",
+        "url": "https://www.cnbc.com/2026/12/09/wealthy-households-ai-cyberattacks.html",
         "source": "CNBC",
-        "published": "2026-12-07T20:14:20+00:00",
-        "image": "assets/news/57de0276750545c1c6162347.jpg",
+        "published": "2026-12-09T14:31:10+00:00",
+        "image": "assets/news/9918e97860a24994233226ef.jpg",
         "placeholder": false,
         "topic": "World News / Global"
       },
       "summary": {
         "id": 13,
-        "zh_title": "Kalshi希望最高法院推迟体育预测市场案件",
-        "zh_summary": "该事件合约平台在周一的简报中表示，低级法院需要根据监管机构的新规则重新考虑先前的决定。",
-        "en_title": "Kalshi wants the Supreme Court to punt on sports prediction markets case",
-        "en_summary": "The event contract platform said in a brief on Monday that lower courts need to reconsider previous decisions based on new rules from regulators."
+        "zh_title": "富裕家庭成为AI驱动网络攻击的目标",
+        "zh_summary": "富裕家庭成为AI驱动的网络攻击目标，许多家庭缺乏基本保护。",
+        "en_title": "Wealthy households are being targeted by AI-driven cyberattacks. Many lack basic protections",
+        "en_summary": "Wealthy households are being targeted by AI-driven cyberattacks, with many lacking basic protections."
       }
     },
     "14": {
       "topic": "World News / Global",
       "article": {
-        "title": "Trump wants to fund his arch with TikTok settlement money. Critics call it illegal",
-        "description": "The White House has confirmed reports that it plans to fund President Trump's D.C. arch with $300 million from a recent settlement with TikTok over children's privacy violations.",
-        "url": "https://www.npr.org/2026/12/07/nx-s1-6067974/trump-arch-tiktok-settlement-money",
-        "source": "NPR",
-        "published": "2026-12-07T21:38:10+00:00",
-        "image": "assets/news/e13e82eb540326a94b84f224.webp",
+        "title": "Jim Cramer's top 10 things to watch in the stock market Wednesday",
+        "description": "It's Fed Day, and we need to talk about encryption standards.",
+        "url": "https://www.cnbc.com/investingclub/2026/12/09/jim-cramers-top-10-things-to-watch-in-the-stock-market-wednesday.html",
+        "source": "CNBC",
+        "published": "2026-12-09T13:49:41+00:00",
+        "image": "assets/news/e8c94d4b363473ea9e80f663.jpg",
         "placeholder": false,
         "topic": "World News / Global"
       },
       "summary": {
         "id": 14,
-        "zh_title": "特朗普希望用TikTok和解款项资助他的拱门",
-        "zh_summary": "白宫确认计划用与TikTok达成的3亿美元和解款项资助特朗普的华盛顿拱门。",
-        "en_title": "Trump wants to fund his arch with TikTok settlement money. Critics call it illegal",
-        "en_summary": "The White House has confirmed reports that it plans to fund President Trump's D.C. arch with $300 million from a recent settlement with TikTok."
+        "zh_title": "吉姆·克莱默周三股市关注的十大事项",
+        "zh_summary": "吉姆·克莱默列出了周三股市关注的十大事项。",
+        "en_title": "Jim Cramer's top 10 things to watch in the stock market Wednesday",
+        "en_summary": "Jim Cramer outlines the top 10 things to watch in the stock market on Wednesday."
       }
     },
     "15": {
       "topic": "World News / Global",
       "article": {
-        "title": "China tested space weapon that can intercept missiles from orbit in 'first ever,' top U.S. official says",
-        "description": "The test raises the stakes for Washington in the emerging area of military competition in space, including intercepting missiles from orbit.",
-        "url": "https://www.cnbc.com/2026/12/07/space-weapons-china-test-orbit.html",
+        "title": "Weekly mortgage demand stalls ahead of Fed interest rate decision",
+        "description": "Mortgage rates moved higher again last week, but demand held steady. Refinance demand did rise week-to-week, but is still around a historically low level.",
+        "url": "https://www.cnbc.com/2026/12/09/weekly-mortgage-demand-stalls-ahead-of-fed-interest-rate-decision.html",
         "source": "CNBC",
-        "published": "2026-12-07T16:36:35+00:00",
-        "image": "assets/news/4fbbe3e1616fc79479b18bf1.jpg",
+        "published": "2026-12-09T12:00:02+00:00",
+        "image": "assets/news/a4f6768fe4157640d727cbb6.jpg",
         "placeholder": false,
         "topic": "World News / Global"
       },
       "summary": {
         "id": 15,
-        "zh_title": "中国测试可以从轨道拦截导弹的太空武器",
-        "zh_summary": "这一测试提高了华盛顿在太空军事竞争中的风险，包括从轨道拦截导弹。",
-        "en_title": "China tested space weapon that can intercept missiles from orbit in 'first ever,' top U.S. official says",
-        "en_summary": "The test raises the stakes for Washington in the emerging area of military competition in space."
+        "zh_title": "抵押贷款需求在美联储利率决定前停滞不前",
+        "zh_summary": "抵押贷款需求在美联储利率决定前保持稳定。",
+        "en_title": "Weekly mortgage demand stalls ahead of Fed interest rate decision",
+        "en_summary": "Weekly mortgage demand remains steady ahead of the Fed's interest rate decision."
       }
     }
   }
