@@ -79,3 +79,16 @@
     mountCommunityContributions();
   }
 })();
+
+/* BEGIN WESTONLIFE_BOSTON_FOOD_LOADER_20261209 */
+;(function () {
+  'use strict';
+  if (document.getElementById('wl-boston-food') ||
+      document.querySelector('script[data-wl-boston-food-loader="20261209"], script[src="/westonlife-boston-food.js?v=20261209"]')) return;
+  var script = document.createElement('script');
+  script.src = '/westonlife-boston-food.js?v=20261209';
+  script.defer = true;
+  script.setAttribute('data-wl-boston-food-loader', '20261209');
+  (document.head || document.documentElement).appendChild(script);
+})();
+/* END WESTONLIFE_BOSTON_FOOD_LOADER_20261209 */
