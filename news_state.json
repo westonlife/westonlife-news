@@ -78,7 +78,7 @@
         "zh_title": "前美国国家队明星兰登·多诺万批评革命队，称其‘无关紧要’",
         "zh_summary": "前美国国家队明星兰登·多诺万再次批评革命队，称其‘无关紧要’。",
         "en_title": "Former USMNT star Landon Donovan rants against Revolution, calls them ‘irrelevant’",
-        "en_summary": "Former USMNT star Landon Donovan rants against the Revolution, calling them 'irrelevant'."
+        "en_summary": "Former USMNT star Landon Donovan criticizes the Revolution, calling them 'irrelevant'."
       }
     },
     "5": {
@@ -135,10 +135,10 @@
       },
       "summary": {
         "id": 7,
-        "zh_title": "特朗普助手要求美联储董事会成员降低利率",
-        "zh_summary": "特朗普助手纳塔莉·哈普向美联储董事会成员发送电子邮件，要求降低利率。",
+        "zh_title": "特朗普助手要求美联储董事会成员降息",
+        "zh_summary": "特朗普助手纳塔莉·哈普向美联储董事会成员发送电子邮件，要求降息。",
         "en_title": "Trump aide Natalie Harp emailed Fed board members to demand interest rate cuts",
-        "en_summary": "Trump aide Natalie Harp emailed Fed governors to demand interest rate cuts."
+        "en_summary": "Trump aide Natalie Harp emailed Fed board members to demand interest rate cuts."
       }
     },
     "8": {
@@ -155,10 +155,10 @@
       },
       "summary": {
         "id": 8,
-        "zh_title": "期权交易者预计与英伟达相关的巨头将出现历史性收益波动",
-        "zh_summary": "期权交易者预计英伟达相关的巨头在下周报告时将出现历史性的大幅波动。",
+        "zh_title": "期权交易者预计与Nvidia相关的巨头将出现历史性收益波动",
+        "zh_summary": "期权交易者预计，Oracle在下周报告时将出现历史性的大幅波动。",
         "en_title": "Options traders see historic earnings move for this Nvidia-linked giant",
-        "en_summary": "Options traders are anticipating a historically large earnings move for this Nvidia-linked giant."
+        "en_summary": "Options traders expect a historically large move for Oracle when it reports next week."
       }
     },
     "9": {
@@ -175,10 +175,10 @@
       },
       "summary": {
         "id": 9,
-        "zh_title": "OpenAI和Anthropic加快防止加密攻击的努力",
-        "zh_summary": "OpenAI和Anthropic表示，他们的研究人员在测试未发布的AI模型时发现了一些保护互联网的加密弱点。",
+        "zh_title": "OpenAI和Anthropic加快防止密码攻击的努力",
+        "zh_summary": "OpenAI和Anthropic表示，他们正在加快防止密码攻击的努力。",
         "en_title": "OpenAI and Anthropic say they are speeding up efforts to prevent cryptography attacks",
-        "en_summary": "OpenAI and Anthropic state they are accelerating efforts to prevent cryptography attacks after finding weaknesses."
+        "en_summary": "OpenAI and Anthropic are speeding up efforts to prevent cryptography attacks."
       }
     },
     "10": {
@@ -196,9 +196,9 @@
       "summary": {
         "id": 10,
         "zh_title": "Trafigura将向1400名交易员支付创纪录的80亿美元",
-        "zh_summary": "瑞士商品交易商Trafigura宣布将向其1400名交易员支付创纪录的80.5亿美元的股息。",
+        "zh_summary": "Trafigura宣布将向其1400名交易员支付创纪录的80亿美元分红。",
         "en_title": "Trafigura to pay a record $8 billion to its 1,400 traders on Iran war windfall",
-        "en_summary": "Trafigura declared a record $8.05 billion in dividends to its 1,400 traders due to the Iran war windfall."
+        "en_summary": "Trafigura announced it will pay a record $8 billion in dividends to its 1,400 traders."
       }
     },
     "11": {
@@ -216,9 +216,9 @@
       "summary": {
         "id": 11,
         "zh_title": "美联储调查：12月加息后，通胀担忧指向春季再加息",
-        "zh_summary": "美联储调查显示，受访者认为通胀问题比单纯的能源问题更为广泛。",
+        "zh_summary": "美联储调查显示，通胀问题可能在春季再次导致加息。",
         "en_title": "Fed survey: After a December hike, inflation worries point to another one by spring",
-        "en_summary": "A Fed survey indicates that inflation concerns may lead to another rate hike by spring after December's increase."
+        "en_summary": "A Fed survey indicates that inflation worries may lead to another rate hike by spring after December's increase."
       }
     },
     "12": {
@@ -238,7 +238,7 @@
         "zh_title": "杰米·戴蒙和大卫·所罗门将参加白宫AI安全会议",
         "zh_summary": "摩根大通和高盛的首席执行官将参加白宫的AI安全圆桌会议。",
         "en_title": "Jamie Dimon, David Solomon to attend White House AI security meeting",
-        "en_summary": "CEOs from JPMorgan Chase and Goldman Sachs are set to attend a White House AI security roundtable."
+        "en_summary": "CEOs Jamie Dimon and David Solomon will attend a White House AI security roundtable."
       }
     },
     "13": {
@@ -255,8 +255,8 @@
       },
       "summary": {
         "id": 13,
-        "zh_title": "富裕家庭成为AI驱动网络攻击的目标",
-        "zh_summary": "富裕家庭面临AI驱动的网络攻击，许多家庭缺乏基本的保护措施。",
+        "zh_title": "富裕家庭成为AI驱动的网络攻击目标",
+        "zh_summary": "富裕家庭成为AI驱动的网络攻击目标，许多家庭缺乏基本保护。",
         "en_title": "Wealthy households are being targeted by AI-driven cyberattacks. Many lack basic protections",
         "en_summary": "Wealthy households are being targeted by AI-driven cyberattacks, and many lack basic protections."
       }
@@ -275,10 +275,10 @@
       },
       "summary": {
         "id": 14,
-        "zh_title": "吉姆·克莱默周三股市关注的十大事项",
-        "zh_summary": "今天是美联储会议日，我们需要讨论加密标准。",
+        "zh_title": "吉姆·克莱默周三股市观察的十大事项",
+        "zh_summary": "吉姆·克莱默列出了周三股市观察的十大事项。",
         "en_title": "Jim Cramer's top 10 things to watch in the stock market Wednesday",
-        "en_summary": "It's Fed Day, and Jim Cramer highlights the need to discuss encryption standards."
+        "en_summary": "Jim Cramer outlines the top 10 things to watch in the stock market on Wednesday."
       }
     },
     "15": {
@@ -296,9 +296,9 @@
       "summary": {
         "id": 15,
         "zh_title": "抵押贷款需求在美联储利率决定前停滞不前",
-        "zh_summary": "尽管抵押贷款利率再次上升，但需求保持稳定，尽管再融资需求有所上升。",
+        "zh_summary": "抵押贷款需求在美联储利率决定前保持稳定。",
         "en_title": "Weekly mortgage demand stalls ahead of Fed interest rate decision",
-        "en_summary": "Mortgage demand has stalled ahead of the Fed's interest rate decision, despite a rise in refinance demand."
+        "en_summary": "Weekly mortgage demand remains steady ahead of the Fed's interest rate decision."
       }
     }
   }
