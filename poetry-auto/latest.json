@@ -1,18 +1,18 @@
 {
-  "title": "出塞",
+  "title": "芙蓉楼送辛渐",
   "author": "王昌龄",
-  "poem_text": "秦时明月汉时关，万里长征人未还。\n但使龙城飞将在，不教胡马度阴山。",
-  "translation": "依旧是秦汉时期的明月和边关，守边御敌鏖战万里长征的人还没回来。倘若龙城的飞将李广如今还在，绝不许匈奴南下牧马度过阴山。",
-  "background": "王昌龄，唐代诗人，字少伯，京兆长安（今陕西西安）人。此诗为其早年任西域时所作，属乐府旧题。《出塞》表现了盛唐时期，民族自信心极强，边塞诗多体现强烈自信和抗敌精神。关于诗人及创作的具体细节，以历代文献记载为主，部分内容存争议。",
-  "analysis": "这首诗通过对秦汉时期边关与长征士卒的描写，抒发了诗人对保家卫国英勇将士的怀念，以及对边关安宁的渴望。诗句气势雄浑，表达了要有像李广那样的将才，才能保卫边疆，寄托了对英雄人物的敬仰，也反映了对当时边塞战争频繁、民众不安的现实关切。",
-  "explanation_script": "今天要介绍的是王昌龄的《出塞》。原诗为：秦时明月汉时关，万里长征人未还。但使龙城飞将在，不教胡马度阴山。首先，这首诗写的是：在边关，秦汉以来的明月依旧照耀，守卫疆土的将士们长期征战，很多还没有归来。如果能有像李广那样的英雄镇守龙城，绝不会让胡人的战马越过阴山南下。作者王昌龄，是唐代著名诗人，以边塞诗和七绝最为世人称道。这首《出塞》，写在王昌龄早年任职西域之时，正值大唐盛世，对外战争频繁，民族士气高昂。诗中塑造出边塞硝烟、将士未归的画面，将对李广等历史英雄的怀念与对安宁盛世的向往融合。全诗格调高昂，既有现实感触，也有理想抒发，反映了盛唐社会自信与百姓对和平的期盼。",
-  "number": 15,
-  "release_date": "2026-12-10",
+  "poem_text": "寒雨连江夜入吴，\n平明送客楚山孤。\n洛阳亲友如相问，\n一片冰心在玉壶。",
+  "translation": "寒冷的雨夜晚淋满吴地的满江面，天明送走好友后，只留下楚山的孤影。到了洛阳，如果有亲友向你打听我的情况，就请转告他们，我的一片纯洁的心依然像在玉壶里一样，纯粹不受污染。",
+  "background": "这组诗大约作于天宝元年（742年）。王昌龄出为江宁（今南京）县丞时。王昌龄开元十五年（727）进士及第；开元二十七年（739年）远谪岭南；次年北归，自岁未起任江宁丞，仍属谪居。辛渐是王昌龄的朋友，这次拟由润州（今镇江）渡江，取道扬州，北上洛阳。王昌龄可能陪他从江宁到润州，然后在此分别。这两首诗为此时所作。",
+  "analysis": "诗的前两句着重以江雨夜色、楚山隔绝，烘托出离别时萧瑟孤独的气氛。后三句则抒写了与朋友分手之后的思念与自勉，尤其是“一片冰心在玉壶”，以动人的比喻表现了诗人高洁的品格和心志，感情真挚深厚。全诗意境清幽，感情婉转，表达了惜别与自许之情。",
+  "explanation_script": "今天我们来学习王昌龄的名篇《芙蓉楼送辛渐》。原诗是：“寒雨连江夜入吴，平明送客楚山孤。洛阳亲友如相问，一片冰心在玉壶。”这首诗大意是：寒冷的雨夜，江水连绵不绝，夹杂着吴地的愁思。天一亮，诗人便要送别即将远行的朋友辛渐，只留下楚山孤独的身影。诗人叮嘱朋友，到了洛阳以后，如果有亲友问起，就请转达，我依然像玉壶中那一片冰心，纯洁无暇，不被世事污染。王昌龄是盛唐著名诗人，创作此诗时正任职于江宁，他与友人辛渐在润州分别，情谊深厚。这首诗以景写情，表达了作者内心的清白气节和对朋友的深情。‘一片冰心在玉壶’成为后人称颂人格高洁的名句。",
+  "number": 16,
+  "release_date": "2026-12-11",
   "book_pages": [
-    33
+    34
   ],
-  "cover": "https://raw.githubusercontent.com/westonlife/westonlife-news/main/poetry-auto/media/015-cover.jpg",
-  "recitation": "https://raw.githubusercontent.com/westonlife/westonlife-news/main/poetry-auto/media/015-recitation.mp3",
-  "explanation": "https://raw.githubusercontent.com/westonlife/westonlife-news/main/poetry-auto/media/015-explanation.mp3",
-  "url": "/poetry-auto/poem.html?n=015"
+  "cover": "https://raw.githubusercontent.com/westonlife/westonlife-news/main/poetry-auto/media/016-cover.jpg",
+  "recitation": "https://raw.githubusercontent.com/westonlife/westonlife-news/main/poetry-auto/media/016-recitation.mp3",
+  "explanation": "https://raw.githubusercontent.com/westonlife/westonlife-news/main/poetry-auto/media/016-explanation.mp3",
+  "url": "/poetry-auto/poem.html?n=016"
 }
