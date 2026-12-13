@@ -18,7 +18,7 @@
         "zh_title": "信用卡利率上限对借款人和奖励计划的影响",
         "zh_summary": "讨论的提案是将信用卡利率上限设定为10%。",
         "en_title": "How a cap on credit cards would impact borrowers and rewards programs",
-        "en_summary": "The most talked about proposal is capping credit card interest rates at 10%."
+        "en_summary": "The discussed proposal is to cap credit card interest rates at 10%."
       }
     },
     "2": {
@@ -35,10 +35,10 @@
       },
       "summary": {
         "id": 2,
-        "zh_title": "示威者聚集市中心悼念在纽约地铁被致命攻击的中国厨师",
-        "zh_summary": "杰蔡“杰基”梁在纽约市地铁被攻击后去世。",
+        "zh_title": "示威者聚集市中心悼念在纽约地铁遭致命攻击的中国厨师",
+        "zh_summary": "杰蔡“杰基”梁在纽约地铁遭攻击后去世。",
         "en_title": "Demonstrators gather downtown to mourn Chinese chef fatally attacked on New York subway",
-        "en_summary": "Jie Cai “Jacky” Liang, a chef and Chinese immigrant, died after he was attacked on the New York City subway."
+        "en_summary": "Jie Cai “Jacky” Liang died after being attacked on the New York City subway."
       }
     },
     "3": {
@@ -55,10 +55,10 @@
       },
       "summary": {
         "id": 3,
-        "zh_title": "银行争相阻止信用卡利率上限，华盛顿关注打击",
+        "zh_title": "银行争相阻止信用卡利率上限，华盛顿关注打击措施",
         "zh_summary": "信用卡利率上限被认为是民主党的政策梦想，直到特朗普在2024年竞选期间提出10%的上限。",
         "en_title": "Banks scramble to block a credit card rate cap as Washington eyes a crackdown",
-        "en_summary": "A cap was largely thought of as a Democratic policy dream, until Donald Trump proposed a 10% cap during the 2024 election campaign."
+        "en_summary": "A cap was largely thought of as a Democratic policy dream until Donald Trump proposed a 10% cap during the 2024 election campaign."
       }
     },
     "4": {
@@ -75,7 +75,7 @@
       },
       "summary": {
         "id": 4,
-        "zh_title": "‘SNL’回顾：罗伯特·德尼罗主持‘周六夜现场’的精彩时刻",
+        "zh_title": "‘SNL’回顾：罗伯特·德尼罗主持‘周六夜现场’的最佳时刻",
         "zh_summary": "演员罗伯特·德尼罗主持了2026年12月12日的《周六夜现场》节目。",
         "en_title": "‘SNL’ recap: Best moments from Robert De Niro hosting ‘Saturday Night Live’",
         "en_summary": "Actor Robert De Niro hosted the December 12, 2026 episode of 'Saturday Night Live.'"
@@ -158,7 +158,7 @@
         "zh_title": "Anthropic首席执行官阿莫代伊表示AI技术‘不可预测’，行业领袖需深感担忧",
         "zh_summary": "Anthropic首席执行官达里奥·阿莫代伊表示，芯片和软件行业的人士对AI系统的本质缺乏理解。",
         "en_title": "Anthropic CEO Amodei says AI technology is 'unpredictable' and industry leaders need to be deeply concerned",
-        "en_summary": "Anthropic CEO Dario Amodei said people in the chip and software industries, like Jensen Huang and Mark Zuckerberg, don't understand the nature of AI systems."
+        "en_summary": "Anthropic CEO Dario Amodei said people in the chip and software industries don't understand the nature of AI systems."
       }
     },
     "9": {
@@ -235,8 +235,8 @@
       },
       "summary": {
         "id": 12,
-        "zh_title": "李·梅杰斯去世，他曾出演《跌倒的家伙》和《六百万美元的人》",
-        "zh_summary": "在《六百万美元的人》中，梅杰斯饰演宇航员史蒂夫·奥斯丁，他接受了赋予超人力量的生物植入物。",
+        "zh_title": "李·梅杰斯去世，曾主演《跌倒的家伙》和《六百万美元的人》",
+        "zh_summary": "在《六百万美元的人》中，梅杰斯饰演了获得生化植入物的宇航员史蒂夫·奥斯丁。",
         "en_title": "Lee Majors, who starred in 'The Fall Guy' and 'The Six Million Dollar Man,' has died",
         "en_summary": "In The Six Million Dollar Man, Majors played Steve Austin, an astronaut who receives bionic implants that give him superhuman strength."
       }
@@ -256,7 +256,7 @@
       "summary": {
         "id": 13,
         "zh_title": "对2026年股市风险快速重新定价的对冲基金早有暗示",
-        "zh_summary": "大量股票抛售和市场波动导致一些投资专家密切关注对冲基金的集体行动。",
+        "zh_summary": "大量股票抛售和市场高度波动使一些投资专家开始关注对冲基金的集体行动。",
         "en_title": "Hedge funds gave an early hint about the rapid repricing of risk in the 2026 stock market",
         "en_summary": "Heavy days of stock selling and high market volatility have led some investing experts to take a closer look at mass hedge fund moves as a swing factor."
       }
@@ -276,9 +276,9 @@
       "summary": {
         "id": 14,
         "zh_title": "新法律禁止日本公主成为女皇，引发抗议",
-        "zh_summary": "日本心爱的爱子公主的支持者长期希望她能成为女皇，但新法律阻止了这一愿望。",
+        "zh_summary": "日本的爱子公主的支持者长期希望她能成为女皇，但新法律阻止了这一愿望。",
         "en_title": "New law bans Japanese princess from becoming empress, prompting protests",
-        "en_summary": "Admirers of Japan's beloved Princess Aiko have long hoped to see the only daughter of Emperor Naruhito and Empress Masako become empress someday."
+        "en_summary": "Admirers of Japan's beloved Princess Aiko have long hoped to see her become empress someday, but a new law prevents that."
       }
     },
     "15": {
@@ -295,7 +295,7 @@
       },
       "summary": {
         "id": 15,
-        "zh_title": "BP经历收购传闻，投资者想知道其如何处理伊朗战争的意外收益",
+        "zh_title": "BP经历收购传闻，投资者想知道它将如何处理伊朗战争的意外收益",
         "zh_summary": "投资者关注BP如何利用其伊朗战争的意外收益，考虑进一步减债、投资增长和可能重启股票回购。",
         "en_title": "BP weathered takeover talk. Now investors want to know what it’ll do with its Iran war windfall",
         "en_summary": "Investors are watching how BP deploys its Iran war windfall, weighing further debt cuts, investment in growth and a potential restart of share buybacks."
