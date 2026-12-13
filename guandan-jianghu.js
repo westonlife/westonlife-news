@@ -56,3 +56,32 @@
     document.addEventListener('DOMContentLoaded', mountGuandan, {once:true});
   } else { mountGuandan(); }
 })();
+
+
+/* Weston Life · 2026-12-11 掼蛋赛后报道新增入口：原有栏目与计数器均不触及 */
+(function () {
+  'use strict';
+  function mountResult() {
+    if (document.getElementById('wl-guandan-report-20261211')) return;
+    var oldCard = document.getElementById('wl-guandan-serial');
+    var invite = document.getElementById('wl-guandan-invite-2026');
+    var host = oldCard || invite || document.getElementById('wl-auto');
+    if (!host || !host.parentNode) return;
+    var style = document.createElement('style');
+    style.textContent = '#wl-guandan-report-20261211{box-sizing:border-box;max-width:1100px;margin:30px auto;padding:24px;background:#fffaf4;border:1px solid #e6d6c1;border-top:5px solid #9a4936;border-radius:14px;font-family:Georgia,"Songti SC",serif;text-align:center;color:#293d35}#wl-guandan-report-20261211 *{box-sizing:border-box}#wl-guandan-report-20261211 a{color:inherit;text-decoration:none;display:block}#wl-guandan-report-20261211 img{display:block;width:100%;height:auto;border-radius:9px}#wl-guandan-report-20261211 h2{font-size:clamp(26px,4vw,43px);line-height:1.4;margin:16px 0 9px}#wl-guandan-report-20261211 p{font-size:clamp(15px,2vw,18px);line-height:1.75}#wl-guandan-report-20261211 .wl-gd-small{color:#915d45;font:700 12px/1.7 Arial,sans-serif;letter-spacing:.08em}#wl-guandan-report-20261211 .wl-gd-link{display:inline-block;margin:6px auto;padding:12px 24px;border-radius:8px;background:#365945;color:#fff;font:700 16px Arial,sans-serif}html[data-wl-lang="en"] #wl-guandan-report-20261211 .wl-gd-zh{display:none}html:not([data-wl-lang="en"]) #wl-guandan-report-20261211 .wl-gd-en{display:none}@media(max-width:650px){#wl-guandan-report-20261211{padding:13px;margin:18px 12px}}';
+    document.head.appendChild(style);
+    var section = document.createElement('section');
+    section.id = 'wl-guandan-report-20261211';
+    section.setAttribute('aria-label', 'Weston Newton 掼蛋赛事报道');
+    section.innerHTML = '<div class="wl-gd-small">WESTON LIFE · 2026.12.11 · COMMUNITY NEWS</div>'+
+      '<a href="/guandan-20261211-report.html" aria-label="阅读 Weston Newton 掼蛋友谊赛战报">'+
+      '<h2 class="wl-gd-zh">掼蛋武林大会，决出武林高手！</h2><h2 class="wl-gd-en">Weston × Newton Guandan Tournament Results</h2>'+
+      '<img src="/guandan-20261211-cover.webp" alt="已经确认的 Weston Newton 掼蛋水彩封面原图" loading="lazy" decoding="async">'+
+      '<p class="wl-gd-zh">Weston 5:4 赢得团体冠军；围城与守瑞勇夺双人冠军。供稿：跋涉山水。</p>'+
+      '<p class="wl-gd-en">Weston wins the team title 5–4. Jeff and Shourui claim the doubles championship. Story by Basheshanshui.</p>'+
+      '<span class="wl-gd-link"><span class="wl-gd-zh">点击阅读完整战报 →</span><span class="wl-gd-en">Read Full Story →</span></span></a>';
+    host.parentNode.insertBefore(section, host);
+  }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', mountResult, {once:true});
+  else mountResult();
+})();
