@@ -81,6 +81,22 @@
       '<p class="wl-gd-en">Weston wins the team title 5–4. Jeff and Shourui claim the doubles championship. Story by Basheshanshui.</p>'+
       '<span class="wl-gd-link"><span class="wl-gd-zh">点击阅读完整战报 →</span><span class="wl-gd-en">Read Full Story →</span></span></a>';
     host.parentNode.insertBefore(section, host);
+    // Position the new report immediately after the existing Warren/NVIDIA commentary.
+    // That commentary's script is loaded separately and may finish after this script.
+    function positionAfterWarren() {
+      var warren = document.getElementById('coco-liang-20261205');
+      if (!warren || !warren.parentNode) return false;
+      if (warren.nextElementSibling !== section) {
+        warren.insertAdjacentElement('afterend', section);
+      }
+      return true;
+    }
+    if (!positionAfterWarren()) {
+      var observer = new MutationObserver(function () {
+        if (positionAfterWarren()) observer.disconnect();
+      });
+      observer.observe(document.body, {childList:true, subtree:true});
+    }
   }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', mountResult, {once:true});
   else mountResult();
