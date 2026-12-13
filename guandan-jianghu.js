@@ -77,8 +77,8 @@
       '<a href="/guandan-20261211-report.html" aria-label="阅读 Weston Newton 掼蛋友谊赛战报">'+
       '<h2 class="wl-gd-zh">掼蛋武林大会，决出武林高手！</h2><h2 class="wl-gd-en">Weston × Newton Guandan Tournament Results</h2>'+
       '<img src="/guandan-20261211-cover.webp" alt="已经确认的 Weston Newton 掼蛋水彩封面原图" loading="lazy" decoding="async">'+
-      '<p class="wl-gd-zh">Weston 5:4 赢得团体冠军；围城与守瑞勇夺双人冠军。供稿：跋涉山水。</p>'+
-      '<p class="wl-gd-en">Weston wins the team title 5–4. Jeff and Shourui claim the doubles championship. Story by Basheshanshui.</p>'+
+      '<p class="wl-gd-zh">Weston 5:4 获胜；围城与守瑞勇夺冠军。供稿：跋涉山水。</p>'+
+      '<p class="wl-gd-en">Weston wins 5–4. Jeff and Shourui claim the championship. Story by Basheshanshui.</p>'+
       '<span class="wl-gd-link"><span class="wl-gd-zh">点击阅读完整战报 →</span><span class="wl-gd-en">Read Full Story →</span></span></a>';
     host.parentNode.insertBefore(section, host);
     // Position the new report immediately after the existing Warren/NVIDIA commentary.
