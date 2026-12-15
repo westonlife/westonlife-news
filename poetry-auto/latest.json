@@ -1,19 +1,18 @@
 {
-  "title": "九月九日忆山东兄弟",
-  "author": "王维 / 唐代",
-  "poem_text": "独在异乡为异客，\n每逢佳节倍思亲。\n遥知兄弟登高处，\n遍插茱萸少一人。",
-  "translation": "独自离家在外地为他乡客人，每逢佳节到来格外思念亲人。遥想兄弟们今天登高望远时，头上插茱萸可惜只少我一人。",
-  "background": "王维，唐代诗人，字摩诘，原籍祁（今山西祁县），生于虔诚佛教家庭。他少时即以诗名满京城，与王缙等为诗友。此诗作于王维十七岁左右，当时他独自一人在洛阳与长安之间漂泊。他是蒲州人，蒲州在华山东面，所以称故乡兄弟为山东兄弟。九月九日为重阳节，中国自古有登高插茱萸的习俗。诗中情感质朴，真实流露思乡之情。关于诗中细节，部分讲解内容据书本为准，历史细节存在观点差异，不宜据此断定全部史实。",
-  "analysis": "这首诗抓住重阳佳节思亲的感受，用平实而真切的语言，把羁旅异乡的孤独和对家人的思念展现得淋漓尽致。首二句直抒胸臆，道出身在异乡、佳节倍思的普遍情感；后三句以想象兄弟登高插茱萸，点明自己缺席，渲染了浓浓的亲情。整首诗情真意切，语言质朴自然，因此千百年来广为流传，被认为是表达思乡怀亲之作的代表。",
-  "explanation_script": "请听第十七首王维的《九月九日忆山东兄弟》。‘独在异乡为异客，每逢佳节倍思亲。遥知兄弟登高处，遍插茱萸少一人。’这首诗写的是诗人年少离乡，在重阳节这样团圆的时刻，更加思念远方的家人。他想象着家乡的兄弟们在山上插茱萸、登高远望，而自己却身在他乡、无法与亲人团聚。诗歌用平实的语言，表达了浓浓的思乡和思亲之情。这首诗的作者王维，是唐代著名诗人，自幼才华横溢。他以细腻的情感和真实的体验，把重阳思亲的主题表现得自然又动人。作为少年时期的作品，这首诗虽然质朴，却深具感染力，成为历代传颂的思乡名篇。无论在什么时代，每逢佳节倍思亲的感情，都能在这首诗中得到共鸣。",
-  "number": 17,
-  "release_date": "2026-12-13",
+  "title": "鹿柴",
+  "author": "王维/唐代",
+  "poem_text": "空山不见人，\n但闻人语响。\n返景入深林，\n复照青苔上。",
+  "translation": "山中空旷寂静看不见人，只听得说话的人语声响。\n夕阳通过云彩反射回来的金光直射入深林，又照在幽暗处的青苔上。",
+  "background": "唐天宝年间，王维在终南山下购置辋川别墅。鹿柴是王维在辋川别业的胜景之一。辋川有胜景二十处，王维和他的好友裴迪逐处作诗，编为《辋川集》，这首诗是其中的第五首。有关鹿柴的解释为养鹿的地方，《辋川集》中多为王维与友人即景赋诗，背景内容以诗集权威为主。",
+  "analysis": "本诗表现了山林的幽静和自然的宁谧。全诗语言简练，意境深远。首句写山林寂静无人，次句以听觉补充视觉的空乏，点出人声回荡中的空灵。三、四句写得极为传神，夕阳返照，光线投射于幽林与青苔，画面静谧却又生动，为整首诗营造出独特、幽深的意境。书中评析强调诗歌空间感与自然气息，读来如身临其境。",
+  "explanation_script": "今天我们要学习唐代诗人王维的《鹿柴》。诗的原文是：空山不见人，但闻人语响。返景入深林，复照青苔上。意思是说，幽静的山中看不到人影，只能听见远处传来的说话声音。傍晚的阳光穿过树林，在幽暗深处的青苔上投下斑驳的光影。这首诗的作者王维，是唐代著名的山水田园诗人。诗是他在终南山辋川别墅所作，《鹿柴》是辋川胜景之一。诗歌以极简练的语言描绘出山林的寂静和自然的悠远，表现了诗人宁静超脱的心境。视觉和听觉的结合，把静谧意境展现得淋漓尽致。夕阳返照，更增添了画意和空灵之美，非常适合作为理解山水田园诗风格的经典案例。",
+  "number": 18,
+  "release_date": "2026-12-15",
   "book_pages": [
-    35,
-    36
+    37
   ],
-  "cover": "https://raw.githubusercontent.com/westonlife/westonlife-news/main/poetry-auto/media/017-cover.jpg",
-  "recitation": "https://raw.githubusercontent.com/westonlife/westonlife-news/main/poetry-auto/media/017-recitation.mp3",
-  "explanation": "https://raw.githubusercontent.com/westonlife/westonlife-news/main/poetry-auto/media/017-explanation.mp3",
-  "url": "/poetry-auto/poem.html?n=017"
+  "cover": "https://raw.githubusercontent.com/westonlife/westonlife-news/main/poetry-auto/media/018-cover.jpg",
+  "recitation": "https://raw.githubusercontent.com/westonlife/westonlife-news/main/poetry-auto/media/018-recitation.mp3",
+  "explanation": "https://raw.githubusercontent.com/westonlife/westonlife-news/main/poetry-auto/media/018-explanation.mp3",
+  "url": "/poetry-auto/poem.html?n=018"
 }
