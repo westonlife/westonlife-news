@@ -1,5 +1,13 @@
 [
   {
+    "number": 21,
+    "title": "竹里馆",
+    "author": "王维",
+    "release_date": "2026-12-21",
+    "cover": "https://raw.githubusercontent.com/westonlife/westonlife-news/main/poetry-auto/media/021-cover.jpg",
+    "url": "/poetry-auto/poem.html?n=021"
+  },
+  {
     "number": 20,
     "title": "送元二使安西",
     "author": "王维（唐代）",
