@@ -1,5 +1,13 @@
 [
   {
+    "number": 22,
+    "title": "夜宿山寺",
+    "author": "李白",
+    "release_date": "2026-12-23",
+    "cover": "https://raw.githubusercontent.com/westonlife/westonlife-news/main/poetry-auto/media/022-cover.jpg",
+    "url": "/poetry-auto/poem.html?n=022"
+  },
+  {
     "number": 21,
     "title": "竹里馆",
     "author": "王维",
