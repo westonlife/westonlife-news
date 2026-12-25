@@ -1,5 +1,13 @@
 [
   {
+    "number": 23,
+    "title": "望庐山瀑布（其二）",
+    "author": "李白",
+    "release_date": "2026-12-25",
+    "cover": "https://raw.githubusercontent.com/westonlife/westonlife-news/main/poetry-auto/media/023-cover.jpg",
+    "url": "/poetry-auto/poem.html?n=023"
+  },
+  {
     "number": 22,
     "title": "夜宿山寺",
     "author": "李白",
