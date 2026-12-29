@@ -1,5 +1,13 @@
 [
   {
+    "number": 25,
+    "title": "静夜思",
+    "author": "李白",
+    "release_date": "2026-12-29",
+    "cover": "https://raw.githubusercontent.com/westonlife/westonlife-news/main/poetry-auto/media/025-cover.jpg",
+    "url": "/poetry-auto/poem.html?n=025"
+  },
+  {
     "number": 24,
     "title": "望天门山",
     "author": "李白（唐代）",

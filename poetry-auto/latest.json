@@ -1,19 +1,18 @@
 {
-  "title": "望天门山",
-  "author": "李白（唐代）",
-  "poem_text": "天门中断楚江开，\n碧水东流至此回。\n两岸青山相对出，\n孤帆一片日边来。",
-  "translation": "天门山从中间断裂是楚江把它冲开，碧绿色的江水向东浩浩奔流到这里回旋。两岸高耸的青山隔着长江相峙而立，江面上一叶孤舟像从远方的日边驶来。",
-  "background": "据安旗编著的《李白全集编年注释》和郁贤皓编著的《李白选集》，《望天门山》当是唐玄宗开元十三年（725年）春夏之交，二十五岁的李白初出巴蜀，乘船赴江东经当涂（今属安徽）途中初次经过天门山所作。以上时间与地点，主要据历代注家与现存资料推断，存在一定争议，具体创作过程无确切史料记载。",
-  "analysis": "《望天门山》是唐代大诗人李白前期行旅诗中的名篇，写的是乘舟东下途经天门山时所见。前两句以铺叙之法描写天门山雄伟奇观和江水浩荡，显示出磅礴之气势；后两句写两岸青山对峙时远眺江上的孤帆，有动与静的对比，表现出自然景色的壮美和诗人的情感。全诗意境开阔、气势雄伟，将壮阔虚实结合，静中见动，动静相生，富有新鲜的意趣。",
-  "explanation_script": "今天我们要学习的是唐代诗人李白的《望天门山》。原诗是：\n天门中断楚江开，碧水东流至此回。两岸青山相对出，孤帆一片日边来。\n这首诗写的是天门山的壮丽景色。前两句，诗人描绘出天门山因长江冲击而断开，碧绿的江水翻涌东流，到了天门山这里回旋，显得气势恢宏。后两句写江的两岸青山对峙耸立，江面上只见一叶孤帆，仿佛从天地的尽头、日光的边际缓缓驶来，画面壮阔而又富于动感。\n李白，唐代著名诗人，被后人称为“诗仙”，一生多有行旅，诗歌多抒胸怀壮志。据《李白全集编年注释》等资料，这首诗大约写于李白二十五岁初出蜀地、乘船东下途经天门山时，表现了他首次见到壮丽江山的豪情。\n《望天门山》以雄奇景色，表达出诗人心境的开阔与自信。诗中由景及情，虚实结合，动静互映，不仅展现了大自然的神奇壮美，也透露出诗人在仕途初启时的豪迈心情，是一首极具代表性的山水诗作。",
-  "number": 24,
-  "release_date": "2026-12-27",
+  "title": "静夜思",
+  "author": "李白",
+  "poem_text": "床前明月光，\n疑是地上霜。\n举头望明月，\n低头思故乡。",
+  "translation": "床前的明亮月光洒满地，好像地上泛起了一层白霜。我禁不住抬起头来看天窗外空中的一轮明月，不由得低头沉思，想起远方的家乡。",
+  "background": "李白的《静夜思》创作于唐玄宗开元十四年（726年）九月十五日的扬州旅舍，时李白26岁。同时期所作的还有《秋夕旅怀》。相关的传说和细节较多，然具体史实时有争议。这首诗描绘诗人夜晚仰望天空，见月生思，成为传诵千古的名作。",
+  "analysis": "《静夜思》通过简洁朴素的语言和清新的意境，表现了诗人对家乡的思念。诗中‘床前明月光，疑是地上霜’以月色比作白霜，极具画面感。‘举头望明月，低头思故乡’则表现出诗人独在异乡、触景生情的心理变化。短短二十字，情感真挚动人，易于朗诵和传诵，成为唐诗中的经典之作。",
+  "explanation_script": "今天给大家带来的是李白的名作《静夜思》：床前明月光，疑是地上霜。举头望明月，低头思故乡。这首诗写的是夜晚时分，诗人看到床前的月光洒满地面，仿佛是地上铺了一层白霜。他禁不住抬头仰望那轮明亮的月亮，随即又低下头，思念起远方的故乡。李白，唐代著名诗人，这首诗写于他二十六岁时在扬州旅途中一个月色皎洁的夜晚。诗中，月夜清冷勾起诗人孤独与乡愁，文字极为简洁，却情感深沉。‘举头’和‘低头’的动作变化，生动表现出诗人触景生情、思乡难抑的心理历程。这首诗不仅展现了李白高超的艺术表现力，也让千百年来的读者都能共鸣其朴素却深刻的乡愁之情。",
+  "number": 25,
+  "release_date": "2026-12-29",
   "book_pages": [
-    44,
-    45
+    46
   ],
-  "cover": "https://raw.githubusercontent.com/westonlife/westonlife-news/main/poetry-auto/media/024-cover.jpg",
-  "recitation": "https://raw.githubusercontent.com/westonlife/westonlife-news/main/poetry-auto/media/024-recitation.mp3",
-  "explanation": "https://raw.githubusercontent.com/westonlife/westonlife-news/main/poetry-auto/media/024-explanation.mp3",
-  "url": "/poetry-auto/poem.html?n=024"
+  "cover": "https://raw.githubusercontent.com/westonlife/westonlife-news/main/poetry-auto/media/025-cover.jpg",
+  "recitation": "https://raw.githubusercontent.com/westonlife/westonlife-news/main/poetry-auto/media/025-recitation.mp3",
+  "explanation": "https://raw.githubusercontent.com/westonlife/westonlife-news/main/poetry-auto/media/025-explanation.mp3",
+  "url": "/poetry-auto/poem.html?n=025"
 }
