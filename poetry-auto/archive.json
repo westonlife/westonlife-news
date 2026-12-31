@@ -1,5 +1,13 @@
 [
   {
+    "number": 26,
+    "title": "黄鹤楼送孟浩然之广陵",
+    "author": "李白／唐代",
+    "release_date": "2026-12-31",
+    "cover": "https://raw.githubusercontent.com/westonlife/westonlife-news/main/poetry-auto/media/026-cover.jpg",
+    "url": "/poetry-auto/poem.html?n=026"
+  },
+  {
     "number": 25,
     "title": "静夜思",
     "author": "李白",
